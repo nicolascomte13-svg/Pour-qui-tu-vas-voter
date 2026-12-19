@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pour qui tu vas voter ?</title>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;background:#f4f6fb;color:#1c2340;margin:0;padding:16px}
+main{max-width:760px;margin:auto}h1{text-align:center}
+.card{background:#fff;border-radius:16px;padding:20px;box-shadow:0 2px 12px #0002;margin:14px 0}
+button{background:#2456c8;color:#fff;border:0;border-radius:12px;padding:14px 18px;font-size:17px;cursor:pointer;width:100%;margin:6px 0}
+button.alt{background:#e8edfa;color:#1c2340}button.sel{background:#123a8f;outline:3px solid #f2b705}
+input{width:100%;padding:13px;border:1px solid #ccd;border-radius:10px;font-size:17px;box-sizing:border-box;margin:6px 0}
+.theme{color:#2456c8;font-weight:700;text-transform:uppercase;font-size:13px}
+.bar{height:14px;background:#e8edfa;border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:#2456c8}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:10px 0}
+.small{color:#5a637e;font-size:14px}.warn{background:#fff6d8;border:1px solid #f2b705;border-radius:12px;padding:12px}
+details{margin:8px 0}summary{cursor:pointer;font-weight:600}
+.accord{color:#147a3d}.desaccord{color:#b3261e}.proche{color:#9a6a00}
+label.imp{display:block;margin:12px 0;font-size:16px}
+</style></head><body><main>
+<h1>🗳️ Pour qui tu vas voter ?</h1>
+<p class="warn">Aide ludique à la réflexion, pas une consigne de vote. Les programmes évoluent : vérifiez les sources indiquées dans le détail. Position publique non retrouvée = ni point gagné ni point perdu pour ce candidat.</p>
+<div id="app" class="card">Chargement…</div>
+</main>
+<script>
+let DATA=null,mode=null,answers={},idx=0,session=JSON.parse(localStorage.getItem('pqv')||'null'),poll=null,important=false;
+const app=document.getElementById('app');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function api(path,opts){const r=await fetch(path,{method:opts?'POST':'GET',headers:{'Content-Type':'application/json'},body:opts?JSON.stringify(opts):undefined});const j=await r.json();if(!r.ok)throw new Error(j.error||'Erreur');return j}
+async function init(){DATA=await api('/api/data');const code=new URLSearchParams(location.search).get('code');
+ if(code){invite(code.toUpperCase())}else home()}
+function home(){clearInterval(poll);app.innerHTML=`<h2>À toi de jouer</h2>
+ <p>Réponds à ${DATA.questions.length} questions. Chaque réponse donne 1 point aux candidats dont la position publique correspond, 0,5 point si elle est proche, 0 si elle est contraire. Question marquée importante = points doublés.</p>
+ <button onclick="solo()">👤 Jouer en solo</button>
+ <hr><h3>En famille</h3><input id="name" placeholder="Ton prénom">
+ <button class="alt" onclick="create()">Créer une partie famille</button>
+ <input id="code" placeholder="Code à 4 lettres" maxlength="4" style="text-transform:uppercase">
+ <button class="alt" onclick="join()">Rejoindre avec le code</button>
+ <p class="small">Candidats : ${DATA.candidates.map(c=>esc(c.name)).join(', ')}. Positions relevées : ${esc(DATA.updated)}.</p>`}
+function invite(code){app.innerHTML=`<h2>🎉 Tu es invité à jouer !</h2><p>Partie <b>${esc(code)}</b> — rejoindre seulement, pas de création depuis ce lien.</p>
+ <input id="name" placeholder="Ton prénom"><button onclick="join('${code}')">▶️ Rejoindre la partie</button>`}
+function solo(){mode='solo';answers={};idx=0;question()}
+function question(){const q=DATA.questions[idx];important=false;
+ app.innerHTML=`<div class="theme">${esc(q.theme)} · question ${idx+1}/${DATA.questions.length}</div><h2>${esc(q.question)}</h2>
+ ${q.options.map((o,i)=>`<button class="alt" onclick="answerSolo(${i})">${esc(o)}</button>`).join('')}
+ <label class="imp"><input type="checkbox" onchange="important=this.checked" style="width:auto"> ⭐ Question importante pour moi (points doublés)</label>
+ ${idx>0?'<button class="alt" onclick="idx--;question()">⬅️ Question précédente</button>':''}`}
+function answerSolo(i){const q=DATA.questions[idx];answers[q.id]={option:i,important};
+ if(idx<DATA.questions.length-1){idx++;question()}else showResults(answers)}
+async function showResults(ans){const {ranking}=await api('/api/score',{answers:ans});
+ app.innerHTML=`<h2>🏆 Ton classement de proximité</h2>`+ranking.map((r,i)=>`
+ <div class="row"><b>${i+1}. ${esc(r.name)}</b><span>${r.percent} % · ${r.points}/${r.max} pts</span></div>
+ <div class="bar"><i style="width:${r.percent}%"></i></div>
+ <details><summary>Détail accords / désaccords</summary>${r.details.map(d=>`<p class="${d.status==='accord'?'accord':d.status==='désaccord'?'desaccord':'proche'}"><b>${esc(d.theme)}</b> — ${esc(d.question)}<br>Ta réponse : ${esc(d.choice)} · ${esc(d.status)}${d.points===null?'':' · '+d.points+' pt'}<br><span class="small">${esc(d.position)}</span></p>`).join('')}</details>`).join('')
+ +`<button onclick="home()">🔄 Rejouer</button>`}
+async function create(){try{const name=document.getElementById('name').value;const r=await api('/api/create',{name});
+ session={code:r.code,playerId:r.playerId,token:r.token};localStorage.setItem('pqv',JSON.stringify(session));mode='multi';renderState(r.state);startPoll()}catch(e){alert(e.message)}}
+async function join(code){try{code=code||document.getElementById('code').value.toUpperCase();const name=document.getElementById('name').value;
+ const r=await api('/api/join',{code,name});session={code:r.code,playerId:r.playerId,token:r.token};localStorage.setItem('pqv',JSON.stringify(session));mode='multi';renderState(r.state);startPoll()}catch(e){alert(e.message)}}
+function startPoll(){clearInterval(poll);poll=setInterval(async()=>{try{const r=await api(`/api/game/state?code=${session.code}&playerId=${session.playerId}&token=${session.token}`);renderState(r.state)}catch{}},2000)}
+async function act(path,extra){try{const r=await api(path,Object.assign({},session,extra||{}));renderState(r.state)}catch(e){alert(e.message)}}
+let lastRender='';
+function renderState(s){const key=JSON.stringify([s.phase,s.index,s.players,s.me&&s.me.answers]);
+ if(key===lastRender)return;lastRender=key;important=false;
+ const link=location.origin+'/?code='+s.code;
+ if(s.phase==='lobby'){app.innerHTML=`<h2>👨‍👩‍👧 Partie famille ${s.code}</h2>
+  <p>Lien d'invitation à partager :<br><b>${esc(link)}</b></p>
+  <button class="alt" onclick="navigator.clipboard.writeText('${link}');this.textContent='✅ Lien copié'">📋 Copier le lien</button>
+  <p>Joueurs : ${s.players.map(p=>esc(p.name)+(p.isHost?' (hôte)':'')).join(', ')}</p>
+  ${s.me.isHost?'<button onclick="act(\'/api/game/start\')">▶️ Lancer les questions</button>':'<p>En attente de l’hôte…</p>'}`}
+ else if(s.phase==='question'){const q=s.question;const mine=s.me.answers[q.id];
+  app.innerHTML=`<div class="theme">${esc(q.theme)} · question ${s.index+1}/${s.total}</div><h2>${esc(q.question)}</h2>
+  ${q.options.map((o,i)=>`<button class="${mine&&mine.option===i?'sel':'alt'}" onclick="act('/api/game/answer',{option:${i},important:important})">${esc(o)}</button>`).join('')}
+  <label class="imp"><input type="checkbox" onchange="important=this.checked" style="width:auto"> ⭐ Question importante (points doublés)</label>
+  <p class="small">${s.players.filter(p=>p.answered>s.index).length}/${s.players.length} ont répondu</p>
+  ${s.me.isHost?`<button onclick="act('/api/game/next')">${s.index>=s.total-1?'🏁 Voir les résultats':'➡️ Question suivante'}</button>`:''}`}
+ else{app.innerHTML=`<h2>🏆 Résultats de la famille</h2>`+s.results.map(r=>`<h3>${esc(r.name)}</h3>`+
+   r.ranking.slice(0,3).map((x,i)=>`<div class="row"><span>${i+1}. ${esc(x.name)}</span><b>${x.percent} %</b></div><div class="bar"><i style="width:${x.percent}%"></i></div>`).join('')).join('')
+  +`<button onclick="myDetail()">📖 Mon détail complet</button>`
+  +(s.players.find(p=>p.isHost&&p.id===session.playerId)?'<button class="alt" onclick="act(\'/api/game/reset\')">🔄 Rejouer, même lien</button>':'')
+  +'<button class="alt" onclick="home()">Accueil</button>'}}
+async function myDetail(){const r=await api('/api/game/detail',session);clearInterval(poll);
+ const ranking=r.ranking;app.innerHTML=`<h2>📖 Mon détail</h2>`+ranking.map((x,i)=>`<div class="row"><b>${i+1}. ${esc(x.name)}</b><span>${x.percent} %</span></div>
+ <details><summary>Accords / désaccords</summary>${x.details.map(d=>`<p><b>${esc(d.theme)}</b> — ${esc(d.question)}<br>Ta réponse : ${esc(d.choice)} · ${esc(d.status)}<br><span class="small">${esc(d.position)}</span></p>`).join('')}</details>`).join('')
+ +'<button onclick="home()">Accueil</button>'}
+init().catch(e=>app.textContent='Erreur : '+e.message);
+</script></body></html>

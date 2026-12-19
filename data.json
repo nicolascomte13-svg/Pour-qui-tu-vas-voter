@@ -1,0 +1,1745 @@
+{
+ "updated": "20 décembre 2026",
+ "disclaimer": "Aide ludique à la réflexion, pas une consigne de vote. Programmes évolutifs, vérifier les sources.",
+ "candidates": [
+  {
+   "id": "melenchon",
+   "name": "Jean-Luc Mélenchon",
+   "party": "La France insoumise"
+  },
+  {
+   "id": "lepen",
+   "name": "Marine Le Pen",
+   "party": "Rassemblement national"
+  },
+  {
+   "id": "glucksmann",
+   "name": "Raphaël Glucksmann",
+   "party": "Place publique"
+  },
+  {
+   "id": "philippe",
+   "name": "Édouard Philippe",
+   "party": "Horizons"
+  },
+  {
+   "id": "attal",
+   "name": "Gabriel Attal",
+   "party": "Renaissance"
+  },
+  {
+   "id": "retailleau",
+   "name": "Bruno Retailleau",
+   "party": "Les Républicains"
+  },
+  {
+   "id": "zemmour",
+   "name": "Éric Zemmour",
+   "party": "Reconquête"
+  },
+  {
+   "id": "roussel",
+   "name": "Fabien Roussel",
+   "party": "Parti communiste français"
+  }
+ ],
+ "questions": [
+  {
+   "id": "smic",
+   "theme": "Salaires",
+   "question": "Le SMIC net doit-il être porté à environ 1 700 € par mois, ou vaut-il mieux baisser les cotisations sans hausse du SMIC ?",
+   "options": [
+    {
+     "label": "SMIC à environ 1 700 € net",
+     "scores": {
+      "melenchon": 1,
+      "glucksmann": 1,
+      "roussel": 1,
+      "zemmour": 0.5,
+      "lepen": 0,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0
+     }
+    },
+    {
+     "label": "Baisser cotisations / CSG sur le travail, sans hausse du SMIC",
+     "scores": {
+      "zemmour": 1,
+      "attal": 1,
+      "lepen": 0.5,
+      "retailleau": 0.5,
+      "philippe": 0.5,
+      "glucksmann": 0.5,
+      "melenchon": 0,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Pas de hausse du SMIC, priorité aux heures supplémentaires exonérées",
+     "scores": {
+      "philippe": 1,
+      "retailleau": 1,
+      "lepen": 0.5,
+      "attal": 0.5,
+      "zemmour": 0.5,
+      "melenchon": 0,
+      "glucksmann": 0,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "SMIC 1 700 € net immédiatement (programme LFI, nov. 2026).",
+    "lepen": "Pas de hausse du SMIC ; hausses de salaire exonérées jusqu'à 3 SMIC.",
+    "glucksmann": "SMIC 1 700 € net, associé à une baisse de CSG (2026).",
+    "philippe": "Pas de hausse du SMIC ; heures sup. exonérées.",
+    "attal": "« Droit au brut » : baisse cotisations/CSG, +250 € net au salaire médian.",
+    "retailleau": "Refuse la revalorisation du SMIC ; baisse de cotisations.",
+    "zemmour": "Supprimer la CSG d'activité, SMIC net porté vers 1 700 € selon lui.",
+    "roussel": "SMIC 1 700 € net / 2 200 € brut (2026)."
+   }
+  },
+  {
+   "id": "retraite",
+   "theme": "Retraite",
+   "question": "À quel âge doit-on pouvoir partir à la retraite à taux plein ?",
+   "options": [
+    {
+     "label": "60 ans",
+     "scores": {
+      "melenchon": 1,
+      "roussel": 1,
+      "glucksmann": 0.5,
+      "lepen": 0.5,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "62 ans",
+     "scores": {
+      "lepen": 1,
+      "glucksmann": 1,
+      "melenchon": 0.5,
+      "roussel": 0.5,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "64 à 65 ans",
+     "scores": {
+      "philippe": 1,
+      "retailleau": 1,
+      "zemmour": 1,
+      "attal": 0.5,
+      "melenchon": 0,
+      "lepen": 0,
+      "glucksmann": 0,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Pas d'âge légal, seulement la durée de cotisation",
+     "scores": {
+      "attal": 1,
+      "philippe": 0.5,
+      "melenchon": 0,
+      "lepen": 0,
+      "glucksmann": 0,
+      "retailleau": 0,
+      "zemmour": 0,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Retour à 62 ans puis 60 ans / 40 annuités.",
+    "lepen": "62 ans / 42 annuités ; 60 ans / 40 si début avant 20 ans.",
+    "glucksmann": "Retour à 62 ans, pas 60 ; anticipations dès 60 ans si pénibilité.",
+    "philippe": "65 ans et 45 annuités en moins de 10 ans.",
+    "attal": "Sans âge légal : durée de cotisation, décote/surcote, points.",
+    "retailleau": "63 ans avec décote, taux plein à 65 ans indexé.",
+    "zemmour": "64 ans en 2032, 65 ans en 2036, puis indexation.",
+    "roussel": "60 ans à taux plein."
+   }
+  },
+  {
+   "id": "capitalisation",
+   "theme": "Retraite",
+   "question": "Faut-il ajouter un pilier de retraite par capitalisation ?",
+   "options": [
+    {
+     "label": "Oui, capitalisation en complément ou à terme",
+     "scores": {
+      "philippe": 1,
+      "attal": 1,
+      "retailleau": 1,
+      "zemmour": 1,
+      "lepen": 0.5,
+      "melenchon": 0,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Non, priorité à la répartition",
+     "scores": {
+      "melenchon": 1,
+      "roussel": 1,
+      "glucksmann": 0.5,
+      "lepen": 0,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Répartition, retour à 60 ans.",
+    "lepen": "Pilier de capitalisation évoqué.",
+    "glucksmann": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "philippe": "Capitalisation collective obligatoire.",
+    "attal": "Pilier de capitalisation, 1 000 € par enfant.",
+    "retailleau": "Capitalisation 25-30 % pour les jeunes.",
+    "zemmour": "Transition vers 100 % capitalisation sur 20-30 ans.",
+    "roussel": "Répartition, 60 ans, pension au moins au SMIC."
+   }
+  },
+  {
+   "id": "nucleaire",
+   "theme": "Énergie",
+   "question": "Faut-il sortir du nucléaire ou relancer la construction de réacteurs ?",
+   "options": [
+    {
+     "label": "Sortie progressive du nucléaire, 100 % renouvelables",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0,
+      "glucksmann": 0,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Poursuivre et construire de nouveaux réacteurs",
+     "scores": {
+      "lepen": 1,
+      "glucksmann": 1,
+      "philippe": 1,
+      "attal": 1,
+      "retailleau": 1,
+      "zemmour": 1,
+      "roussel": 1,
+      "melenchon": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Sortie progressive, arrêt EPR2/SMR, 100 % renouvelables au plus tard 2060.",
+    "lepen": "Grand parc nucléaire, 4e génération.",
+    "glucksmann": "Prolonger les réacteurs et construire de nouvelles unités.",
+    "philippe": "8 EPR supplémentaires en plus des 6 prévus.",
+    "attal": "EPR et petits réacteurs modulaires.",
+    "retailleau": "Prolonger jusqu'à 80 ans, 8 EPR2 de plus, Astrid.",
+    "zemmour": "Au moins 14 EPR2 d'ici 2050 (position 2022).",
+    "roussel": "Accroître la capacité nucléaire, EPR nouvelle génération."
+   }
+  },
+  {
+   "id": "eoliennes",
+   "theme": "Énergie",
+   "question": "Faut-il développer les éoliennes ou arrêter leur soutien public ?",
+   "options": [
+    {
+     "label": "Développer éolien et renouvelables",
+     "scores": {
+      "melenchon": 1,
+      "glucksmann": 1,
+      "roussel": 0.5,
+      "attal": 0.5,
+      "philippe": 0.5,
+      "lepen": 0,
+      "retailleau": 0,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Arrêter projets / soutien public à l'éolien",
+     "scores": {
+      "lepen": 1,
+      "retailleau": 1,
+      "zemmour": 1,
+      "melenchon": 0,
+      "glucksmann": 0,
+      "attal": 0,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Éolien en mer au moins 45 GW en 2050, déploiement à terre.",
+    "lepen": "Arrêter les projets éoliens, démonter des éoliennes.",
+    "glucksmann": "Doubler les renouvelables installées d'ici 2035.",
+    "philippe": "Développer les renouvelables, cible éolienne non précisée.",
+    "attal": "Poursuivre l'éolien en mer.",
+    "retailleau": "Fin du soutien public aux nouvelles éoliennes et solaires.",
+    "zemmour": "Supprimer les financements de l'éolien (2024).",
+    "roussel": "Poursuivre l'éolien dans un mix nucléaire + renouvelables."
+   }
+  },
+  {
+   "id": "immigration",
+   "theme": "Immigration",
+   "question": "Quelle orientation pour l'immigration ?",
+   "options": [
+    {
+     "label": "Régulariser des travailleurs sans papiers et ouvrir des voies légales",
+     "scores": {
+      "melenchon": 1,
+      "glucksmann": 0.5,
+      "roussel": 0.5,
+      "lepen": 0,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Réduire fortement, quotas / système à points",
+     "scores": {
+      "attal": 1,
+      "philippe": 1,
+      "retailleau": 0.5,
+      "lepen": 0.5,
+      "zemmour": 0.5,
+      "melenchon": 0,
+      "glucksmann": 0,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Fin du droit du sol et du regroupement familial, référendum",
+     "scores": {
+      "lepen": 1,
+      "zemmour": 1,
+      "retailleau": 0.5,
+      "philippe": 0.5,
+      "melenchon": 0,
+      "glucksmann": 0,
+      "attal": 0,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Régularisations, droit du sol intégral, AME garantie.",
+    "lepen": "Référendum : fin droit du sol et regroupement familial, priorité nationale.",
+    "glucksmann": "Convention citoyenne, régulariser des travailleurs, appliquer les OQTF.",
+    "philippe": "Diviser par deux l'immigration légale, moratoire regroupement familial.",
+    "attal": "Système à points, quotas parlementaires, réduire le regroupement familial.",
+    "retailleau": "Supprimer le droit du sol par référendum, supprimer l'AME.",
+    "zemmour": "−2 millions d'immigrés en 5 ans, fin droit du sol et regroupement familial.",
+    "roussel": "Régulariser les travailleurs sans papiers, voies légales."
+   }
+  },
+  {
+   "id": "ame",
+   "theme": "Santé / immigration",
+   "question": "L'aide médicale d'État (AME) pour les étrangers sans papiers doit-elle être maintenue ou limitée à l'urgence vitale ?",
+   "options": [
+    {
+     "label": "Maintenir / intégrer l'AME",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0,
+      "retailleau": 0,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Limiter à l'aide d'urgence vitale",
+     "scores": {
+      "lepen": 1,
+      "retailleau": 1,
+      "zemmour": 1,
+      "melenchon": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Garantir/intégrer l'AME au régime général.",
+    "lepen": "AME transformée en aide d'urgence vitale.",
+    "glucksmann": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "philippe": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "attal": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "retailleau": "Supprimer l'AME, aide d'urgence (livret immigration, nov. 2026).",
+    "zemmour": "Suppression de l'AME.",
+    "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+   }
+  },
+  {
+   "id": "isf",
+   "theme": "Fiscalité",
+   "question": "Faut-il rétablir un impôt sur la fortune ?",
+   "options": [
+    {
+     "label": "Rétablir l'ISF",
+     "scores": {
+      "melenchon": 1,
+      "roussel": 1,
+      "glucksmann": 0.5,
+      "lepen": 0,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Taxer seulement les très grandes fortunes / méga-héritages",
+     "scores": {
+      "glucksmann": 1,
+      "melenchon": 0.5,
+      "roussel": 0.5,
+      "lepen": 0,
+      "philippe": 0,
+      "attal": 0,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Pas d'ISF, baisser la fiscalité du patrimoine et des successions",
+     "scores": {
+      "philippe": 1,
+      "attal": 1,
+      "retailleau": 1,
+      "zemmour": 1,
+      "lepen": 0.5,
+      "melenchon": 0,
+      "glucksmann": 0,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "ISF renforcé, taxe Zucman 2 % au-delà de 100 M€, héritage plafonné à 12 M€.",
+    "lepen": "Pas d'ISF/Zucman ; impôt sur la fortune financière à la place de l'IFI.",
+    "glucksmann": "Taxer les méga-héritages, contribution 5 % au-delà de 100 M€.",
+    "philippe": "Contre Zucman et hausse des successions.",
+    "attal": "Pas de retour ISF, contre Zucman.",
+    "retailleau": "Zucman « confiscatoire », baisser les successions.",
+    "zemmour": "Supprimer IFI et droits de succession en ligne directe.",
+    "roussel": "Rétablir l'ISF, taxer les gros héritages, exonérer sous 200 000 €."
+   }
+  },
+  {
+   "id": "heritage",
+   "theme": "Fiscalité",
+   "question": "Les droits de succession doivent-ils augmenter pour les très gros héritages ou baisser ?",
+   "options": [
+    {
+     "label": "Taxer davantage les méga-héritages",
+     "scores": {
+      "glucksmann": 1,
+      "melenchon": 1,
+      "roussel": 1,
+      "lepen": 0,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Baisser / supprimer les droits de succession",
+     "scores": {
+      "zemmour": 1,
+      "retailleau": 1,
+      "philippe": 1,
+      "attal": 1,
+      "lepen": 0.5,
+      "melenchon": 0,
+      "glucksmann": 0,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Héritage plafonné à 12 M€.",
+    "lepen": "Exonérer la résidence principale jusqu'à un plafond élevé.",
+    "glucksmann": "Méga-héritages taxés pour baisser la CSG.",
+    "philippe": "Aucune hausse, plafonds de donation relevés.",
+    "attal": "Aucune hausse des droits de succession.",
+    "retailleau": "Baisse des droits, don 150 000 € par enfant de moins de 30 ans.",
+    "zemmour": "Suppression en ligne directe.",
+    "roussel": "Gros héritages taxés, exonération sous 200 000 €."
+   }
+  },
+  {
+   "id": "tva-energie",
+   "theme": "Pouvoir d'achat",
+   "question": "Faut-il baisser la TVA sur l'énergie à 5,5 % ?",
+   "options": [
+    {
+     "label": "Oui, TVA énergie à 5,5 %",
+     "scores": {
+      "lepen": 1,
+      "roussel": 1,
+      "melenchon": 0.5,
+      "glucksmann": 0,
+      "philippe": 0,
+      "attal": 0
+     }
+    },
+    {
+     "label": "Non, aides ciblées plutôt que baisse générale",
+     "scores": {
+      "glucksmann": 1,
+      "attal": 1,
+      "philippe": 0.5,
+      "lepen": 0,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Baisser les taxes sur le carburant sans passer par la TVA",
+     "scores": {
+      "retailleau": 1,
+      "zemmour": 1,
+      "lepen": 0.5,
+      "glucksmann": 0,
+      "philippe": 0,
+      "attal": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "TVA réduite sur produits de première nécessité, taux précis non prononcé.",
+    "lepen": "TVA 20 % → 5,5 % sur électricité, gaz, fioul, carburants.",
+    "glucksmann": "Opposé aux baisses indiscriminées de TVA, aides ciblées.",
+    "philippe": "Refuse la baisse des taxes carburant.",
+    "attal": "Écarte la TVA 5,5 % carburant.",
+    "retailleau": "−15 à −17 centimes/litre via suppression des CEE.",
+    "zemmour": "−40 centimes/litre de taxes carburant.",
+    "roussel": "TVA gaz/électricité à 5,5 %."
+   }
+  },
+  {
+   "id": "prix",
+   "theme": "Pouvoir d'achat",
+   "question": "Faut-il bloquer les prix des produits de première nécessité ?",
+   "options": [
+    {
+     "label": "Oui, bloquer / encadrer les prix essentiels",
+     "scores": {
+      "melenchon": 1,
+      "roussel": 0.5,
+      "glucksmann": 0
+     }
+    },
+    {
+     "label": "TVA à 0 % sur 100 produits essentiels",
+     "scores": {
+      "lepen": 1,
+      "melenchon": 0.5,
+      "glucksmann": 0
+     }
+    },
+    {
+     "label": "Non, aides ciblées, pas de blocage général",
+     "scores": {
+      "glucksmann": 1,
+      "melenchon": 0,
+      "lepen": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Bloquer les prix alimentation, énergie, carburant ; carburant 1,70 €/L max.",
+    "lepen": "TVA 0 % sur 100 produits de première nécessité.",
+    "glucksmann": "Opposé au blocage général, aides ciblées.",
+    "philippe": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "attal": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "roussel": "Carburant bloqué à 1,60 €/L, encadrer les marges."
+   }
+  },
+  {
+   "id": "carburant",
+   "theme": "Pouvoir d'achat",
+   "question": "Pour le prix du carburant, quelle méthode ?",
+   "options": [
+    {
+     "label": "Plafonner le litre (1,60 à 1,70 €)",
+     "scores": {
+      "melenchon": 1,
+      "roussel": 1,
+      "glucksmann": 0,
+      "philippe": 0,
+      "attal": 0
+     }
+    },
+    {
+     "label": "Baisser les taxes de 15 à 40 centimes",
+     "scores": {
+      "retailleau": 1,
+      "zemmour": 1,
+      "lepen": 1,
+      "philippe": 0,
+      "attal": 0,
+      "glucksmann": 0
+     }
+    },
+    {
+     "label": "Aides ciblées aux gros rouleurs, pas de baisse générale",
+     "scores": {
+      "philippe": 1,
+      "attal": 1,
+      "glucksmann": 1,
+      "melenchon": 0,
+      "lepen": 0,
+      "retailleau": 0,
+      "zemmour": 0,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Carburant plafonné à 1,70 €/L.",
+    "lepen": "TVA carburants à 5,5 %.",
+    "glucksmann": "Aides ciblées, encadrer les marges.",
+    "philippe": "Refuse de baisser les taxes, aides ciblées doublées.",
+    "attal": "Refuse la baisse de TVA carburant, aides ciblées.",
+    "retailleau": "−15 à −17 centimes/litre.",
+    "zemmour": "−40 centimes/litre.",
+    "roussel": "Carburant bloqué à 1,60 €/L."
+   }
+  },
+  {
+   "id": "ecole-examen",
+   "theme": "École",
+   "question": "Faut-il un examen / certificat avant l'entrée en 6e et un brevet obligatoire ?",
+   "options": [
+    {
+     "label": "Oui, certificat ou examen d'entrée en 6e, brevet obligatoire",
+     "scores": {
+      "attal": 1,
+      "retailleau": 0.5,
+      "zemmour": 0.5,
+      "melenchon": 0,
+      "glucksmann": 0,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Non, investir dans les enseignants et les effectifs",
+     "scores": {
+      "glucksmann": 1,
+      "roussel": 0.5,
+      "melenchon": 0.5,
+      "philippe": 0.5,
+      "attal": 0
+     }
+    },
+    {
+     "label": "Revenir aux séries / filières au lycée et au bac",
+     "scores": {
+      "lepen": 1,
+      "zemmour": 0.5,
+      "roussel": 0,
+      "melenchon": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Gratuité réelle, scolarité obligatoire jusqu'à 18 ans.",
+    "lepen": "Retour des séries au bac (programmes 2024-2025).",
+    "glucksmann": "Plan école, enseignants revalorisés, effectifs réduits en primaire.",
+    "philippe": "Autonomie des établissements, enseignants +20 %.",
+    "attal": "Certificat d'études avant la 6e, brevet obligatoire pour la seconde.",
+    "retailleau": "Examen d'entrée en 6e, groupes de niveau.",
+    "zemmour": "Certificat d'études condition d'entrée en 6e (2022).",
+    "roussel": "Bac pro en 4 ans, 90 000 enseignants recrutés."
+   }
+  },
+  {
+   "id": "enseignants",
+   "theme": "École",
+   "question": "Priorité pour l'école ?",
+   "options": [
+    {
+     "label": "Mieux payer et recruter des enseignants",
+     "scores": {
+      "glucksmann": 1,
+      "philippe": 1,
+      "attal": 1,
+      "roussel": 1,
+      "melenchon": 0.5
+     }
+    },
+    {
+     "label": "Autonomie des établissements",
+     "scores": {
+      "philippe": 1,
+      "retailleau": 1,
+      "glucksmann": 0
+     }
+    },
+    {
+     "label": "Priorité aux fondamentaux : français, maths, histoire",
+     "scores": {
+      "lepen": 1,
+      "attal": 0.5,
+      "retailleau": 0.5
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "lepen": "Priorité français/maths/histoire en primaire.",
+    "glucksmann": "Revalorisation des enseignants, baisse des effectifs en primaire.",
+    "philippe": "Enseignants +20 % sur le quinquennat, autonomie.",
+    "attal": "Enseignants +200 à +500 € net/mois.",
+    "retailleau": "1 000 établissements publics « libres ».",
+    "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "roussel": "90 000 enseignants recrutés."
+   }
+  },
+  {
+   "id": "sante",
+   "theme": "Santé",
+   "question": "La Sécurité sociale doit-elle rembourser 100 % des soins prescrits ?",
+   "options": [
+    {
+     "label": "Oui, 100 % Sécu",
+     "scores": {
+      "melenchon": 1,
+      "roussel": 1,
+      "glucksmann": 0
+     }
+    },
+    {
+     "label": "Non, réorganiser l'hôpital et les soins de proximité",
+     "scores": {
+      "glucksmann": 1,
+      "philippe": 0.5,
+      "attal": 0.5,
+      "melenchon": 0,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Économies sur les arrêts maladie, jours de carence",
+     "scores": {
+      "philippe": 1,
+      "retailleau": 1,
+      "attal": 0.5,
+      "melenchon": 0,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "100 % Sécu, suppression des franchises.",
+    "lepen": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "glucksmann": "Fin de la tarification à l'acte, maisons de santé.",
+    "philippe": "3 jours de carence pour tous, 14 000 médecins formés/an.",
+    "attal": "Réponse médicale en 48 h, économies sur arrêts maladie.",
+    "retailleau": "4 Md€ d'économies sur les arrêts maladie d'ici 2032.",
+    "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "roussel": "100 % des soins prescrits, suppression franchises et dépassements."
+   }
+  },
+  {
+   "id": "ric",
+   "theme": "Institutions",
+   "question": "Faut-il un référendum d'initiative citoyenne (RIC), y compris pour révoquer des élus ?",
+   "options": [
+    {
+     "label": "Oui, RIC y compris révocatoire",
+     "scores": {
+      "melenchon": 1,
+      "glucksmann": 0.5,
+      "roussel": 0.5,
+      "lepen": 0,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Initiative citoyenne pour déclencher des référendums, sans révocation",
+     "scores": {
+      "glucksmann": 1,
+      "roussel": 0.5,
+      "melenchon": 0.5
+     }
+    },
+    {
+     "label": "Référendums à l'initiative du président / du Parlement",
+     "scores": {
+      "lepen": 1,
+      "philippe": 0.5,
+      "attal": 0.5,
+      "retailleau": 0.5,
+      "zemmour": 0.5,
+      "melenchon": 0,
+      "glucksmann": 0,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "RIC proposer/abroger, constitution, révocation d'élus.",
+    "lepen": "Référendums présidentiels article 11 ; RIC 2022 non réaffirmé en 2026.",
+    "glucksmann": "Initiative citoyenne déclenchant des référendums locaux et nationaux.",
+    "philippe": "Référendums règle d'or / retraites, RIC non prononcé.",
+    "attal": "Journée annuelle de référendums, pas de RIC prononcé.",
+    "retailleau": "Pas de RIC ; article 11 élargi, seuil RIP abaissé.",
+    "zemmour": "Référendum présidentiel, RIC non prononcé.",
+    "roussel": "Référendum à l'initiative d'un million de citoyens."
+   }
+  },
+  {
+   "id": "institutions",
+   "theme": "Institutions",
+   "question": "Faut-il changer de République / supprimer le 49.3 ?",
+   "options": [
+    {
+     "label": "Assemblée constituante, 6e République",
+     "scores": {
+      "melenchon": 1,
+      "glucksmann": 0.5,
+      "roussel": 0.5
+     }
+    },
+    {
+     "label": "Supprimer le 49.3 et passer à la proportionnelle",
+     "scores": {
+      "glucksmann": 1,
+      "roussel": 1,
+      "melenchon": 1,
+      "lepen": 0.5
+     }
+    },
+    {
+     "label": "Garder la Ve, réduire le nombre de parlementaires",
+     "scores": {
+      "attal": 1,
+      "melenchon": 0,
+      "glucksmann": 0,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Constituante 6e République, abolition 49.3, proportionnelle.",
+    "lepen": "Proportionnelle départementale avec prime majoritaire.",
+    "glucksmann": "Convention citoyenne, fin du 49.3 par censure constructive, proportionnelle.",
+    "philippe": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "attal": "Députés 577→350, sénateurs 348→200.",
+    "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "roussel": "Régime parlementaire, proportionnelle intégrale, abrogation 49.3."
+   }
+  },
+  {
+   "id": "ue",
+   "theme": "Europe",
+   "question": "Quelle Europe ?",
+   "options": [
+    {
+     "label": "Plus d'intégration, décisions à la majorité sans veto",
+     "scores": {
+      "glucksmann": 1,
+      "attal": 1,
+      "philippe": 0.5,
+      "melenchon": 0,
+      "lepen": 0,
+      "retailleau": 0,
+      "zemmour": 0,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Europe des nations, primauté du droit national",
+     "scores": {
+      "lepen": 1,
+      "retailleau": 1,
+      "zemmour": 1,
+      "roussel": 0.5,
+      "melenchon": 0.5,
+      "glucksmann": 0,
+      "attal": 0
+     }
+    },
+    {
+     "label": "Souveraineté européenne : défense, IA, énergie, finance",
+     "scores": {
+      "philippe": 1,
+      "attal": 0.5,
+      "glucksmann": 0.5,
+      "lepen": 0,
+      "zemmour": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Renégocier les traités, désobéir aux règles bloquantes, pas de sortie.",
+    "lepen": "Europe des nations, contribution nette plafonnée à 5 Md€/an.",
+    "glucksmann": "Suppression du veto, majorité qualifiée, fonds défense 500 Md€.",
+    "philippe": "Souveraineté européenne complète.",
+    "attal": "« États-Unis d'Europe » autour d'un noyau dur.",
+    "retailleau": "Rester UE/euro, primauté du droit national.",
+    "zemmour": "Europe des nations, supprimer la Commission (2024).",
+    "roussel": "Refus d'une Europe fédérale."
+   }
+  },
+  {
+   "id": "ukraine",
+   "theme": "Europe / défense",
+   "question": "Faut-il augmenter l'aide à l'Ukraine ?",
+   "options": [
+    {
+     "label": "Oui, soutien militaire et financier renforcé",
+     "scores": {
+      "glucksmann": 1,
+      "philippe": 1,
+      "attal": 1,
+      "retailleau": 1,
+      "melenchon": 0,
+      "lepen": 0,
+      "roussel": 0,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Priorité au cessez-le-feu et à la diplomatie",
+     "scores": {
+      "melenchon": 1,
+      "roussel": 1,
+      "zemmour": 0.5,
+      "glucksmann": 0,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0
+     }
+    },
+    {
+     "label": "Arrêter l'aide financière à l'Ukraine",
+     "scores": {
+      "lepen": 1,
+      "zemmour": 0.5,
+      "glucksmann": 0,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Cessez-le-feu et retrait russe ; accord coalition sur armes défensives.",
+    "lepen": "Arrêter l'aide financière, lever les sanctions contre la Russie.",
+    "glucksmann": "Aide fortement accrue, avoirs russes gelés utilisés.",
+    "philippe": "Aux côtés de l'Ukraine, sans compromissions.",
+    "attal": "Soutien sans relâche, dissuasion avancée.",
+    "retailleau": "Soutien à l'Ukraine, déplacement à Kiev en 2026.",
+    "zemmour": "Cessez-le-feu négocié, opposé aux troupes occidentales.",
+    "roussel": "Diplomatie, cessez-le-feu, refus de l'économie de guerre."
+   }
+  },
+  {
+   "id": "securite",
+   "theme": "Sécurité",
+   "question": "Priorité sécurité ?",
+   "options": [
+    {
+     "label": "Peines planchers et peines courtes dès la première infraction",
+     "scores": {
+      "lepen": 1,
+      "philippe": 1,
+      "retailleau": 1,
+      "zemmour": 1,
+      "attal": 0.5,
+      "melenchon": 0,
+      "glucksmann": 0,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Police de proximité, prévention, médiation",
+     "scores": {
+      "melenchon": 1,
+      "glucksmann": 1,
+      "roussel": 1,
+      "lepen": 0,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Recruter massivement policiers / gendarmes de proximité",
+     "scores": {
+      "roussel": 1,
+      "attal": 0.5,
+      "lepen": 0.5
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Police de proximité, démanteler BAC/BRAV-M.",
+    "lepen": "Peines planchers récidivistes, majorité pénale à 16 ans.",
+    "glucksmann": "Police de proximité prévention/médiation.",
+    "philippe": "Peines planchers graves infractions, 30 000 places de prison.",
+    "attal": "Police municipale systématique, fin remises automatiques.",
+    "retailleau": "Peines planchers et courtes peines rétablies.",
+    "zemmour": "Peines planchers chaque crime/délit, 100 000 places de prison.",
+    "roussel": "60 000 policiers, gendarmes, douaniers de proximité ; contre peines planchers automatiques."
+   }
+  },
+  {
+   "id": "travail",
+   "theme": "Travail",
+   "question": "Quelle durée du travail ?",
+   "options": [
+    {
+     "label": "Aller vers les 32 heures",
+     "scores": {
+      "roussel": 1,
+      "melenchon": 0.5,
+      "glucksmann": 0,
+      "philippe": 0,
+      "retailleau": 0
+     }
+    },
+    {
+     "label": "Maintenir les 35 heures",
+     "scores": {
+      "glucksmann": 1,
+      "melenchon": 0.5,
+      "roussel": 0,
+      "philippe": 0,
+      "retailleau": 0
+     }
+    },
+    {
+     "label": "Sortir des 35 h obligatoires, négocier en entreprise",
+     "scores": {
+      "philippe": 1,
+      "retailleau": 1,
+      "attal": 0.5,
+      "zemmour": 0.5,
+      "melenchon": 0,
+      "glucksmann": 0,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "35 h effectives, 32 h métiers pénibles/nuit, généralisation négociée.",
+    "lepen": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "glucksmann": "Maintien de la durée actuelle.",
+    "philippe": "35 h non obligatoires, accord d'entreprise.",
+    "attal": "Supprimer le plafond de 220 h sup./an, semaine de 4 jours expérimentée.",
+    "retailleau": "Sortir des 35 h, négociation en entreprise.",
+    "zemmour": "Heures sup. exonérées, travailler plus (2022).",
+    "roussel": "32 heures comme horizon à terme."
+   }
+  },
+  {
+   "id": "logement-sru",
+   "theme": "Logement",
+   "question": "La loi SRU qui impose des quotas de logements sociaux doit-elle être renforcée ou abrogée ?",
+   "options": [
+    {
+     "label": "Renforcer : quota jusqu'à 30 %, sanctions",
+     "scores": {
+      "melenchon": 1,
+      "roussel": 1,
+      "glucksmann": 0.5,
+      "lepen": 0,
+      "retailleau": 0,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Maintenir en l'aménageant (logement intermédiaire inclus)",
+     "scores": {
+      "attal": 1,
+      "glucksmann": 1,
+      "melenchon": 0,
+      "roussel": 0,
+      "lepen": 0
+     }
+    },
+    {
+     "label": "Abroger / remplacer les quotas",
+     "scores": {
+      "lepen": 1,
+      "retailleau": 1,
+      "zemmour": 0.5,
+      "melenchon": 0,
+      "glucksmann": 0,
+      "attal": 0,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "200 000 logements publics/an, SRU à 30 %.",
+    "lepen": "Abroger la loi SRU, priorité nationale HLM.",
+    "glucksmann": "Défendre SRU 20-25 %, relancer la construction sociale.",
+    "philippe": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "attal": "Logement intermédiaire dans les quotas SRU.",
+    "retailleau": "Remplacer les quotas par des objectifs territoriaux négociés.",
+    "zemmour": "Réserver le logement social aux Français ; abroger SRU (2022).",
+    "roussel": "200 000 logements sociaux/an, SRU 30 % en zone urbaine."
+   }
+  },
+  {
+   "id": "priorite-nationale",
+   "theme": "Logement / aides",
+   "question": "Faut-il une priorité nationale pour le logement social et les aides ?",
+   "options": [
+    {
+     "label": "Oui, priorité / réservé aux Français",
+     "scores": {
+      "lepen": 1,
+      "zemmour": 1,
+      "retailleau": 0.5,
+      "glucksmann": 0,
+      "roussel": 0,
+      "melenchon": 0
+     }
+    },
+    {
+     "label": "Non, pas de tri selon la nationalité",
+     "scores": {
+      "glucksmann": 1,
+      "roussel": 1,
+      "melenchon": 0.5,
+      "lepen": 0,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Conditions de résidence et de travail avant les prestations",
+     "scores": {
+      "retailleau": 1,
+      "lepen": 0.5,
+      "philippe": 0.5,
+      "glucksmann": 0,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "lepen": "Priorité nationale logement social, APL, emploi.",
+    "glucksmann": "Opposition à la priorité nationale dans le logement social.",
+    "philippe": "Immigration légale divisée par deux, prestations non précisées ici.",
+    "attal": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "retailleau": "Prestations familiales après 5 ans de résidence et d'activité.",
+    "zemmour": "Aides et logement social réservés aux Français.",
+    "roussel": "Rejet de la préférence nationale HLM."
+   }
+  },
+  {
+   "id": "dette",
+   "theme": "Dette / dépenses",
+   "question": "Face à la dette, quelle stratégie ?",
+   "options": [
+    {
+     "label": "Grandes économies : 140 à 280 Md€, réduire fonctionnaires",
+     "scores": {
+      "lepen": 1,
+      "philippe": 1,
+      "attal": 1,
+      "retailleau": 1,
+      "zemmour": 1,
+      "melenchon": 0,
+      "glucksmann": 0,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Recettes nouvelles et investissement public massif",
+     "scores": {
+      "melenchon": 1,
+      "glucksmann": 1,
+      "roussel": 1,
+      "lepen": 0,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "106,4 Md€ de recettes nouvelles, 81,7 Md€ de dépenses d'urgence en 2027.",
+    "lepen": "140 Md€ d'économies d'ici 2032, dette 121 % → 112 % du PIB.",
+    "glucksmann": "200 Md€ d'investissements publics sur le quinquennat.",
+    "philippe": "~150 Md€ d'économies, 250 000 postes de fonctionnaires en moins.",
+    "attal": "150 Md€ d'économies, déficit <3 % avant 2032.",
+    "retailleau": "197 Md€ d'économies d'ici 2032, 400 000 postes non remplacés.",
+    "zemmour": "280 Md€ d'économies/an dès 2032, 800 000 emplois publics non renouvelés.",
+    "roussel": "80 Md€ de recettes supplémentaires par an."
+   }
+  },
+  {
+   "id": "fonctionnaires",
+   "theme": "Services publics",
+   "question": "Faut-il réduire le nombre de fonctionnaires ou recruter dans santé, école, police ?",
+   "options": [
+    {
+     "label": "Réduire : non-remplacements, départs volontaires",
+     "scores": {
+      "philippe": 1,
+      "attal": 1,
+      "retailleau": 1,
+      "zemmour": 1,
+      "melenchon": 0,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Recruter dans les services publics de proximité",
+     "scores": {
+      "melenchon": 1,
+      "roussel": 1,
+      "glucksmann": 0.5,
+      "philippe": 0,
+      "retailleau": 0,
+      "zemmour": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Reconstruction hôpital public, police de proximité.",
+    "lepen": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "glucksmann": "Effectifs judiciaires et pénitentiaires renforcés.",
+    "philippe": "250 000 postes en moins.",
+    "attal": "100 000 départs volontaires.",
+    "retailleau": "400 000 postes non remplacés.",
+    "zemmour": "800 000 emplois publics non renouvelés.",
+    "roussel": "100 000 personnels de santé, 90 000 enseignants, 60 000 policiers/gendarmes/douaniers."
+   }
+  },
+  {
+   "id": "famille",
+   "theme": "Famille",
+   "question": "Allocation familiale dès le premier enfant ?",
+   "options": [
+    {
+     "label": "Oui, dès le premier enfant (240 à 350 €/mois selon les programmes)",
+     "scores": {
+      "philippe": 1,
+      "retailleau": 1,
+      "roussel": 1
+     }
+    },
+    {
+     "label": "Revaloriser les allocations existantes",
+     "scores": {
+      "melenchon": 1,
+      "roussel": 0.5
+     }
+    },
+    {
+     "label": "Réserver les prestations familiales aux Français",
+     "scores": {
+      "zemmour": 1,
+      "retailleau": 0.5
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Revalorisation de 10 % des allocations.",
+    "lepen": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "glucksmann": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "philippe": "Allocation unique 350 €/mois dès le 1er enfant, dégressive.",
+    "attal": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "retailleau": "Revenu familial 240 €/mois dès le 1er enfant, près de 1 000 € au 3e.",
+    "zemmour": "Prestations familiales réservées aux Français.",
+    "roussel": "Allocations dès le premier enfant, barème non précisé."
+   }
+  },
+  {
+   "id": "service-national",
+   "theme": "Jeunesse",
+   "question": "Un service national obligatoire pour les jeunes ?",
+   "options": [
+    {
+     "label": "Oui, militaire / conscription obligatoire",
+     "scores": {
+      "lepen": 1,
+      "philippe": 1,
+      "retailleau": 0.5,
+      "melenchon": 0.5,
+      "glucksmann": 0,
+      "attal": 0
+     }
+    },
+    {
+     "label": "Oui, civique obligatoire, militaire volontaire",
+     "scores": {
+      "glucksmann": 1,
+      "attal": 1,
+      "philippe": 0.5,
+      "melenchon": 0,
+      "lepen": 0
+     }
+    },
+    {
+     "label": "Non, pas d'obligation",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 0,
+      "glucksmann": 0,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Conscription citoyenne obligatoire de 9 mois, formation militaire initiale.",
+    "lepen": "Service militaire obligatoire de 3 mois.",
+    "glucksmann": "Service civique obligatoire de 10 mois, militaire volontaire.",
+    "philippe": "Service national obligatoire universel, option militaire ou civile.",
+    "attal": "Service civique obligatoire d'un mois avant 25 ans.",
+    "retailleau": "Retour d'un service national obligatoire, forme non précisée.",
+    "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+   }
+  },
+  {
+   "id": "aides-plafond",
+   "theme": "Aides sociales",
+   "question": "Faut-il plafonner le total des aides sociales non contributives ?",
+   "options": [
+    {
+     "label": "Oui, plafond à 70 % du SMIC net par adulte",
+     "scores": {
+      "retailleau": 1,
+      "lepen": 0.5,
+      "zemmour": 0.5
+     }
+    },
+    {
+     "label": "Réserver les aides non contributives aux Français",
+     "scores": {
+      "zemmour": 1,
+      "lepen": 1,
+      "retailleau": 0.5
+     }
+    },
+    {
+     "label": "Non, revaloriser les minima et allocations",
+     "scores": {
+      "melenchon": 0.5,
+      "roussel": 0.5,
+      "retailleau": 0,
+      "zemmour": 0,
+      "lepen": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Revalorisation des allocations familiales de 10 %.",
+    "lepen": "Prestations aux étrangers après 5 ans de travail, priorité nationale.",
+    "glucksmann": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "philippe": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "attal": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "retailleau": "Plafond 70 % du SMIC net, hors handicap/dépendance/vieillesse.",
+    "zemmour": "Aides non contributives réservées aux Français.",
+    "roussel": "Pension au moins au SMIC, allocations dès le 1er enfant."
+   }
+  },
+  {
+   "id": "salaires-indexation",
+   "theme": "Salaires",
+   "question": "Les salaires doivent-ils être indexés sur l'inflation ?",
+   "options": [
+    {
+     "label": "Oui, indexation des salaires sur l'inflation",
+     "scores": {
+      "melenchon": 1,
+      "roussel": 1,
+      "lepen": 0
+     }
+    },
+    {
+     "label": "Hausses de salaire exonérées de cotisations",
+     "scores": {
+      "lepen": 1,
+      "zemmour": 0.5,
+      "attal": 0.5
+     }
+    },
+    {
+     "label": "Heures supplémentaires exonérées",
+     "scores": {
+      "philippe": 1,
+      "retailleau": 1,
+      "zemmour": 0.5
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Indexation des salaires sur l'inflation.",
+    "lepen": "Hausse de 10 % exonérée de cotisations patronales jusqu'à 3 SMIC.",
+    "glucksmann": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "philippe": "Heures sup. exonérées d'impôt et cotisations.",
+    "attal": "Baisse cotisations/CSG, plafond heures sup. supprimé.",
+    "retailleau": "Heures sup. exonérées, baisse de cotisations.",
+    "zemmour": "CSG d'activité supprimée, heures sup. exonérées.",
+    "roussel": "Hausse salariale de 5 % et indexation."
+   }
+  },
+  {
+   "id": "ia",
+   "theme": "Intelligence artificielle",
+   "question": "Que faire face à l'IA et aux robots ?",
+   "options": [
+    {
+     "label": "Taxer IA / robots pour financer la protection sociale",
+     "scores": {
+      "glucksmann": 1,
+      "melenchon": 0,
+      "roussel": 0,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Investir massivement, IA européenne souveraine",
+     "scores": {
+      "philippe": 1,
+      "attal": 1,
+      "retailleau": 1,
+      "glucksmann": 0.5,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Déréguler, compter d'abord sur le privé",
+     "scores": {
+      "zemmour": 1,
+      "lepen": 0.5,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Mission de maîtrise de l'IA, taxe GAFAM renforcée, taxe IA spécifique non prononcée.",
+    "lepen": "Miser sur l'IA, robots pour travaux pénibles.",
+    "glucksmann": "Étendre le financement social à l'IA et aux robots.",
+    "philippe": "Doubler la capacité de calcul en 5 ans, Buy European Tech Act.",
+    "attal": "Plan France 2040 : 200 Md€ sur 10 ans, formation IA.",
+    "retailleau": "Plan IA, doubler les ingénieurs IA, hébergement SecNumCloud.",
+    "zemmour": "Déréguler massivement, robotique contre main-d'œuvre immigrée.",
+    "roussel": "Numérique sous contrôle public, taxe IA spécifique non prononcée."
+   }
+  },
+  {
+   "id": "vehicules-electriques",
+   "theme": "Automobile",
+   "question": "Quelle politique pour les voitures électriques ?",
+   "options": [
+    {
+     "label": "Un million de petites voitures électriques aidées / leasing social",
+     "scores": {
+      "roussel": 1,
+      "glucksmann": 1,
+      "attal": 0.5,
+      "melenchon": 0.5
+     }
+    },
+    {
+     "label": "TVA à 5,5 % sur les véhicules électriques",
+     "scores": {
+      "attal": 1,
+      "roussel": 0.5,
+      "glucksmann": 0.5
+     }
+    },
+    {
+     "label": "Revenir sur l'interdiction des thermiques neuves en 2035",
+     "scores": {
+      "lepen": 1,
+      "zemmour": 0.5,
+      "melenchon": 0,
+      "glucksmann": 0,
+      "roussel": 0,
+      "attal": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Production française convertie à l'électrique d'ici 2032.",
+    "lepen": "Revenir sur l'interdiction des thermiques neuves en 2035.",
+    "glucksmann": "1 million de petites voitures électriques en leasing social à 100 €/mois.",
+    "philippe": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "attal": "TVA VE à 5,5 % pendant 5 ans, leasing social étendu.",
+    "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "zemmour": "Droits sur VE chinoises, 2035 non prononcé en 2026.",
+    "roussel": "1 million de petits VE à moins de 10 000 € avec aides."
+   }
+  },
+  {
+   "id": "zfe",
+   "theme": "Automobile / écologie",
+   "question": "Faut-il supprimer les zones à faibles émissions (ZFE) ?",
+   "options": [
+    {
+     "label": "Oui, supprimer les ZFE",
+     "scores": {
+      "lepen": 1,
+      "retailleau": 1,
+      "zemmour": 1
+     }
+    },
+    {
+     "label": "Non, transition écologique avec aides",
+     "scores": {
+      "melenchon": 0.5,
+      "glucksmann": 0.5,
+      "attal": 0.5,
+      "lepen": 0,
+      "retailleau": 0,
+      "zemmour": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Conversion électrique de l'automobile française.",
+    "lepen": "Supprimer les ZFE.",
+    "glucksmann": "Leasing social voiture électrique.",
+    "philippe": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "attal": "TVA VE réduite, leasing social.",
+    "retailleau": "Abroger les ZFE.",
+    "zemmour": "Supprimer ZFE et restrictions de circulation.",
+    "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+   }
+  },
+  {
+   "id": "loyers",
+   "theme": "Logement",
+   "question": "Faut-il encadrer les loyers ?",
+   "options": [
+    {
+     "label": "Oui, encadrement des loyers",
+     "scores": {
+      "melenchon": 1,
+      "philippe": 0
+     }
+    },
+    {
+     "label": "Non, renforcer les droits des propriétaires",
+     "scores": {
+      "philippe": 1,
+      "melenchon": 0
+     }
+    },
+    {
+     "label": "Garantie universelle des loyers pour jeunes / étudiants",
+     "scores": {
+      "attal": 1,
+      "philippe": 0.5
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Encadrement des loyers, 200 000 logements publics/an.",
+    "lepen": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "glucksmann": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "philippe": "Contre l'encadrement des loyers, droits des propriétaires renforcés.",
+    "attal": "Garantie universelle des loyers jeunes/étudiants, programmation logement.",
+    "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+   }
+  },
+  {
+   "id": "defense",
+   "theme": "Défense",
+   "question": "Quel effort de défense ?",
+   "options": [
+    {
+     "label": "Fonds / effort européen commun massif",
+     "scores": {
+      "glucksmann": 1,
+      "attal": 1,
+      "philippe": 1
+     }
+    },
+    {
+     "label": "Diplomatie, refus de l'économie de guerre",
+     "scores": {
+      "roussel": 1,
+      "melenchon": 0.5,
+      "glucksmann": 0,
+      "attal": 0,
+      "philippe": 0
+     }
+    },
+    {
+     "label": "Souveraineté nationale d'abord",
+     "scores": {
+      "lepen": 0.5,
+      "zemmour": 0.5,
+      "retailleau": 0.5,
+      "glucksmann": 0,
+      "attal": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Cessez-le-feu Ukraine, sortie de l'OTAN dans l'accord coalition.",
+    "lepen": "Europe des nations, arrêter l'aide financière à l'Ukraine.",
+    "glucksmann": "Fonds européen de défense de 500 Md€.",
+    "philippe": "Souveraineté européenne défense.",
+    "attal": "Dissuasion nucléaire avancée comme parapluie européen.",
+    "retailleau": "Soutien Ukraine, primauté du droit national.",
+    "zemmour": "Europe des nations, cessez-le-feu négocié.",
+    "roussel": "Refus de l'économie de guerre et de l'alignement OTAN."
+   }
+  },
+  {
+   "id": "immigration-legale",
+   "theme": "Immigration",
+   "question": "L'immigration légale doit-elle être divisée par deux ?",
+   "options": [
+    {
+     "label": "Oui, diviser par deux l'immigration légale",
+     "scores": {
+      "philippe": 1,
+      "attal": 0.5,
+      "lepen": 0.5,
+      "zemmour": 0.5,
+      "melenchon": 0,
+      "glucksmann": 0,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Quotas votés et système à points",
+     "scores": {
+      "attal": 1,
+      "philippe": 0.5,
+      "melenchon": 0,
+      "glucksmann": 0,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Voies légales et régularisations",
+     "scores": {
+      "melenchon": 1,
+      "glucksmann": 1,
+      "roussel": 1,
+      "philippe": 0,
+      "attal": 0,
+      "lepen": 0,
+      "zemmour": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Régularisations, carte de séjour 10 ans.",
+    "lepen": "Fin droit du sol et regroupement familial par référendum.",
+    "glucksmann": "Voies légales de travail, régulariser des travailleurs.",
+    "philippe": "Moins de 200 000 titres/an, immigration légale divisée par deux.",
+    "attal": "Système à points type Canada, quotas parlementaires.",
+    "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "zemmour": "Immigration négative, −2 millions en 5 ans.",
+    "roussel": "Voies légales et sécurisées, régulariser les travailleurs."
+   }
+  },
+  {
+   "id": "semaine-4-jours",
+   "theme": "Travail",
+   "question": "Expérimenter la semaine de 4 jours ?",
+   "options": [
+    {
+     "label": "Oui, expérimenter la semaine de 4 jours",
+     "scores": {
+      "attal": 1,
+      "roussel": 0.5,
+      "melenchon": 0.5
+     }
+    },
+    {
+     "label": "Aller vers 32 heures sans baisse de salaire",
+     "scores": {
+      "roussel": 1,
+      "melenchon": 0.5,
+      "glucksmann": 0,
+      "attal": 0
+     }
+    },
+    {
+     "label": "Travailler plus : heures sup. libres et exonérées",
+     "scores": {
+      "philippe": 1,
+      "retailleau": 1,
+      "zemmour": 0.5,
+      "attal": 0.5,
+      "roussel": 0,
+      "melenchon": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "32 h métiers pénibles/nuit, généralisation négociée.",
+    "lepen": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "glucksmann": "Maintien de la durée actuelle du travail.",
+    "philippe": "35 h non obligatoires, heures sup. exonérées.",
+    "attal": "Expérimenter la semaine de 4 jours sans réduction du temps de travail.",
+    "retailleau": "Sortir des 35 h en entreprise.",
+    "zemmour": "Heures sup. exonérées, travailler plus.",
+    "roussel": "32 heures comme horizon, semaine de 32 h sans baisse de salaire (programme repris)."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "L'Hémicycle, fiches candidats, maj 19/12/2026",
+   "url": "https://lhemicycle.com/candidat/marine-le-pen/"
+  },
+  {
+   "name": "Programme L'Avenir en commun, 5e édition 06/11/2026 (relevé)",
+   "url": "https://programmepresidentielle.fr/presidentielle-2027/candidats/jean-luc-melenchon/"
+  },
+  {
+   "name": "Tracker 2027, pages Glucksmann / Mélenchon, crawl 19/12/2026",
+   "url": "https://tracker-2027.vercel.app/candidats/glucksmann.html"
+  },
+  {
+   "name": "Le Rempart, programmes Roussel / Glucksmann / Zemmour, relevés déc. 2026",
+   "url": "https://www.le-rempart.org/presidentielle-2027/fabien-roussel"
+  },
+  {
+   "name": "Le Figaro, temps de travail dans la campagne, 16/12/2026",
+   "url": "https://www.lefigaro.fr/social/du-travailler-plus-aux-32-heures-comment-le-temps-de-travail-s-invite-dans-la-campagne-presidentielle-20261216"
+  },
+  {
+   "name": "Le Monde, IA des candidats, débat 04/12/2026",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html"
+  }
+ ]
+}

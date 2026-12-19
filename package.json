@@ -1,0 +1,1 @@
+{"description":"Boussole politique ludique : pour qui tu vas voter ?","engines":{"node":">=18"},"license":"MIT","main":"server.js","name":"pour-qui-tu-vas-voter","scripts":{"start":"node server.js","test":"node test/simulate.js"},"version":"1.0.0"}
