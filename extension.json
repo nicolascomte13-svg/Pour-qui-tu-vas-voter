@@ -1,0 +1,2375 @@
+{
+ "questions": [
+  {
+   "id": "ext-a-agriculture-pesticides",
+   "theme": "Agriculture et pesticides",
+   "question": "Que faire des pesticides les plus controversés (glyphosate, néonicotinoïdes comme l'acétamipride) ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Les interdire, y compris l'importation de produits qui en contiennent",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0,
+      "glucksmann": 1,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0,
+      "roussel": 1,
+      "lisnard": 0
+     }
+    },
+    {
+     "label": "Autoriser des dérogations encadrées quand le produit est autorisé en Europe et sans alternative pour la filière",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 1,
+      "glucksmann": 0,
+      "philippe": 1,
+      "attal": 1,
+      "retailleau": 1,
+      "zemmour": 1,
+      "roussel": 0,
+      "lisnard": 1
+     }
+    },
+    {
+     "label": "Réduire fortement leur usage par des contrats et incitations, sans interdiction générale",
+     "scores": {
+      "melenchon": 0.5,
+      "lepen": 0.5,
+      "glucksmann": 0.5,
+      "philippe": 0.5,
+      "attal": 0.5,
+      "retailleau": 0.5,
+      "zemmour": 0.5,
+      "roussel": 0.5,
+      "lisnard": 0.5
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Programme L'Avenir en commun (éd. 2025, févr. 2025) : réduire engrais/pesticides, interdire immédiatement glyphosate et néonicotinoïdes et l'importation de productions qui en contiennent.",
+    "lepen": "A voté en 2025 la loi Duplomb puis en juil. 2026 la loi agricole autorisant l'acétamipride par dérogation (scrutins n°2957 et n°8427, relevés déc. 2026) ; RN favorable aux dérogations temporaires sans alternative.",
+    "glucksmann": "Programme Place publique (mars 2026) : interdire les pesticides près des captages d'eau et des écoles et interdire le glyphosate ; soutien à l'interdiction de l'acétamipride (juil. 2026).",
+    "philippe": "Groupe Horizons a voté les lois Duplomb (2025) et agricole (juil. 2026) ; « surtransposition zéro » et suppression des surtranspositions agricoles (2026). Position de 2017 sur les néonicotinoïdes signalée comme ayant évolué.",
+    "attal": "« Pas d'interdiction sans solution » (4 juin 2026) ; a voté la loi Duplomb (2025) et soutient une réintroduction dérogatoire après avis de l'Anses ; programme Renaissance (juil. 2025) : contrats de transition visant -50 % de pesticides d'ici 2030.",
+    "retailleau": "Réautoriser l'acétamipride et aligner les règles sur l'Europe sans exigence nationale supplémentaire (juin-sept. 2026) ; retirer le principe de précaution de la Constitution (sept. 2026).",
+    "zemmour": "Programme européen Reconquête 2024 (position ancienne) : stopper les interdictions sans alternative fiable ; programme 2022 : financer la robotique agricole pour réduire l'usage des pesticides.",
+    "roussel": "Programme 2022 : sortie du glyphosate ; programme commun NFP 2024 : interdire glyphosate et néonicotinoïdes ; groupe PCF contre la loi Duplomb (scrutin n°2957, 8 juil. 2025).",
+    "lisnard": "« Oui, je l'aurais votée » à propos de la loi Duplomb et de l'acétamipride (entretien 7 août 2026) ; usage des pesticides « encadré par la science », pas de règles au-delà de l'Europe (programme, déc. 2026)."
+   }
+  },
+  {
+   "id": "ext-a-mercosur-libre-echange",
+   "theme": "Mercosur et libre-échange",
+   "question": "Que faire de l'accord commercial entre l'Union européenne et le Mercosur ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Le refuser définitivement, ne pas le ratifier et remettre en cause ce type d'accords de libre-échange",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 1,
+      "glucksmann": 1,
+      "philippe": 0.5,
+      "attal": 0.5,
+      "retailleau": 1,
+      "zemmour": 1,
+      "roussel": 1,
+      "lisnard": 0.5
+     }
+    },
+    {
+     "label": "Le refuser en l'état et n'accepter d'accord qu'avec des clauses miroir / une réciprocité des normes",
+     "scores": {
+      "melenchon": 0.5,
+      "lepen": 0.5,
+      "glucksmann": 0.5,
+      "philippe": 1,
+      "attal": 1,
+      "retailleau": 0.5,
+      "zemmour": 0.5,
+      "roussel": 0.5,
+      "lisnard": 1
+     }
+    },
+    {
+     "label": "L'accepter pour développer le libre-échange",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 0,
+      "glucksmann": 0,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0,
+      "roussel": 0,
+      "lisnard": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Programme 2025/2027 : veto français contre tout nouvel accord de libre-échange dont le Mercosur ; « rompre avec les accords internationaux qui augmentent la déforestation : Mercosur… » (7 nov. 2026).",
+    "lepen": "Demande de « refuser un accord contraire aux intérêts de la nation » (4 sept. 2025) ; sortie des traités de libre-échange et exclusion de l'agriculture de ces accords (programme RN 2024, juin 2026).",
+    "glucksmann": "« S'opposer aux traités comme le Mercosur » et imposer des mesures miroirs aux importations agricoles (oct. 2026).",
+    "philippe": "Le groupe Horizons a voté le 27 nov. 2025 la résolution invitant le gouvernement à s'opposer à l'accord UE-Mercosur (Assemblée nationale) ; pas de déclaration personnelle plus précise retrouvée, d'autres comparatifs le classent en soutien sous réciprocité : position à confirmer.",
+    "attal": "Opposition ferme au traité Mercosur en l'état, clauses miroir systématiques dans les accords commerciaux (juin 2026).",
+    "retailleau": "Opposé à l'accord UE-Mercosur ; a menacé de censurer le gouvernement si la France votait pour (relevé nov. 2026).",
+    "zemmour": "« Notre pays doit dire NON à cette trahison ! » à propos de l'accord Mercosur (22 déc. 2025) ; « on importera des produits de merde » (janv. 2026).",
+    "roussel": "« Remettre en cause les traités de libre-échange et ne pas ratifier le MERCOSUR » (août 2025) ; fin des traités de libre-échange au programme 2022.",
+    "lisnard": "Favorable au libre-échange avec des règles communes, mais accord Mercosur jugé « pas signable » en l'état (janv. 2026) ; « instaurer la réciprocité des normes dans les accords commerciaux » (8 juin 2026)."
+   }
+  },
+  {
+   "id": "ext-a-renovation-thermique",
+   "theme": "Rénovation thermique",
+   "question": "Que faire de l'interdiction de louer les passoires thermiques (logements G depuis 2025, F en 2028, E en 2034) ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Maintenir le calendrier d'interdiction et augmenter les aides à la rénovation",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0,
+      "glucksmann": 0.5,
+      "philippe": 0,
+      "retailleau": 0,
+      "zemmour": 0,
+      "roussel": 1,
+      "lisnard": 0
+     }
+    },
+    {
+     "label": "Suspendre / mettre en pause l'interdiction pendant le quinquennat",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 0.5,
+      "glucksmann": 0,
+      "philippe": 1,
+      "retailleau": 0.5,
+      "zemmour": 0.5,
+      "roussel": 0,
+      "lisnard": 0.5
+     }
+    },
+    {
+     "label": "Supprimer les interdictions de louer liées au DPE (DPE indicatif ou bonus-malus incitatif)",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 1,
+      "glucksmann": 0,
+      "philippe": 0.5,
+      "retailleau": 1,
+      "zemmour": 1,
+      "roussel": 0,
+      "lisnard": 1
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Programme (6 nov. 2026) : permis de louer généralisé, interdiction de louer les passoires « réellement » appliquée, grand plan de rénovation des logements.",
+    "lepen": "Fin des interdictions de louer liées au DPE, qui deviendrait un « simple élément indicatif » (13 sept. 2026).",
+    "glucksmann": "Plus d'aides à la rénovation et accélération de la rénovation des passoires thermiques (programme mars 2026) ; pas de position publique identifiée sur le calendrier DPE lui-même au 30 nov. 2026 : score partiel.",
+    "philippe": "Moratoire / pause pendant le quinquennat sur l'interdiction de louer les passoires thermiques (19-20 nov. 2026).",
+    "attal": "Position publique non retrouvée (recherche 20/12/2026) — aucun positionnement DPE/passoires retenu dans les comparatifs au 1er déc. 2026.",
+    "retailleau": "Fin des interdictions de louer liées au DPE (28 mai 2026).",
+    "zemmour": "Supprimer les interdictions de location liées au DPE et les contraintes du DPE (comparatif mis à jour 11 déc. 2026) ; en 2024, supprimer la directive européenne sur la performance des bâtiments (position ancienne).",
+    "roussel": "Garder le calendrier actuel : députés communistes/GDR contre l'assouplissement des interdictions (amendement 17 sept. 2026) ; aide massive à la rénovation (10 Md€/an, chiffre du programme 2022 non confirmé pour 2027).",
+    "lisnard": "Supprimer l'interdiction de louer et la remplacer par un bonus-malus incitatif, réformer le DPE (document du parti, 27 sept. 2026)."
+   }
+  },
+  {
+   "id": "ext-a-train-avion",
+   "theme": "Train et avion",
+   "question": "Comment rééquilibrer avion et train ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Supprimer les vols intérieurs quand le train fait le trajet en moins de 4 heures et taxer davantage l'aérien",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0,
+      "glucksmann": 1,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "lisnard": 0
+     }
+    },
+    {
+     "label": "Taxer/encadrer davantage l'aérien (kérosène, billets, jets) et investir dans le rail, sans suppression généralisée des vols intérieurs",
+     "scores": {
+      "melenchon": 0.5,
+      "lepen": 0,
+      "glucksmann": 0.5,
+      "philippe": 0.5,
+      "attal": 0,
+      "retailleau": 0.5,
+      "lisnard": 0.5
+     }
+    },
+    {
+     "label": "Ne pas alourdir, voire réduire, les taxes sur les billets d'avion",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 1,
+      "glucksmann": 0,
+      "philippe": 1,
+      "attal": 1,
+      "retailleau": 1,
+      "lisnard": 0.5
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Programme LFI (janv. 2025, repris 6 nov. 2026) : supprimer les vols intérieurs quand l'alternative en train est inférieure à quatre heures, interdire les vols de nuit 23h-6h, renationaliser la SNCF.",
+    "lepen": "A voté contre la taxe de solidarité sur les billets d'avion (TSBA) et se dit prête à revenir sur cette taxation (grand oral du tourisme, 1er déc. 2026).",
+    "glucksmann": "Projet Place publique « Acte I » (juin 2025) : étendre l'interdiction des vols intérieurs avec alternative ferroviaire viable, supprimer les exonérations de TVA et de taxe sur le kérosène, taxer jets privés/yachts/SUV ; plan rail national (mars 2026).",
+    "philippe": "S'est engagé à ne pas alourdir la fiscalité aérienne (grand oral du tourisme, 1er déc. 2026).",
+    "attal": "Veut revenir sur la hausse de la TSBA sur les billets d'avion, jugée pénalisante pour le trafic aérien français (1er déc. 2026).",
+    "retailleau": "Juge incompatible d'être la première destination touristique et le pays qui taxe le plus les liaisons aériennes ; baisse des taxes « à mesure que les économies le permettront » (1er déc. 2026).",
+    "zemmour": "Position publique non retrouvée (recherche 20/12/2026)",
+    "roussel": "Position publique non retrouvée (recherche 20/12/2026)",
+    "lisnard": "A relayé une critique des effets économiques de la TSBA (« l'État croyait gagner 850 millions, en réalité il a perdu 1,6 milliard ») sans déclaration directe retrouvée au grand oral du tourisme du 1er déc. 2026 : score partiel."
+   }
+  },
+  {
+   "id": "ext-a-autoroutes-peages",
+   "theme": "Autoroutes et péages",
+   "question": "Que faire des autoroutes à la fin des concessions privées (2031-2036) ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Reprendre les autoroutes en gestion publique (renationalisation) pour baisser les péages et réinvestir les recettes",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 1,
+      "glucksmann": 0.5,
+      "roussel": 1
+     }
+    },
+    {
+     "label": "Renouveler des concessions encadrées en affectant les recettes des péages à la mobilité durable",
+     "scores": {
+      "melenchon": 0.5,
+      "lepen": 0.5,
+      "glucksmann": 1,
+      "roussel": 0.5
+     }
+    },
+    {
+     "label": "Maintenir un modèle de concessions privées remises en concurrence",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 0,
+      "glucksmann": 0,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Programme LFI (janv. 2025, repris nov. 2026) : renationaliser les autoroutes ; dénonce des « tarifs de péage exorbitants » et veut annuler les hausses passées (déc. 2026).",
+    "lepen": "Programme 2022 (position ancienne, réaffirmée depuis par le RN) : renationaliser les autoroutes pour baisser les péages de 10 à 15 %.",
+    "glucksmann": "Livre programmatique Place publique « L'Acte 1 » (2025) : « repenser le système autoroutier », affecter les recettes des péages à la mobilité durable, moratoire sur les grands projets autoroutiers (mars 2026) ; la nationalisation est portée par le PS allié, pas explicitement par lui.",
+    "philippe": "Position publique non retrouvée (recherche 20/12/2026) — cité parmi les candidats ne s'étant pas encore positionnés sur la gestion des autoroutes (nov.-déc. 2026).",
+    "attal": "Position publique non retrouvée (recherche 20/12/2026) — cité parmi les candidats ne s'étant pas encore positionnés sur la renationalisation des autoroutes (26 nov. 2026).",
+    "retailleau": "Position publique non retrouvée (recherche 20/12/2026)",
+    "zemmour": "Position publique non retrouvée (recherche 20/12/2026) — cité parmi les candidats ne s'étant pas encore positionnés sur la renationalisation des autoroutes (26 nov. 2026).",
+    "roussel": "A plaidé par le passé pour la renationalisation des autoroutes (relevé 26 nov. 2026, position ancienne) ; renationaliser les entreprises stratégiques privatisées dont les autoroutes.",
+    "lisnard": "Position publique non retrouvée (recherche 20/12/2026) — cité parmi les candidats ne s'étant pas encore exprimés sur la gestion des autoroutes (déc. 2026)."
+   }
+  },
+  {
+   "id": "ext-a-deserts-medicaux",
+   "theme": "Déserts médicaux et installation des médecins",
+   "question": "Comment lutter contre les déserts médicaux ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Réguler l'installation des médecins : limiter/conventionnement sélectif dans les zones déjà bien dotées",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0,
+      "glucksmann": 1,
+      "philippe": 0.5,
+      "attal": 0,
+      "retailleau": 0.5,
+      "zemmour": 0,
+      "roussel": 1,
+      "lisnard": 0
+     }
+    },
+    {
+     "label": "Incitations renforcées et mesures ciblées (médecins salariés, semaine obligatoire en zone sous-dotée) sans régulation générale",
+     "scores": {
+      "melenchon": 0.5,
+      "lepen": 0.5,
+      "glucksmann": 0.5,
+      "philippe": 1,
+      "attal": 0.5,
+      "retailleau": 1,
+      "zemmour": 1,
+      "roussel": 0.5,
+      "lisnard": 0.5
+     }
+    },
+    {
+     "label": "Garder la liberté d'installation et miser sur les incitations et la formation",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 1,
+      "glucksmann": 0,
+      "philippe": 0,
+      "attal": 1,
+      "retailleau": 0.5,
+      "zemmour": 0.5,
+      "roussel": 0,
+      "lisnard": 1
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Programme (éd. 2025, repris 6 nov. 2026) : « réguler l'installation des médecins », recruter des médecins publics contre les déserts médicaux (oct. 2026).",
+    "lepen": "Programme RN 2024 : former davantage de médecins, supprimer le numerus apertus ; groupe RN abstentionniste sur la loi Garot de régulation (mai 2025), incitations prioritaires.",
+    "glucksmann": "Réguler l'installation des médecins dans les zones sur-dotées (comparatif santé mis à jour 11 déc. 2026) ; projet Place publique (juin 2025) : solutions locales, centres/maisons de santé, soutien à l'installation — formulations divergentes selon les sources.",
+    "philippe": "Programme santé (26 nov. 2026) : « obligation de solidarité » d'au moins une semaine par an en zone manquant de soignants ; un an de négociation territoriale, puis installation en zone bien dotée conditionnée au départ d'un confrère en cas d'échec.",
+    "attal": "« Imposer aux généralistes leur lieu d'installation serait contre-productif » (5 oct. 2026) ; priorité au nombre de médecins formés et aux incitations.",
+    "retailleau": "Sources divergentes : liberté d'installation avec incitations territoriales et sans contrainte coercitive excessive (comparatif 11 déc. 2026), mais programme 2027 cité comme misant sur « la régulation de l'installation là où l'offre manque » (2 déc. 2026) : score intermédiaire.",
+    "zemmour": "Programme 2022 (position ancienne) : 1 000 médecins salariés par l'État pour les déserts médicaux ; opposé à la restriction de la liberté d'installation.",
+    "roussel": "Conventionnement sélectif : en zone dense, un médecin ne s'installe que si un autre part à la retraite (programme 2022 repris en 2026) ; centres de santé publics avec médecins salariés.",
+    "lisnard": "Liberté d'installation des médecins, incitation fiscale à s'installer en zones sous-dotées, conventionnement différencié selon les besoins locaux (programme 2026)."
+   }
+  },
+  {
+   "id": "ext-a-fin-de-vie",
+   "theme": "Fin de vie",
+   "question": "Que faire du droit à l'aide à mourir créé par la loi de 2026 (conditions strictes) ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Aller plus loin : inscrire le droit de mourir, y compris avec assistance, dans la Constitution",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0,
+      "glucksmann": 0.5,
+      "philippe": 0,
+      "attal": 0.5,
+      "retailleau": 0,
+      "zemmour": 0,
+      "roussel": 0,
+      "lisnard": 0
+     }
+    },
+    {
+     "label": "Appliquer la loi de 2026, strictement encadrée, en développant les soins palliatifs",
+     "scores": {
+      "melenchon": 0.5,
+      "lepen": 0.5,
+      "glucksmann": 1,
+      "philippe": 1,
+      "attal": 1,
+      "retailleau": 0.5,
+      "zemmour": 0,
+      "roussel": 1,
+      "lisnard": 0
+     }
+    },
+    {
+     "label": "S'y opposer : référendum, abrogation ou priorité exclusive aux soins palliatifs",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 1,
+      "glucksmann": 0,
+      "philippe": 0.5,
+      "attal": 0,
+      "retailleau": 1,
+      "zemmour": 1,
+      "roussel": 0,
+      "lisnard": 1
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Programme 2027 : ajouter dans la Constitution le droit de mourir dans la dignité « y compris avec assistance » et l'accès garanti aux soins palliatifs.",
+    "lepen": "A voté contre la loi d'aide à mourir (15 juil. 2026), jugeant les protections insuffisantes, mais ne reviendrait pas dessus selon Europe 1 (déc. 2026).",
+    "glucksmann": "Soutient la loi de 2026, votée par le groupe Socialistes et apparentés (27 mai et 15 juil. 2026).",
+    "philippe": "Réservé en 2025 (« je sais que j'aurais aidé mon père »), groupe Horizons divisé au vote du 15 juil. 2026, mais présenté en déc. 2026 comme soutenant la loi de 2026 / ne voulant pas revenir dessus.",
+    "attal": "Se félicite de l'adoption de la loi créant un droit à l'aide à mourir, « nouveau droit » strictement encadré (2026), avec davantage de soins palliatifs.",
+    "retailleau": "A mené l'opposition au Sénat et réclamé un référendum avant l'adoption (2026) ; aucun candidat principal, lui compris, ne prévoit d'abroger la loi selon Europe 1 (déc. 2026).",
+    "zemmour": "Opposé à l'aide à mourir ; seul candidat dont une source atteste la promesse d'abroger la loi de 2026 (relevé 17 déc. 2026).",
+    "roussel": "Soutient le droit à l'aide à mourir, qui doit rester une exception et jamais un choix par défaut faute de soins palliatifs (30 juin 2026).",
+    "lisnard": "Opposé à un droit à l'aide active à mourir (2025)."
+   }
+  },
+  {
+   "id": "ext-a-cannabis",
+   "theme": "Cannabis",
+   "question": "Quel statut pour le cannabis ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Légaliser et encadrer la production, la vente et la consommation (par exemple sous monopole d'État)",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0,
+      "glucksmann": 0.5,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Ouvrir un débat démocratique / une convention citoyenne, ou dépénaliser l'usage sans légaliser la vente",
+     "scores": {
+      "melenchon": 0.5,
+      "lepen": 0,
+      "glucksmann": 1,
+      "philippe": 0,
+      "attal": 0.5,
+      "retailleau": 0,
+      "zemmour": 0,
+      "roussel": 1
+     }
+    },
+    {
+     "label": "Maintenir l'interdiction et sanctionner consommateurs et trafics",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 1,
+      "glucksmann": 0,
+      "philippe": 1,
+      "attal": 0,
+      "retailleau": 1,
+      "zemmour": 1,
+      "roussel": 0.5
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Programme 2027 (nov. 2026) : « légaliser et encadrer par un monopole d'État la consommation, la production et la vente de cannabis » à des fins médicales et récréatives.",
+    "lepen": "Programme RN 2024 : durcir la lutte contre le trafic et la consommation de drogue ; cosignature en janv. 2022 d'un amendement supprimant un article de légalisation du cannabis (position ancienne confirmée par le programme).",
+    "glucksmann": "Projet Place publique (oct. 2026) : convention citoyenne sur la politique des drogues, « notamment la question de la légalisation du cannabis », sans trancher.",
+    "philippe": "Programme : « ni dépénalisation ni légalisation », amendes pour les consommateurs de stupéfiants (nov. 2026).",
+    "attal": "Rien sur le cannabis dans le programme 2027 (relevé 2 déc. 2026) ; favorable à un débat autour de la légalisation en 2019 (position ancienne) : score partiel.",
+    "retailleau": "Opposé à la légalisation du cannabis : « cette voie-là, c'est la voie de l'échec » (févr. 2025, comme ministre).",
+    "zemmour": "« Je suis contre la légalisation du cannabis » (déc. 2021, position ancienne ; en mai 2021 il s'était demandé s'il fallait envisager une « légalisation ordonnée ») ; rien dans le programme 2027 relevé au 2 déc. 2026.",
+    "roussel": "Programme 2022 : légalisation ou dépénalisation renvoyées à un « débat démocratique » sans trancher ; résumé ultérieur « dépénalisation oui, légalisation non ».",
+    "lisnard": "Position publique non retrouvée (recherche 20/12/2026) — rien sur la légalisation dans le programme, mesures contre le narcotrafic seulement (relevé 2 déc. 2026)."
+   }
+  },
+  {
+   "id": "ext-a-prison-narcotrafic",
+   "theme": "Prison et narcotrafic",
+   "question": "Quelle priorité face à la surpopulation carcérale et au narcotrafic ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Construire massivement des places de prison et durcir les peines (peines planchers, fin des réductions automatiques)",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 1,
+      "glucksmann": 0,
+      "philippe": 0.5,
+      "attal": 0.5,
+      "retailleau": 0.5,
+      "zemmour": 1,
+      "roussel": 0,
+      "lisnard": 1
+     }
+    },
+    {
+     "label": "Réguler la population carcérale, développer peines alternatives/réinsertion et rénover les prisons sans construction massive",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0,
+      "glucksmann": 1,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0,
+      "roussel": 1,
+      "lisnard": 0
+     }
+    },
+    {
+     "label": "Réponse ciblée sur le narcotrafic (moyens d'enquête, régime d'exception encadré, exécution rapide des peines)",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 0.5,
+      "glucksmann": 0.5,
+      "philippe": 1,
+      "attal": 1,
+      "retailleau": 1,
+      "zemmour": 0.5,
+      "roussel": 0.5,
+      "lisnard": 0.5
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Programme (6 nov. 2026) : « sortir de la logique du tout carcéral », « mécanisme contraignant de régulation carcérale » contre la surpopulation ; pas de programme de construction de places.",
+    "lepen": "Contre-budget RN pour 2027 (6 oct. 2026) : construction de 30 000 places de prison ; peines planchers pour les récidivistes (programme RN 2024).",
+    "glucksmann": "Projet Place publique (juin 2025, programme mars 2026) : prisons rénovées et dignes, peines adaptées, justice restaurative et TIG, renforcement des moyens d'enquête contre le narcotrafic ; pas de nombre de places annoncé.",
+    "philippe": "« État d'urgence » contre le narcotrafic limité dans le temps et sous contrôle d'un juge (sept. 2026), peines courtes dès la première infraction dans des établissements dédiés, 30 000 places de prison annoncées (2026).",
+    "attal": "Déployer de nouveaux moyens contre le narcotrafic et accélérer l'exécution des peines, fin des remises de peine (2026) ; classé plutôt favorable à la construction de places.",
+    "retailleau": "« État d'urgence » contre le narcotrafic dans les quartiers concernés, rétablir peines planchers et courtes peines (2026) ; 20 000 places de prison supplémentaires (comparatif 11 déc. 2026).",
+    "zemmour": "Programme 2022 (position ancienne) : peines planchers pour chaque crime et délit, perpétuité réelle pour les plus graves, places de prison supplémentaires (10 000 selon un comparatif, 100 000 en 24 mois selon un autre : chiffres divergents) ; renvoyer les détenus étrangers (sept. 2026).",
+    "roussel": "Opposé à l'automaticité des peines planchers ; plan de sauvetage de la justice et prisons plus humaines (programme 2022, position ancienne) ; moyens pour la justice et les services publics de proximité (2026).",
+    "lisnard": "Construire 20 000 places de prison, rétablir les peines planchers pour les récidivistes, supprimer les réductions de peine automatiques, perpétuité réelle (août-oct. 2026)."
+   }
+  },
+  {
+   "id": "ext-a-laicite-voile-sport",
+   "theme": "Laïcité, voile et signes religieux",
+   "question": "Jusqu'où interdire le voile et les signes religieux ostensibles ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Interdire progressivement le voile dans l'espace public",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 1,
+      "glucksmann": 0,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 1,
+      "roussel": 0,
+      "lisnard": 0
+     }
+    },
+    {
+     "label": "Interdire dans des cadres ciblés : compétitions sportives, sorties scolaires, universités ou mineures",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 0.5,
+      "glucksmann": 0,
+      "philippe": 0.5,
+      "attal": 1,
+      "retailleau": 1,
+      "zemmour": 0.5,
+      "roussel": 0,
+      "lisnard": 1
+     }
+    },
+    {
+     "label": "Ne pas étendre les interdictions au-delà de l'école publique et du service public",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0,
+      "glucksmann": 1,
+      "philippe": 0.5,
+      "attal": 0.5,
+      "retailleau": 0,
+      "zemmour": 0,
+      "roussel": 1,
+      "lisnard": 0.5
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Défend un État laïque mais s'oppose à la réglementation des pratiques religieuses dans la rue (2026) ; députés LFI opposés à l'interdiction du voile des mineures et à son extension dans le sport.",
+    "lepen": "Interdiction progressive du voile islamique, en commençant par les universités, sorties scolaires, fédérations sportives et bâtiments publics, via un projet de loi soumis à référendum (15 oct. 2026).",
+    "glucksmann": "S'oppose à l'interdiction du voile dans l'espace public, jugée « négation même de la laïcité » (oct. 2026) ; laïcité stricte ancrée dans la loi de 1905.",
+    "philippe": "Position ancienne (oct. 2019) : il y aurait « plus efficace » que légiférer sur le voile lors des sorties scolaires ; pas de position 2026 retrouvée : score partiel.",
+    "attal": "Renaissance (mai 2025) : interdire le voile dans l'espace public pour les mineures de moins de 15 ans et créer un délit de contrainte ; exclut en 2026 une interdiction générale pour les femmes adultes, maintient la loi de 2004 et l'interdiction de l'abaya à l'école.",
+    "retailleau": "Interdire les signes religieux dans les compétitions sportives, les sorties scolaires et les universités publiques (2025-2026) ; pas d'interdiction générale dans la rue proposée.",
+    "zemmour": "Défend l'interdiction du voile (et de la kippa) dans l'espace public (2026).",
+    "roussel": "Groupe PCF opposé à l'extension des interdictions du voile, texte combattu en commission (janv. 2026).",
+    "lisnard": "Programme : interdire le voile à l'université, absence de signe religieux ostensible là où la République instruit/juge/administre (tribune déc. 2025) ; mais ne veut pas interdire le voile dans l'espace public, même pour les mineures (LCI, déc. 2025)."
+   }
+  },
+  {
+   "id": "ext-a-audiovisuel-public",
+   "theme": "Audiovisuel public",
+   "question": "Quel avenir pour France Télévisions et Radio France ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Privatiser France Télévisions et Radio France (en gardant éventuellement Arte, l'international, l'outre-mer)",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 1,
+      "glucksmann": 0,
+      "philippe": 0,
+      "retailleau": 0,
+      "zemmour": 1,
+      "roussel": 0,
+      "lisnard": 0
+     }
+    },
+    {
+     "label": "Conserver un audiovisuel public mais le réformer : fusion des structures, économies, missions resserrées",
+     "scores": {
+      "melenchon": 0.5,
+      "lepen": 0.5,
+      "glucksmann": 0.5,
+      "philippe": 1,
+      "retailleau": 1,
+      "zemmour": 0,
+      "roussel": 0.5,
+      "lisnard": 1
+     }
+    },
+    {
+     "label": "Renforcer l'audiovisuel public : financement pérenne et indépendance des rédactions garantis",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0,
+      "glucksmann": 1,
+      "philippe": 0.5,
+      "retailleau": 0.5,
+      "zemmour": 0,
+      "roussel": 1,
+      "lisnard": 0.5
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Programme (nov. 2026) : contribution audiovisuelle « dédiée, universelle et progressive », présidents de France Télévisions et Radio France élus par le Parlement, loi anti-concentration des médias.",
+    "lepen": "Privatisation progressive de France Télévisions et de Radio France, Arte/TV5 Monde/France Médias Monde/INA restant publics (2026) ; dotation ramenée à 300 M€ en 2028 dans le contre-budget RN du 6 oct. 2026.",
+    "glucksmann": "Renforcer l'audiovisuel public et pérenniser son budget sur cinq ans (2026) ; financement pérenne et indépendance des rédactions (7 déc. 2026).",
+    "philippe": "Pas de mesure publiée, mais juge « légitime » un service public de l'information et sa disparition « dangereuse » pour le débat public (7 déc. 2026).",
+    "attal": "Position publique non retrouvée (recherche 20/12/2026) — pas de mesure publiée sur l'audiovisuel public au 7 déc. 2026 (éducation aux médias seulement).",
+    "retailleau": "S'oppose à la privatisation mais propose de fusionner les structures, « retour aux missions essentielles » et réduction du budget (7 déc. 2026) ; économies sur la culture et l'audiovisuel public (oct. 2026).",
+    "zemmour": "Privatisation totale de l'audiovisuel public et suppression de l'Arcom (7 déc. 2026) ; programme 2022 : privatiser les chaînes généralistes et d'information dont France 2 et France Inter.",
+    "roussel": "Financement plus important et garanti dans la durée pour France Télévisions et Radio France, loi protégeant l'audiovisuel public et l'indépendance des médias (programme 2027).",
+    "lisnard": "Conserver un audiovisuel public « à condition qu'il soit populaire et de qualité » (déclaration relevée déc. 2026)."
+   }
+  },
+  {
+   "id": "ext-a-reseaux-sociaux-mineurs",
+   "theme": "Réseaux sociaux et mineurs",
+   "question": "Que faire des réseaux sociaux pour les mineurs ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Interdire l'accès aux réseaux sociaux aux moins de 15 ans",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 0.5,
+      "glucksmann": 1,
+      "philippe": 1,
+      "attal": 1,
+      "retailleau": 0,
+      "zemmour": 0,
+      "lisnard": 0
+     }
+    },
+    {
+     "label": "Pas d'interdiction générale, mais obliger les plateformes à couper les fonctions addictives sur les comptes de mineurs (défilement infini, notifications, likes, publicité ciblée)",
+     "scores": {
+      "melenchon": 0.5,
+      "lepen": 0.5,
+      "glucksmann": 0.5,
+      "philippe": 0.5,
+      "attal": 0.5,
+      "retailleau": 1,
+      "zemmour": 0.5,
+      "lisnard": 1
+     }
+    },
+    {
+     "label": "Pas d'interdiction : responsabilité des parents et protection des libertés, sans vérification d'identité généralisée",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0.5,
+      "glucksmann": 0,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0.5,
+      "zemmour": 1,
+      "lisnard": 0.5
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Contre l'interdiction aux moins de 15 ans, au nom des libertés et des risques de collecte de données par la vérification d'âge (relevé 18 déc. 2026).",
+    "lepen": "Position mitigée relevée le 18 déc. 2026 : signaux divergents dans son camp, députés RN abstentionnistes sur la vérification d'identité alors que Jordan Bardella soutient l'interdiction : score intermédiaire.",
+    "glucksmann": "Interdiction des réseaux sociaux pour les moins de 15 ans inscrite dans « Acte un » (juin 2025) ; défend aussi l'interdiction de TikTok.",
+    "philippe": "Programme santé (26 nov. 2026), « loi Évin des écrans » : pas de réseaux sociaux avant 15 ans, accès à des « réseaux sociaux sûrs » à partir de quinze ans.",
+    "attal": "Défend l'interdiction des réseaux sociaux aux moins de quinze ans, « poison mortel pour nos enfants », et demande un référendum après la censure constitutionnelle de 2026 (tribune, août 2026).",
+    "retailleau": "« Interdire l'accès aux réseaux sociaux, c'est une illusion » (16 sept. 2026) ; obliger les plateformes à couper défilement infini, notifications à minuit et compteurs de likes sur les comptes de mineurs, à l'échelle européenne.",
+    "zemmour": "Contre l'interdiction, la vérification d'âge étant vue comme un moyen de contrôler la population (relevé 18 déc. 2026).",
+    "roussel": "Position publique non retrouvée (recherche 20/12/2026) — ne s'est pas prononcé ; les sénateurs communistes se sont abstenus sur le vote de 2026 (relevé 18 déc. 2026).",
+    "lisnard": "Opposé à l'interdiction, « refuge de l'impuissance publique » (tribune Les Échos, 11 févr. 2026) ; préfère des restrictions comme couper notifications et publicité ciblée pour les mineurs."
+   }
+  },
+  {
+   "id": "chomage-rsa-activite",
+   "theme": "Chômage / RSA",
+   "question": "Assurance chômage et RSA : faut-il abroger les durcissements récents, ou au contraire raccourcir l'indemnisation et conditionner davantage les minima à l'activité ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Abroger les réformes de durcissement, sans condition d'activité pour le RSA",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 1,
+      "glucksmann": 1,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0,
+      "roussel": 1,
+      "lisnard": 0
+     }
+    },
+    {
+     "label": "Durcir : indemnisation plus courte/dégressive, sanctions, RSA conditionné ou limité dans le temps",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 0,
+      "glucksmann": 0,
+      "philippe": 1,
+      "attal": 1,
+      "retailleau": 1,
+      "zemmour": 0.5,
+      "roussel": 0,
+      "lisnard": 0.5
+     }
+    },
+    {
+     "label": "Garder les durées actuelles, miser sur formation et accompagnement sans nouvelle sanction",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 0.5,
+      "glucksmann": 0.5,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0,
+      "roussel": 0,
+      "lisnard": 0.5
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Annuler les réformes Macron de l'assurance chômage, allocation dès le premier jour ; abroger les conditions d'activité et sanctions RSA de la loi plein emploi (LFI, 7 nov. 2026).",
+    "lepen": "Abroger la réforme 2024 de l'assurance chômage (programme RN 2024, repris en 2026) ; pas de position RSA documentée ici.",
+    "glucksmann": "Abroger la réforme Macron de l'assurance chômage (Place publique, Acte I, juin 2025).",
+    "philippe": "Ramener la durée d'indemnisation de 18 à 12 mois pour les moins de 50 ans (oct. 2026).",
+    "attal": "Reprendre/durcir la réforme de l'assurance chômage engagée en 2024 pour inciter au retour à l'emploi (2026).",
+    "retailleau": "Durée maximale 18 → 15 mois, fin d'indemnisation au 3e refus d'offre raisonnable ; revenu d'incitation à l'activité, +250 € dès 15 h de formation/recherche (déc. 2026).",
+    "zemmour": "Limiter à trois ans le RSA des bénéficiaires en capacité de travailler (recensé déc. 2026) ; pas de mesure chômage précise retenue.",
+    "roussel": "Abroger la loi Borne sur l'assurance chômage (programme PCF 2022, toujours affiché en 2026).",
+    "lisnard": "Allocations chômage dégressives, avec vraie formation pour les demandeurs en difficulté (déc. 2026)."
+   }
+  },
+  {
+   "id": "apprentissage-aides",
+   "theme": "Apprentissage",
+   "question": "Apprentissage : où doit aller l'argent public en priorité ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Recentrer les aides sur les premiers niveaux (jusqu'à bac+2/+3) et les métiers en tension, financement selon l'insertion",
+     "scores": {
+      "melenchon": 0.5,
+      "lepen": 1,
+      "glucksmann": 0,
+      "philippe": 1,
+      "attal": 0,
+      "retailleau": 1,
+      "zemmour": 0,
+      "lisnard": 0.5
+     }
+    },
+    {
+     "label": "Maintenir un effort large à tous les niveaux, avec des règles de financement stables sur plusieurs années",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 0.5,
+      "glucksmann": 0.5,
+      "philippe": 0.5,
+      "attal": 1,
+      "retailleau": 0,
+      "zemmour": 0.5,
+      "lisnard": 0.5
+     }
+    },
+    {
+     "label": "Priorité à la voie professionnelle scolaire publique : encadrer les CFA privés, taxe d'apprentissage réservée au public",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0,
+      "glucksmann": 0,
+      "philippe": 0.5,
+      "attal": 0.5,
+      "retailleau": 0,
+      "zemmour": 0,
+      "lisnard": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Priorité à la reconstruction de la voie pro scolaire ; création de CFA encadrée, taxe d'apprentissage réservée au public (débat Medef, 8 déc. 2026).",
+    "lepen": "Stabiliser et revaloriser les aides à l'apprentissage, limitées jusqu'à bac+3 (débat Medef, 8 déc. 2026).",
+    "glucksmann": "Apprentissage sécurisé, moins de ruptures (représentante, débat Medef 8 déc. 2026 ; pas de programme détaillé du candidat).",
+    "philippe": "« Mettre le paquet » sur l'apprentissage ciblé sur les premiers niveaux et métiers en tension, prépas apprentissage, financements stables (8 déc. 2026).",
+    "attal": "Effort maintenu, dépenses d'avenir, un contrat avec une entreprise pour chaque lycéen professionnel (8 déc. 2026).",
+    "retailleau": "Recentrer jusqu'à bac+2, financement des CFA modulé selon l'insertion, barème national des coûts (8 déc. 2026).",
+    "zemmour": "Exonération de cotisations salariales des apprentis portée à 100 % du SMIC et exonérations maintenues 2 ans si embauche (programme 2022).",
+    "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "lisnard": "Règles de financement de l'apprentissage fixées pour cinq ans (8 déc. 2026)."
+   }
+  },
+  {
+   "id": "universite-selection-frais",
+   "theme": "Université",
+   "question": "Université : sélection à l'entrée et frais d'inscription, quelle direction ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Pas de sélection à l'entrée de la licence, places en plus et gratuité des études",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0,
+      "glucksmann": 0.5,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "roussel": 0.5,
+      "lisnard": 0.5
+     }
+    },
+    {
+     "label": "Sélection assumée dès la première année par chaque université, frais d'inscription plus élevés",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 0.5,
+      "glucksmann": 0,
+      "philippe": 0.5,
+      "attal": 0,
+      "retailleau": 1,
+      "roussel": 0,
+      "lisnard": 0.5
+     }
+    },
+    {
+     "label": "Remplacer/réformer Parcoursup : affectation sur le bac ou les résultats, orientation et critères transparents, sans sélection généralisée",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 1,
+      "glucksmann": 0.5,
+      "philippe": 0.5,
+      "attal": 0.5,
+      "retailleau": 0,
+      "roussel": 0.5,
+      "lisnard": 1
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Abroger Parcoursup et MonMaster, sectorisation sans sélection, 250 000 places, gratuité licence → doctorat (plan LFI 2026).",
+    "lepen": "Supprimer Parcoursup, baccalauréat comme critère unique d'accès au supérieur (vidéo mi-nov. 2026).",
+    "glucksmann": "Supprimer Parcoursup pour le remplacer par un système défini en états généraux de l'orientation (déclarations 2026).",
+    "philippe": "« L'améliorer, oui ; revenir en arrière, non » ; chaque université décidera de son mode de sélection (site de campagne 2026).",
+    "attal": "Faire de Parcoursup un outil d'accompagnement (mentorat, stages), évaluer/fermer les formations les moins porteuses (2026).",
+    "retailleau": "« J'assume la sélection dès la première année », critères par université, 1 000 € en licence et 2 500 € en master (AFP, 27 nov. 2026).",
+    "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "roussel": "Supprimer Parcoursup, le bac garantit une place dans une formation choisie (programme PCF 2022, défendu en oct. 2026).",
+    "lisnard": "Supprimer Parcoursup, affectation sur les résultats scolaires objectifs, libre accès aux filières non contingentées (Livre noir de la bureaucratie, 2026)."
+   }
+  },
+  {
+   "id": "recherche-cir",
+   "theme": "Recherche",
+   "question": "Recherche : que faire du crédit d'impôt recherche (CIR), qui coûte plus de 8 Md€ par an ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Supprimer le CIR et financer directement universités et organismes publics, effort de R&D porté à 3 % du PIB",
+     "scores": {
+      "melenchon": 1,
+      "glucksmann": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "roussel": 0.5
+     }
+    },
+    {
+     "label": "Refonder le CIR : le plafonner pour les grands groupes, le recentrer sur la vraie recherche, sanctuariser les laboratoires publics",
+     "scores": {
+      "melenchon": 0,
+      "glucksmann": 1,
+      "attal": 0,
+      "retailleau": 0.5,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Garantir/sanctuariser le CIR dans une loi de stabilité fiscale, avec contrôles renforcés",
+     "scores": {
+      "melenchon": 0,
+      "glucksmann": 0,
+      "attal": 1,
+      "retailleau": 1,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Supprimer le CIR au profit de dotations récurrentes ; R&D à au moins 3 % du PIB dont 1,5 % public en 2032 ; 40 000 recrutements statutaires (plan LFI 2026).",
+    "lepen": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "glucksmann": "Refonder le CIR en le plafonnant pour les grands groupes ; rattraper en cinq ans le retard d'investissement recherche et sanctuariser les budgets (Place publique, 2025-2026).",
+    "philippe": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "attal": "Loi de stabilité fiscale sur dix ans garantissant la pérennité du CIR (déclaration 2026).",
+    "retailleau": "Sanctuariser le CIR avec des contrôles renforcés (LR, « Produire plus », fév. 2026).",
+    "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "roussel": "Supprimer les aides non contrôlées dont le CIR, remplacé par un crédit bonifié pour recherche et formation des salariés (programme PCF 2022).",
+    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+   }
+  },
+  {
+   "id": "industrie-relocalisation",
+   "theme": "Industrie / relocalisation",
+   "question": "Relocaliser l'industrie : par quel levier principal ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Planification publique : agence de relocalisation par filière, aides conditionnées à l'emploi/relocalisation, protection commerciale et remboursement des aides en cas de délocalisation",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0.5,
+      "glucksmann": 0.5,
+      "philippe": 0,
+      "attal": 0.5,
+      "retailleau": 0,
+      "zemmour": 1,
+      "roussel": 1,
+      "lisnard": 0
+     }
+    },
+    {
+     "label": "Investissement et commande publique : fonds de production, « Buy European », usines nouvelles, sans planification d'État",
+     "scores": {
+      "melenchon": 0.5,
+      "lepen": 0.5,
+      "glucksmann": 1,
+      "philippe": 0.5,
+      "attal": 1,
+      "retailleau": 1,
+      "zemmour": 0,
+      "roussel": 0.5,
+      "lisnard": 0
+     }
+    },
+    {
+     "label": "Compétitivité d'abord : baisser fortement les impôts de production en supprimant les aides aux entreprises, sans conditionnalité",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 0.5,
+      "glucksmann": 0,
+      "philippe": 1,
+      "attal": 0,
+      "retailleau": 0.5,
+      "zemmour": 0.5,
+      "roussel": 0,
+      "lisnard": 1
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Agence pour les relocalisations, plan par filière stratégique, pactes de commande publique avec critères sociaux/écologiques (programme 2026).",
+    "lepen": "Action d'or de l'État dans des entreprises stratégiques, revoir les accords de libre-échange, supprimer CFE/C3S/CVAE (2022-2026).",
+    "glucksmann": "« État d'urgence industriel » face à la Chine, barrières tarifaires, Buy European Act, régions au capital d'entreprises clés (2025-2026).",
+    "philippe": "50 Md€ d'impôts de production en moins contre 50 Md€ d'aides publiques en moins (programme 2026).",
+    "attal": "500 000 emplois industriels, 10 000 usines en dix ans, clauses miroir dans les accords commerciaux (Renaissance 2025-2026).",
+    "retailleau": "Fonds France Production de 600 M€/an géré par les régions, supprimer les règles qui paralysent les entreprises (2026).",
+    "zemmour": "Rétablir des protections douanières, moratoire sur le libre-échange, remboursement intégral des aides si délocalisation (2022-2024).",
+    "roussel": "Planifier la réindustrialisation, aides conditionnées à la relocalisation et à l'emploi en France (débat Medef, 27 août 2026).",
+    "lisnard": "Contre les aides publiques aux entreprises et contre la planification ; baisser les impôts de production de 40 Md€ (2026)."
+   }
+  },
+  {
+   "id": "partage-valeur-dividendes",
+   "theme": "Partage de la valeur",
+   "question": "Quand une entreprise fait des bénéfices, comment partager entre actionnaires et salariés ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Plafonner/taxer les dividendes : part des bénéfices aux actionnaires limitée ou taxée comme le travail, salariés mieux représentés dans les conseils",
+     "scores": {
+      "melenchon": 1,
+      "glucksmann": 0.5,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0,
+      "roussel": 0.5
+     }
+    },
+    {
+     "label": "Étendre participation, intéressement et actionnariat salarié, y compris en les rendant obligatoires ou fiscalement incités",
+     "scores": {
+      "melenchon": 0,
+      "glucksmann": 0.5,
+      "attal": 0.5,
+      "retailleau": 0.5,
+      "zemmour": 1,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Pas d'obligation nouvelle : laisser chaque entreprise décider du partage",
+     "scores": {
+      "melenchon": 0,
+      "glucksmann": 0,
+      "attal": 0.5,
+      "retailleau": 0.5,
+      "zemmour": 0,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Plafonner les dividendes à la part versée aux employés, interdire les licenciements dans les entreprises qui versent des dividendes, plus de salariés dans les conseils (programme 2025-2026).",
+    "lepen": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "glucksmann": "Représentants des salariés dans les conseils dès 100 salariés, soutien aux reprises en SCOP (2026).",
+    "philippe": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "attal": "Faciliter partage de la valeur, intéressement et primes dans les PME ; orienter la moitié de l'intéressement/participation vers l'épargne retraite (2026).",
+    "retailleau": "Supprimer la taxe/contribution qui pénalise l'actionnariat salarié (programme, 15 déc. 2026).",
+    "zemmour": "Participation obligatoire dans les entreprises de plus de 10 salariés (programme 2022).",
+    "roussel": "Soumettre dividendes et revenus financiers à cotisations pour financer la Sécurité sociale (2026).",
+    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+   }
+  },
+  {
+   "id": "greve-service-minimum",
+   "theme": "Grève / service minimum",
+   "question": "Grèves dans les transports : jusqu'où garantir un service minimum ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Aucune contrainte nouvelle : pas de réquisition, dialogue social plutôt que contrainte légale",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0,
+      "glucksmann": 0.5,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0,
+      "roussel": 1,
+      "lisnard": 0
+     }
+    },
+    {
+     "label": "Service minimum garanti : niveau plancher de circulation obligatoire, y compris aux heures de pointe, sans réquisition généralisée",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 0.5,
+      "glucksmann": 0.5,
+      "philippe": 1,
+      "attal": 1,
+      "retailleau": 0.5,
+      "zemmour": 0,
+      "roussel": 0,
+      "lisnard": 0.5
+     }
+    },
+    {
+     "label": "Réquisitionner les grévistes des services essentiels si le minimum n'est pas assuré après plusieurs jours, voire interdire la grève dans ces services",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 1,
+      "glucksmann": 0,
+      "philippe": 0.5,
+      "attal": 0,
+      "retailleau": 1,
+      "zemmour": 1,
+      "roussel": 0,
+      "lisnard": 1
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Amendements LFI contre les réquisitions de la proposition de loi transports, opposition à toute limitation du droit de grève (2026).",
+    "lepen": "Favorable à un droit de réquisition, dénonce les usagers « pris en otage » (classement sourcé, déc. 2026).",
+    "glucksmann": "Dialogue social plutôt que contrainte légale, cadre de 2007 suffisant (classement sourcé, déc. 2026).",
+    "philippe": "Service minimum garanti renforcé, service public plus prévisible, sans réquisition généralisée (classement sourcé, déc. 2026).",
+    "attal": "Continuité du service public renforcée, sans franchir le pas de la réquisition (classement sourcé, déc. 2026).",
+    "retailleau": "Auteur de la proposition adoptée au Sénat en fév. 2020 : réquisition si le service minimal (un tiers du trafic aux pointes) n'est pas assuré trois jours de suite.",
+    "zemmour": "Interdiction pure et simple de la grève dans les transports et services essentiels (classement sourcé, déc. 2026).",
+    "roussel": "Opposé à toute réquisition de grévistes (déc. 2026).",
+    "lisnard": "Favorable à la réquisition en dernier recours (classement sourcé, déc. 2026)."
+   }
+  },
+  {
+   "id": "vote-16-ans",
+   "theme": "Vote à 16 ans",
+   "question": "Faut-il ouvrir le droit de vote dès 16 ans ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Oui, dès 16 ans pour toutes les élections",
+     "scores": {
+      "melenchon": 1,
+      "glucksmann": 1,
+      "roussel": 0,
+      "lisnard": 0
+     }
+    },
+    {
+     "label": "Seulement pour les élections locales, ou en expérimentation locale",
+     "scores": {
+      "melenchon": 0.5,
+      "glucksmann": 0.5,
+      "roussel": 0,
+      "lisnard": 0
+     }
+    },
+    {
+     "label": "Non, garder la majorité électorale à 18 ans",
+     "scores": {
+      "melenchon": 0,
+      "glucksmann": 0,
+      "roussel": 1,
+      "lisnard": 1
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Droit de vote à 16 ans, reconnaissance du vote blanc et vote obligatoire (L'Avenir en commun 2027, 6 nov. 2026).",
+    "lepen": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "glucksmann": "Ouvrir le droit de vote à 16 ans (programme Place publique, repris déc. 2026).",
+    "philippe": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "attal": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "roussel": "Contre l'abaissement du droit de vote à 16 ans (réponses jeunesse, France Inter, 31 mars 2022 ; pas de position 2027 retrouvée).",
+    "lisnard": "Opposé au vote à 16 ans, qualifié d'« absurdité majeure » (Brut, 12 déc. 2026)."
+   }
+  },
+  {
+   "id": "corse-autonomie",
+   "theme": "Corse",
+   "question": "La Corse doit-elle pouvoir adopter ses propres règles dans certains domaines ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Oui : autonomie étendue, pouvoir normatif propre au sein de la République",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0,
+      "philippe": 0.5,
+      "attal": 0.5,
+      "retailleau": 0,
+      "roussel": 0,
+      "lisnard": 0
+     }
+    },
+    {
+     "label": "Adaptation locale oui, mais pas de droit séparé ni d'autonomie législative large",
+     "scores": {
+      "melenchon": 0.5,
+      "lepen": 0.5,
+      "philippe": 0.5,
+      "attal": 0.5,
+      "retailleau": 0.5,
+      "roussel": 0,
+      "lisnard": 1
+     }
+    },
+    {
+     "label": "Non : une loi fondamentale unique pour tout le pays, refuser l'autonomie législative",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 1,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 1,
+      "roussel": 1,
+      "lisnard": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Promet « l'autonomie étendue » à la Corse (discours de Saint-Denis, 7 juin 2026).",
+    "lepen": "Opposée au projet d'autonomie (revue des positions, 17 déc. 2026).",
+    "glucksmann": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "philippe": "Son groupe a voté le projet « Corse autonome au sein de la République » adopté en première lecture en juin 2026 (revue 17 déc. 2026).",
+    "attal": "A voté lui-même le projet d'autonomie corse (revue 17 déc. 2026).",
+    "retailleau": "Opposé au projet d'autonomie (revue 17 déc. 2026).",
+    "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "roussel": "Refus net : l'autonomie remettrait en cause l'idée de nation, loi fondamentale unique (revue 17 déc. 2026).",
+    "lisnard": "Accepterait une capacité d'adaptation locale, pas un corps de droit séparé (revue 17 déc. 2026)."
+   }
+  },
+  {
+   "id": "decentralisation-echelons",
+   "theme": "Décentralisation",
+   "question": "Organisation territoriale : quel transfert de pouvoir aux collectivités ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Transfert massif : l'État recentré sur le régalien, le reste aux collectivités, départements et régions fusionnés en provinces ou un échelon supprimé",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 0,
+      "glucksmann": 0.5,
+      "philippe": 0.5,
+      "attal": 0.5,
+      "retailleau": 0.5,
+      "zemmour": 0,
+      "roussel": 0,
+      "lisnard": 1
+     }
+    },
+    {
+     "label": "Nouvel acte de décentralisation : clarifier les compétences, renforcer communes et maires, sans redécoupage radical",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0,
+      "glucksmann": 1,
+      "philippe": 0.5,
+      "attal": 1,
+      "retailleau": 0.5,
+      "zemmour": 0.5,
+      "roussel": 1,
+      "lisnard": 0.5
+     }
+    },
+    {
+     "label": "Recentrer/simplifier par l'État : supprimer métropoles et intercommunalités, compétences clarifiées et finances encadrées d'en haut",
+     "scores": {
+      "melenchon": 0.5,
+      "lepen": 1,
+      "glucksmann": 0,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0,
+      "roussel": 0,
+      "lisnard": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Supprimer les métropoles, abroger la loi NOTRe, régions redécoupées selon les bassins versants, DGF des communes rééquilibrée (2026).",
+    "lepen": "Suppression des EPCI et métropoles, clarification des compétences, transferts centralisés par l'État ; classée contre la décentralisation (nov. 2026).",
+    "glucksmann": "Nouvelle loi de décentralisation et loi pluriannuelle des finances locales, contrat de souveraineté clarifiant les compétences (2026).",
+    "philippe": "Recentrer l'État, décentraliser notamment la compétence climatique (2026).",
+    "attal": "« Big bang » territorial, supprimer un échelon de collectivités, maires « élus les plus puissants de France » (2025-2026).",
+    "retailleau": "Se dit girondin, favorable à plus de pouvoir aux collectivités (2026).",
+    "zemmour": "Adhésion des petites communes à une intercommunalité rendue facultative (2026).",
+    "roussel": "Rétablir la clause de compétence générale des régions et départements, supprimer les métropoles, refuser les fusions forcées de communes (2026).",
+    "lisnard": "Trois niveaux (État, 40-50 provinces, bloc communal), transfert des compétences non régaliennes avec pouvoir réglementaire local, autonomie financière (oct. 2026)."
+   }
+  },
+  {
+   "id": "vote-etrangers-locales",
+   "theme": "Vote des étrangers",
+   "question": "Les étrangers non européens résidant légalement en France doivent-ils pouvoir voter aux élections municipales ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Oui, ouvrir le vote aux élections locales aux résidents étrangers non européens",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0,
+      "glucksmann": 1,
+      "zemmour": 0,
+      "roussel": 1
+     }
+    },
+    {
+     "label": "Non, ne pas étendre au-delà des citoyens de l'Union européenne, qui votent déjà aux municipales",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 1,
+      "glucksmann": 0,
+      "zemmour": 1,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Retirer aussi le vote municipal aux citoyens européens : vote réservé aux Français",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 0.5,
+      "glucksmann": 0,
+      "zemmour": 0.5,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Instituer le droit de vote des étrangers aux élections locales (L'Avenir en commun 2027, 6 nov. 2026).",
+    "lepen": "Contre le vote des étrangers non européens aux municipales (Assemblée nationale, 6 fév. 2026).",
+    "glucksmann": "Vote à 16 ans et pour les étrangers extracommunautaires aux élections locales (Place publique, juin 2025).",
+    "philippe": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "attal": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "zemmour": "Contre le vote des étrangers non européens aux municipales (7 fév. 2026).",
+    "roussel": "Droit de vote des résidents étrangers aux élections locales et européennes (programme PCF 2022).",
+    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+   }
+  },
+  {
+   "id": "squat-expulsions",
+   "theme": "Squat / expulsions",
+   "question": "Squat et expulsions : faut-il protéger davantage les occupants ou accélérer les expulsions ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Abroger la loi anti-squat Kasbarian, interdire les expulsions sans relogement, avec indemnisation/garantie pour les bailleurs",
+     "scores": {
+      "melenchon": 1,
+      "lepen": 0,
+      "glucksmann": 0.5,
+      "philippe": 0,
+      "attal": 0,
+      "retailleau": 0,
+      "zemmour": 0,
+      "roussel": 0.5,
+      "lisnard": 0
+     }
+    },
+    {
+     "label": "Accélérer les procédures et renforcer les droits des propriétaires, sans délai extrême imposé",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 0.5,
+      "glucksmann": 0.5,
+      "philippe": 1,
+      "attal": 0.5,
+      "retailleau": 0.5,
+      "zemmour": 0.5,
+      "roussel": 0,
+      "lisnard": 0.5
+     }
+    },
+    {
+     "label": "Expulsion des squatteurs sous dix jours maximum et indemnisation automatique du propriétaire si l'État tarde",
+     "scores": {
+      "melenchon": 0,
+      "lepen": 0.5,
+      "glucksmann": 0,
+      "philippe": 0.5,
+      "attal": 0,
+      "retailleau": 1,
+      "zemmour": 0.5,
+      "roussel": 0,
+      "lisnard": 0.5
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Interdire les expulsions locatives sans relogement public, abroger la loi Kasbarian, garantie universelle des loyers (programme 2026, plan enfants 27 nov. 2026).",
+    "lepen": "Mesures anti-squat, durcissement des sanctions et accélération des expulsions pour impayés (rentrée 13 sept. 2026, comparatifs nov. 2026).",
+    "glucksmann": "Abroger la loi Kasbarian au profit d'un dispositif plus équilibré : indemnisation rapide des bailleurs, accompagnement des locataires, Visale étendue (Acte I).",
+    "philippe": "Renforcer les droits des propriétaires, accélérer les procédures judiciaires (congrès FNAIM, rapporté 2026).",
+    "attal": "Procédure accélérée d'expulsion des logements sociaux pour trouble de jouissance (convention Renaissance, mai 2025).",
+    "retailleau": "Expulsion des squatteurs sous dix jours maximum, décisions exécutées sous trente jours, indemnisation automatique équivalente au loyer (site de campagne, nov. 2026).",
+    "zemmour": "Expulser des HLM les auteurs d'émeutes (Sud Radio, juin 2026 ; position limitée au parc social).",
+    "roussel": "Interdire saisies, expulsions et coupures d'énergie pour les personnes en difficulté (programme PCF 2022 ; pas de mesure 2027 retrouvée).",
+    "lisnard": "Faciliter les procédures d'expulsion des squatteurs, modalités non publiées (Nouvelle Énergie, rapporté 2026)."
+   }
+  },
+  {
+   "id": "eau-secheresse-bassines",
+   "theme": "Eau / sécheresse",
+   "question": "Face aux sécheresses, faut-il un moratoire sur les méga-bassines et une gestion publique de l'eau, ou développer le stockage hivernal pour irriguer l'été ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Moratoire sur les méga-bassines, gestion publique et tarification sociale/progressive de l'eau",
+     "scores": {
+      "attal": 0.5,
+      "glucksmann": 1,
+      "lepen": 0,
+      "lisnard": 0,
+      "melenchon": 1,
+      "retailleau": 0,
+      "roussel": 0.5,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Simplifier le stockage de l'eau l'hiver pour irriguer l'été, projets d'intérêt général majeur",
+     "scores": {
+      "attal": 0.5,
+      "glucksmann": 0,
+      "lepen": 0.5,
+      "lisnard": 1,
+      "melenchon": 0,
+      "retailleau": 1,
+      "roussel": 0,
+      "zemmour": 1
+     }
+    },
+    {
+     "label": "Coordonner et partager sans moratoire ni stockage massif : ministère de l'eau, réutilisation des eaux usées, rénovation des réseaux, sanctions en sécheresse",
+     "scores": {
+      "attal": 1,
+      "glucksmann": 0.5,
+      "lepen": 1,
+      "lisnard": 0.5,
+      "melenchon": 0.5,
+      "retailleau": 0.5,
+      "roussel": 1,
+      "zemmour": 0.5
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Moratoire sur les méga-bassines, gestion publique de l'eau priorisant usages domestiques et nourriciers, tarification progressive (L'Avenir en commun, édition 2027, 6 nov. 2026).",
+    "lepen": "Rénover les réseaux de distribution d'eau ; pas de moratoire sur les bassines dans les positions retenues (programme RN 2024 / contre-budget 2026, relevé 19 déc. 2026).",
+    "glucksmann": "Refus des méga-bassines rapporté par franceinfo ; « Parlements de l'eau » et tarification sociale (Place publique, relevés déc. 2026).",
+    "philippe": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "attal": "Ministère de l'eau, lever les freins à la réutilisation des eaux usées traitées, sanctions renforcées en sécheresse (programme Renaissance, relevé déc. 2026).",
+    "retailleau": "Reconnaître les projets de stockage d'eau agricole d'intérêt général majeur ; permettre aux agriculteurs de stocker l'eau (LR, programme relevé 14 déc. 2026).",
+    "zemmour": "Renforcer stockage et recyclage de l'eau : construction de bassines et retenues collinaires, rénovation du réseau d'eau potable (programme Reconquête, 14 mai 2024).",
+    "roussel": "Protéger les nappes phréatiques, multiplier par dix la réutilisation des eaux usées traitées d'ici 2030, rénover les canalisations, filière française de bombardiers d'eau (propositions PCF, relevé déc. 2026).",
+    "lisnard": "Simplifier la loi sur l'eau pour stocker l'hiver et irriguer l'été (Nouvelle Énergie, août 2026)."
+   }
+  },
+  {
+   "id": "zan-artificialisation",
+   "theme": "ZAN / artificialisation",
+   "question": "L'objectif « zéro artificialisation nette » (ZAN) des sols doit-il être tenu, assoupli dans son application, ou supprimé ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Tenir le ZAN, protéger foncier agricole, forestier et naturel",
+     "scores": {
+      "glucksmann": 0.5,
+      "lepen": 0,
+      "lisnard": 0,
+      "melenchon": 1,
+      "retailleau": 0
+     }
+    },
+    {
+     "label": "Garder l'objectif mais sortir d'une logique purement comptable",
+     "scores": {
+      "glucksmann": 1,
+      "lepen": 0.5,
+      "lisnard": 0.5,
+      "melenchon": 0,
+      "retailleau": 0.5
+     }
+    },
+    {
+     "label": "Supprimer / revenir sur le ZAN pour libérer la construction",
+     "scores": {
+      "glucksmann": 0,
+      "lepen": 1,
+      "lisnard": 1,
+      "melenchon": 0,
+      "retailleau": 1
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Plan de protection du foncier agricole, forestier et naturel pour mettre en œuvre le ZAN dès 2027 dans l'Hexagone (L'Avenir en commun, édition 2027, 6 nov. 2026).",
+    "lepen": "Supprimer le ZAN, qualifié de « norme idéologique », tout en protégeant les terres agricoles (annonces RN, relevées 1er-13 déc. 2026).",
+    "glucksmann": "« Défendre résolument les objectifs du ZAN » en sortant d'une logique purement comptable (projet Place publique, juin 2025).",
+    "philippe": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "attal": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "retailleau": "Suppression du ZAN (LR, relevé 1er déc. 2026).",
+    "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "lisnard": "Revenir sur la loi ZAN, jugée inapplicable pour les communes ; mobiliser les friches (Nouvelle Énergie, relevés déc. 2026)."
+   }
+  },
+  {
+   "id": "alimentation-cantines-ultra-transformes",
+   "theme": "Alimentation / cantines",
+   "question": "Cantines et aliments ultra-transformés : gratuité et 100 % bio/local avec encadrement des ultra-transformés, ou priorité aux produits français sans ces obligations ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Cantine gratuite ou sociale, 100 % bio et locale, taxer/encadrer les ultra-transformés et leur publicité",
+     "scores": {
+      "glucksmann": 1,
+      "lepen": 0,
+      "melenchon": 1,
+      "philippe": 0,
+      "retailleau": 0,
+      "roussel": 0.5
+     }
+    },
+    {
+     "label": "Imposer surtout des produits français dans les cantines (80 %) et ouvrir les marchés publics aux producteurs",
+     "scores": {
+      "glucksmann": 0.5,
+      "lepen": 1,
+      "melenchon": 0.5,
+      "philippe": 0.5,
+      "retailleau": 0.5,
+      "roussel": 0.5
+     }
+    },
+    {
+     "label": "Souveraineté alimentaire par les territoires et l'incitation, sans obligation bio/gratuité ni taxe ultra-transformés",
+     "scores": {
+      "glucksmann": 0,
+      "lepen": 0.5,
+      "melenchon": 0,
+      "philippe": 1,
+      "retailleau": 0.5,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Cantine scolaire gratuite, restauration collective 100 % biologique et locale, option végétarienne quotidienne, Nutri-Score obligatoire et interdiction de la publicité des aliments les plus nocifs aux enfants (LFI, 30 nov. 2026).",
+    "lepen": "Contraindre les cantines à utiliser 80 % de produits agricoles français (programme RN 2022, repris dans les relevés 11 déc. 2026).",
+    "glucksmann": "Cantines « 100 % locale, bio et végétarienne », tarification sociale, encadrer et taxer les produits ultra-transformés (Place publique, Acte I juin 2025 et relevés 2026).",
+    "philippe": "Créer 100 « territoires de souveraineté alimentaire », supprimer les surtranspositions agricoles (Horizons, juil.-1er déc. 2026).",
+    "attal": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "retailleau": "Marchés publics ouverts aux producteurs, aligner les règles agricoles sur l'Europe sans surtransposition (LR, programme relevé 14 déc. 2026).",
+    "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "roussel": "Cantine gratuite (interview/programme PCF, relevé déc. 2026) ; pas de mesure retenue sur bio généralisé ni taxe ultra-transformés.",
+    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+   }
+  },
+  {
+   "id": "chasse-corrida-bien-etre-animal",
+   "theme": "Chasse / corrida / bien-être animal",
+   "question": "Faut-il interdire corrida, chasse à courre et pratiques jugées cruelles, ou renforcer le bien-être animal sans abolir ces traditions ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Interdire corrida, chasse à courre, déterrage et pratiques cruelles d'élevage/loisir",
+     "scores": {
+      "attal": 0,
+      "glucksmann": 0,
+      "lepen": 0,
+      "melenchon": 1,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Bien-être ciblé sans abolition générale : sanctions maltraitance, plan abattoirs, coexistence avec les prédateurs",
+     "scores": {
+      "attal": 1,
+      "glucksmann": 1,
+      "lepen": 1,
+      "melenchon": 0.5,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Défendre chasse et traditions rurales, contre toute limitation de la chasse",
+     "scores": {
+      "attal": 0,
+      "glucksmann": 0.5,
+      "lepen": 0.5,
+      "melenchon": 0,
+      "zemmour": 1
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Interdire déterrage, chasses à courre, corrida, cirques/delphinariums avec animaux sauvages, poules et lapins en batterie, broyage des poussins (L'Avenir en commun, chap. 14, édition 2027).",
+    "lepen": "Plan abattoirs, interdire l'abattage sans étourdissement, reconnaissance constitutionnelle des animaux ; pas d'abolition de la corrida, tradition locale, accès des mineurs limité (RN 2022, relevés déc. 2026).",
+    "glucksmann": "Politique nationale de coexistence avec le loup et les grands prédateurs, concertation éleveurs/associations, indemnisation des pertes ; élevage pilier de souveraineté alimentaire (projet PS/Place publique, relevé déc. 2026).",
+    "philippe": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "attal": "Amende dès le premier acte de maltraitance, fichier national des interdits de détenir un animal, sanctions animaleries ; simplifier l'extension des bâtiments d'élevage (programme Renaissance, relevé déc. 2026).",
+    "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "zemmour": "Prononcé contre toute limitation de la chasse ; aucune proposition bien-être animal retenue (Engagement Animaux, présidentielle 2022).",
+    "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+   }
+  },
+  {
+   "id": "grand-age-dependance-ehpad",
+   "theme": "Grand âge / dépendance",
+   "question": "Grand âge : service public de la dépendance et EHPAD publics démarchandisés, ou priorité au domicile et aux aidants ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Service public de la dépendance, places en EHPAD publics, démarchandiser les EHPAD",
+     "scores": {
+      "glucksmann": 1,
+      "lepen": 0,
+      "melenchon": 1,
+      "philippe": 0,
+      "roussel": 1,
+      "zemmour": 0.5
+     }
+    },
+    {
+     "label": "Priorité domicile, aidants et répit, sans service public des EHPAD",
+     "scores": {
+      "glucksmann": 0.5,
+      "lepen": 1,
+      "melenchon": 0.5,
+      "philippe": 1,
+      "roussel": 0.5,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Grande loi grand âge et effectifs en EHPAD, sans démarchandisation annoncée",
+     "scores": {
+      "glucksmann": 1,
+      "lepen": 0.5,
+      "melenchon": 0.5,
+      "philippe": 0,
+      "roussel": 0.5,
+      "zemmour": 0.5
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Service public de la dépendance, 10 000 places par an en EHPAD publics, collectivisation des EHPAD privés lucratifs, statut d'aidant familial rémunéré (L'Avenir en commun, 6 nov. 2026).",
+    "lepen": "2 Md€ supplémentaires pour les proches aidants dans le contre-budget RN du 6 oct. 2026 ; droit opposable aux visites et plus de personnel médical en EHPAD (programme relevé 11 déc. 2026).",
+    "glucksmann": "« Démarchandiser » les EHPAD et les crèches, grande loi Grand Âge, renforcer les effectifs en EHPAD, indemnité d'aidant familial (lettre de candidature / Place publique, relevés oct.-déc. 2026).",
+    "philippe": "15 jours de répit par an pour les aidants (site de campagne, 30 nov. 2026) ; attendre une loi grand âge qui réglerait tout serait « tomber dans un piège » (sept. 2024).",
+    "attal": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "zemmour": "Construire 400 000 nouvelles places en EHPAD à horizon 2030, 25 % réservées aux familles modestes (programme présidentiel, 25 mars 2022).",
+    "roussel": "Service public de l'autonomie : 300 000 emplois en EHPAD (un soignant par résident) et 100 000 aides à domicile (programme PCF 2022, relevé déc. 2026).",
+    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+   }
+  },
+  {
+   "id": "petite-enfance-creches-conge-parental",
+   "theme": "Petite enfance / congé parental",
+   "question": "Petite enfance : crèches publiques gratuites et congé égal pour chaque parent, droit à une place de garde, ou congé de naissance long indemnisé ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "500 000 places, crèches publiques gratuites, congé d'accueil de 20 semaines par parent",
+     "scores": {
+      "attal": 0,
+      "glucksmann": 0.5,
+      "melenchon": 1,
+      "philippe": 0,
+      "retailleau": 0,
+      "roussel": 0.5,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Droit/garantie à une place de garde, plan places et professionnels, sans gratuité générale",
+     "scores": {
+      "attal": 1,
+      "glucksmann": 1,
+      "melenchon": 0.5,
+      "philippe": 1,
+      "retailleau": 0.5,
+      "roussel": 0.5,
+      "zemmour": 0.5
+     }
+    },
+    {
+     "label": "Congé de naissance jusqu'aux 6 mois indemnisé à 70 %, employeurs acteurs de la garde",
+     "scores": {
+      "attal": 0.5,
+      "glucksmann": 0.5,
+      "melenchon": 0.5,
+      "philippe": 0.5,
+      "retailleau": 1,
+      "roussel": 0,
+      "zemmour": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "500 000 places d'accueil, crèches publiques gratuites, gel du privé lucratif, congé d'accueil identique de 20 semaines pour chaque parent (L'Avenir en commun, 6 nov. 2026).",
+    "lepen": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "glucksmann": "Investir dans le service public de la petite enfance, droit opposable à la garde, crèches privées « sous contrat », réformer le congé parental sans durée ni montant publiés (Place publique, Acte I, 23 juin 2025).",
+    "philippe": "« Plan Marshall » pour la garde d'enfants, garantie d'une place dans les mois suivant la naissance, reprise à 80 % payée 100 % pendant deux mois (Horizons, 18 nov. 2026).",
+    "attal": "Livret d'épargne pour financer des places en crèche, former 200 000 professionnels de la petite enfance d'ici 2030, droit au répit pour parents seuls (Renaissance, août 2026).",
+    "retailleau": "Congé de naissance jusqu'aux six mois de l'enfant indemnisé à 70 % du salaire, plafonds relevés pour les entreprises finançant des places en crèche (LR, avr. 2026).",
+    "zemmour": "60 000 places supplémentaires en crèche, mesure présentée comme toujours d'actualité (Reconquête, 2023).",
+    "roussel": "Service public gratuit de la petite enfance et développement des modes de garde (propositions PCF, relevé déc. 2026).",
+    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+   }
+  },
+  {
+   "id": "handicap-aah-accessibilite",
+   "theme": "Handicap / AAH",
+   "question": "Handicap : porter l'AAH au niveau du SMIC et rendre 100 % des logements neufs accessibles, ou d'abord simplifier droits et délais MDPH ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "AAH au niveau du SMIC, 100 % de logements neufs accessibles, droit opposable face aux MDPH",
+     "scores": {
+      "attal": 0,
+      "glucksmann": 0.5,
+      "lepen": 0,
+      "melenchon": 1,
+      "philippe": 0,
+      "roussel": 1
+     }
+    },
+    {
+     "label": "Simplifier : délais MDPH garantis, droits sans limitation si handicap irréversible, AAH au-dessus du seuil de pauvreté",
+     "scores": {
+      "attal": 0.5,
+      "glucksmann": 1,
+      "lepen": 1,
+      "melenchon": 0.5,
+      "philippe": 1,
+      "roussel": 0.5
+     }
+    },
+    {
+     "label": "Priorité répit des aidants et accompagnement de proximité, sans AAH au SMIC",
+     "scores": {
+      "attal": 0.5,
+      "glucksmann": 0.5,
+      "lepen": 0,
+      "melenchon": 0.5,
+      "philippe": 1,
+      "roussel": 0.5
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "AAH et pensions d'invalidité au niveau du SMIC, 100 % de logements neufs accessibles, droit opposable en cas de refus MDPH, corps de fonctionnaires pour les AESH (L'Avenir en commun / plan handicap, 2026).",
+    "lepen": "Droits accordés sans limitation de durée si handicap irréversible (proposition de loi n° 1827, sept. 2025) ; AAH maintenue au-dessus du seuil de pauvreté, sans montant (contre-budget RN 2027).",
+    "glucksmann": "Transférer les missions des MDPH à la Sécurité sociale, accessibilité universelle des logements neufs, indemnité d'aidant familial (Place publique, Acte I juin 2025).",
+    "philippe": "MDPH : première réponse sous deux mois, décision sous trois mois ; 15 jours de répit pour les aidants ; cumul AAH/salaire porté à un an lors d'une reprise d'emploi (site de campagne, 30 nov. 2026).",
+    "attal": "Corps professionnel pour les AESH et revalorisation des accompagnants d'élèves en situation de handicap ; rien de retenu sur le montant de l'AAH (programme Renaissance, relevé déc. 2026).",
+    "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "roussel": "Remplacer l'AAH par un revenu « digne » au niveau du SMIC revalorisé, statut de salarié plein et entier en ESAT, sanctions renforcées sous le quota d'emploi de 6 % (cahier Handicap du PCF, lu 12 nov. 2026).",
+    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+   }
+  },
+  {
+   "id": "justice-mineurs",
+   "theme": "Justice des mineurs",
+   "question": "Justice des mineurs : primauté de l'éducatif, comparution immédiate et excuse de minorité levée dans les cas graves, ou majorité pénale à 15-16 ans ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Primauté des mesures éducatives, abroger l'alignement sur la justice des adultes",
+     "scores": {
+      "attal": 0,
+      "glucksmann": 1,
+      "lepen": 0,
+      "lisnard": 0,
+      "melenchon": 1,
+      "philippe": 0,
+      "retailleau": 0,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Comparution immédiate des mineurs récidivistes / narcotrafic, excuse de minorité restreinte dans les cas graves",
+     "scores": {
+      "attal": 1,
+      "glucksmann": 0,
+      "lepen": 0.5,
+      "lisnard": 0.5,
+      "melenchon": 0,
+      "philippe": 1,
+      "retailleau": 0.5,
+      "zemmour": 0.5
+     }
+    },
+    {
+     "label": "Majorité pénale à 15 ou 16 ans, juger comme des adultes",
+     "scores": {
+      "attal": 0.5,
+      "glucksmann": 0,
+      "lepen": 1,
+      "lisnard": 1,
+      "melenchon": 0,
+      "philippe": 0.5,
+      "retailleau": 1,
+      "zemmour": 1
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Revenir sur les mesures alignant la justice des mineurs sur celle des adultes, primauté de l'action éducative, renforcer la PJJ (L'Avenir en commun / plan enfance, 19 nov. 2026).",
+    "lepen": "Abaissement de la majorité pénale à 16 ans et comparution immédiate possible (programme RN législatives, juin 2024).",
+    "glucksmann": "Abroger la loi Attal de 2025 sur la justice des mineurs, préserver la spécificité du juge des enfants (projet PS soutenant sa candidature, adopté 25 juin 2026).",
+    "philippe": "Lever l'excuse de minorité et comparution immédiate des mineurs pour le narcotrafic, centres de réinsertion (programme Horizons, 18 nov. 2026).",
+    "attal": "Comparution immédiate pour les mineurs récidivistes, restreindre l'atténuation de peine pour les actes les plus graves (Renaissance, 2026).",
+    "retailleau": "Abaisser la majorité pénale à 15 ans, par révision constitutionnelle (CNews 8 sept. 2026 ; franceinfo 18 oct. 2026).",
+    "zemmour": "Majorité pénale à 16 ans et fin de l'excuse de minorité (programme présidentiel 2022, toujours en ligne en 2026).",
+    "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "lisnard": "Majorité pénale à 16 ans, inverser l'excuse de minorité dès 13 ans, comparution immédiate dès 13 ans pour les cas graves, internats disciplinaires fermés (Nouvelle Énergie, 2026)."
+   }
+  },
+  {
+   "id": "reconnaissance-faciale-cameras",
+   "theme": "Reconnaissance faciale / caméras",
+   "question": "Caméras et reconnaissance faciale : interdire la reconnaissance faciale, l'autoriser de façon ciblée, ou généraliser la vidéosurveillance par IA sans reconnaissance faciale permanente ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Interdire la reconnaissance faciale / l'identification biométrique de masse dans l'espace public",
+     "scores": {
+      "attal": 0,
+      "glucksmann": 0.5,
+      "lepen": 1,
+      "lisnard": 0,
+      "melenchon": 1,
+      "philippe": 0,
+      "retailleau": 1,
+      "roussel": 0.5
+     }
+    },
+    {
+     "label": "Autoriser une reconnaissance faciale ciblée et encadrée (casseurs, pillages, cas graves)",
+     "scores": {
+      "attal": 1,
+      "glucksmann": 0.5,
+      "lepen": 0,
+      "lisnard": 0.5,
+      "melenchon": 0,
+      "philippe": 1,
+      "retailleau": 0.5,
+      "roussel": 0
+     }
+    },
+    {
+     "label": "Généraliser vidéoprotection et analyse IA des images, sans reconnaissance faciale permanente",
+     "scores": {
+      "attal": 0.5,
+      "glucksmann": 0.5,
+      "lepen": 0.5,
+      "lisnard": 1,
+      "melenchon": 0,
+      "philippe": 0.5,
+      "retailleau": 1,
+      "roussel": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Interdire la reconnaissance faciale et la surveillance biométrique de masse dans l'espace public ; interdire la vidéosurveillance algorithmique de façon permanente (L'Avenir en commun, 7 nov. 2026 ; amendement LFI, 5 déc. 2025).",
+    "lepen": "Favorable à l'IA pour la sécurité mais opposée à la reconnaissance faciale permanente (débat IA BFMTV, 4 déc. 2026) ; groupe RN favorable à la prolongation de l'expérimentation de vidéosurveillance algorithmique (vote, 3 févr. 2026).",
+    "glucksmann": "Encadrer la vidéosurveillance par la loi (position antérieure à 2026, Public Sénat, relevée 2 déc. 2026).",
+    "philippe": "Vidéoprotection avec IA pour identifier casseurs et criminels, reconnaissance faciale ciblée et limitée dans le temps ; contre le filmage continu des visages sauf usage exceptionnel (programme 18 nov. 2026 ; débat 4 déc. 2026).",
+    "attal": "Utiliser reconnaissance faciale et IA pour identifier les auteurs de pillages et permettre des condamnations rapides (19 oct. 2026).",
+    "retailleau": "Pour l'interdiction de la reconnaissance faciale en temps réel dans l'espace public selon le relevé du 1er déc. 2026, mais favorable à la vidéosurveillance algorithmique expérimentée aux JO 2024 sans reconnaissance faciale (débat 4 déc. 2026).",
+    "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "roussel": "Expérimentation de vidéosurveillance algorithmique strictement limitée dans le temps, en aucun cas pérennisée (amendement cosigné, 16 mars 2023).",
+    "lisnard": "Moderniser vidéoprotection et IA de prévention ; déploiement expérimental à Cannes de caméras IA identifiant des situations à risque, sans mention de reconnaissance faciale (programme 2026 ; mairie de Cannes, avr. 2024)."
+   }
+  },
+  {
+   "id": "dissuasion-nucleaire-otan",
+   "theme": "Dissuasion nucléaire / OTAN",
+   "question": "Dissuasion et OTAN : sortir du commandement intégré puis de l'OTAN, garder une dissuasion strictement nationale, ou l'étendre aux partenaires européens ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Sortir immédiatement du commandement intégré, puis de l'OTAN par étapes",
+     "scores": {
+      "attal": 0,
+      "glucksmann": 0,
+      "lepen": 0.5,
+      "melenchon": 1,
+      "philippe": 0,
+      "retailleau": 0,
+      "roussel": 1,
+      "zemmour": 0.5
+     }
+    },
+    {
+     "label": "Dissuasion strictement nationale, ni partage ni élargissement, retrait du seul commandement intégré au plus",
+     "scores": {
+      "attal": 0,
+      "glucksmann": 0,
+      "lepen": 1,
+      "melenchon": 0.5,
+      "philippe": 1,
+      "retailleau": 1,
+      "roussel": 0,
+      "zemmour": 1
+     }
+    },
+    {
+     "label": "Étendre la dissuasion française aux partenaires européens, décision d'emploi restant française",
+     "scores": {
+      "attal": 1,
+      "glucksmann": 1,
+      "lepen": 0,
+      "melenchon": 0,
+      "philippe": 0,
+      "retailleau": 0,
+      "roussel": 0,
+      "zemmour": 0
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Retrait immédiat du commandement intégré de l'OTAN, puis sortie de l'organisation par étapes ; dissuasion sous contrôle national (L'Avenir en commun, 2026).",
+    "lepen": "Dissuasion strictement nationale, rejet de tout partage européen ; retrait du commandement intégré à terme, mais pas de sortie tant qu'il y a une guerre aux portes de l'Europe (24 sept. 2026).",
+    "glucksmann": "Proposer d'étendre la dissuasion nucléaire française aux pays de l'UE en conservant la souveraineté française sur la décision d'emploi (Place publique, 23 juin 2025).",
+    "philippe": "« La dissuasion nucléaire française ne se partage pas, ne se concerte pas, ne s'élargit pas » (tribune, 1er mars 2026) ; dissuasion modernisée (programme, 12 nov. 2026).",
+    "attal": "Faire de la dissuasion française un bouclier / parapluie nucléaire européen (sept. 2026).",
+    "retailleau": "Maintenir une dissuasion nucléaire indépendante ; opposé à son extension aux Européens (relevés déc. 2026).",
+    "zemmour": "Quitter le commandement intégré de l'OTAN, refuser armée européenne et tout partage de la dissuasion (programme 2022 ; européennes 2024).",
+    "roussel": "Sortir du commandement intégré de l'OTAN, première étape vers la dissolution de l'alliance ; ratifier le Traité d'interdiction des armes nucléaires (PCF, 2025).",
+    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+   }
+  },
+  {
+   "id": "palestine-israel-reconnaissance",
+   "theme": "Palestine / Israël",
+   "question": "Après la reconnaissance française de l'État de Palestine (22 septembre 2025) : la maintenir avec sanctions contre le gouvernement israélien, la maintenir sans sanctions, ou revenir dessus ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Maintenir la reconnaissance et sanctionner : embargo sur les armes, suspendre l'accord UE-Israël",
+     "scores": {
+      "attal": 0,
+      "glucksmann": 0.5,
+      "lepen": 0,
+      "lisnard": 0,
+      "melenchon": 1,
+      "philippe": 0,
+      "retailleau": 0,
+      "roussel": 1,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Maintenir la reconnaissance au nom de la parole de la France, deux États, sans sanctions annoncées",
+     "scores": {
+      "attal": 0.5,
+      "glucksmann": 0.5,
+      "lepen": 0,
+      "lisnard": 1,
+      "melenchon": 0,
+      "philippe": 0.5,
+      "retailleau": 1,
+      "roussel": 0,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Revenir sur la reconnaissance / s'y opposer, soutien ferme à Israël",
+     "scores": {
+      "attal": 0,
+      "glucksmann": 0,
+      "lepen": 1,
+      "lisnard": 0,
+      "melenchon": 0,
+      "philippe": 0.5,
+      "retailleau": 0,
+      "roussel": 0,
+      "zemmour": 1
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Défendre la souveraineté de l'État de Palestine sur les territoires occupés depuis 1967 ; embargo sur les armes et suspension de l'accord d'association UE-Israël (L'Avenir en commun, nov. 2026).",
+    "lepen": "Reconnaissance qualifiée de « faute politique et morale » (2025) ; élue, elle « dénoncerait » la reconnaissance, tout en se disant favorable à deux États quand la Palestine ne sera plus « à la main du Hamas » (3 déc. 2026).",
+    "glucksmann": "Soutien à la reconnaissance ; conditionner la coopération avec Israël au droit international, suspendre l'accord UE-Israël, sanctionner la colonisation illégale (mars 2026).",
+    "philippe": "Estimait en 2025 les conditions de la reconnaissance de la Palestine non réunies ; pas d'engagement de la dénoncer dans les positions retenues.",
+    "attal": "Reconnaître la Palestine n'est « pas un tabou » mais doit être « utile » (2024).",
+    "retailleau": "Deux États avec Jérusalem « capitale commune » (LCI, 22 oct. 2026) ; élu, il maintiendrait la reconnaissance malgré ses réserves sur ses conditions (9 déc. 2026).",
+    "zemmour": "Soutien affirmé à Israël, opposé à la reconnaissance de la Palestine dans les positions retenues (relevés déc. 2026).",
+    "roussel": "Reconnaître l'État de Palestine, sanctions contre le gouvernement israélien, embargo sur les armes, interdire les produits des colonies (PCF, 2026).",
+    "lisnard": "Reconnaissance qualifiée de « faute lourde », favorable à deux États, mais il la maintiendrait au nom de la parole de la France (France 2, 10 déc. 2026)."
+   }
+  },
+  {
+   "id": "schengen-frontieres",
+   "theme": "Schengen / frontières",
+   "question": "Espace Schengen : garder la libre circulation intérieure en renforçant les frontières extérieures, réformer Schengen avec une double frontière, ou rétablir les frontières nationales ?",
+   "block": 2,
+   "options": [
+    {
+     "label": "Garder Schengen, renforcer le contrôle des frontières extérieures européennes",
+     "scores": {
+      "attal": 1,
+      "lepen": 0,
+      "lisnard": 0,
+      "philippe": 0.5,
+      "retailleau": 0,
+      "zemmour": 0
+     }
+    },
+    {
+     "label": "Réformer Schengen : double frontière nationale et européenne, contrôles nationaux stricts",
+     "scores": {
+      "attal": 0.5,
+      "lepen": 1,
+      "lisnard": 0.5,
+      "philippe": 0.5,
+      "retailleau": 1,
+      "zemmour": 0.5
+     }
+    },
+    {
+     "label": "Rétablir les frontières nationales, primauté du droit national sur les règles européennes migratoires",
+     "scores": {
+      "attal": 0,
+      "lepen": 0.5,
+      "lisnard": 0.5,
+      "philippe": 0,
+      "retailleau": 0.5,
+      "zemmour": 1
+     }
+    }
+   ],
+   "positions": {
+    "melenchon": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "lepen": "« Double frontière », contrôles aux frontières rétablis, primauté du droit national (RN, relevés 11-17 déc. 2026).",
+    "glucksmann": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "philippe": "Mieux contrôler l'espace Schengen, créer un « verrou Schengen » contre les régularisations massives, mécanismes européens de contrôle de l'asile (programme Horizons, 2026).",
+    "attal": "Renforcer le contrôle des frontières extérieures de l'espace Schengen, quotas de travail votés par le Parlement (Renaissance, relevé 11 déc. 2026).",
+    "retailleau": "Réformer les accords de Schengen pour rétablir le contrôle strict des frontières, Europe des États-nations protectrice de ses frontières extérieures (LR, relevé 11 déc. 2026).",
+    "zemmour": "Rétablir les frontières nationales, primauté absolue de la souveraineté nationale, accords bilatéraux privilégiés (Reconquête, relevé 11 déc. 2026).",
+    "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "lisnard": "Primauté du droit national en matière migratoire inscrite dans la Constitution, dérogation aux règles européennes d'asile et d'immigration (Nouvelle Énergie, relevés déc. 2026)."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "L'Hémicycle – Écologie et environnement, propositions des candidats 2027 (maj 19/12/2026)",
+   "url": "https://lhemicycle.com/theme/ecologie/"
+  },
+  {
+   "name": "L'Hémicycle – Agriculture et alimentation (maj 19/12/2026)",
+   "url": "https://lhemicycle.com/theme/agriculture/"
+  },
+  {
+   "name": "Civiqo – Faut-il refuser l'accord Mercosur ? positions des candidats 2027",
+   "url": "https://www.civiqo.fr/presidentielle-2027/positions/libre-echange"
+  },
+  {
+   "name": "Votr – Refuser les accords de libre-échange comme le Mercosur (maj 22/11/2026)",
+   "url": "https://votr.fr/fr/presidentielle-2027/sujets/refuser-les-accords-de-libre-echange-comme-le-mercosur"
+  },
+  {
+   "name": "Assemblée nationale – Compte rendu séance du 27/11/2025, résolution Mercosur",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2025-2026/premiere-seance-du-jeudi-27-novembre-2025"
+  },
+  {
+   "name": "Tantiem – Présidentielle 2027 immobilier, 9 candidats comparés (état au 01/12/2026)",
+   "url": "https://www.tantiem.com/blog/presidentielle-immobilier"
+  },
+  {
+   "name": "Wilow – DPE individuel ou collectif, présidentielle 2027 (positions au 30/11/2026)",
+   "url": "https://www.wilow.fr/post/presidentielle-2027-dpe-individuel-collectif"
+  },
+  {
+   "name": "KRNO – Votre DPE et la présidentielle 2027 (maj 05/12/2026)",
+   "url": "https://www.krno.fr/presidentielle-dpe"
+  },
+  {
+   "name": "L'Hémicycle – Transports et mobilités (maj 19/12/2026)",
+   "url": "https://lhemicycle.com/theme/transports/"
+  },
+  {
+   "name": "Boussole 2027 – Taxer davantage l'aérien ou garder la fiscalité actuelle",
+   "url": "https://lcharvol.github.io/boussole-2027-site/questions/ecol_aerien/"
+  },
+  {
+   "name": "Tour Hebdo – Grand oral du tourisme, fiscalité aérienne TSBA (05/12/2026)",
+   "url": "https://tourhebdo-dev.fr/article.html?slug=grand-oral-du-tourisme-sept-candidats-des-convictions-des-promesses-et-quelques-belles-convergences"
+  },
+  {
+   "name": "Le Figaro – Privatisation des autoroutes, positions des candidats (26/11/2026)",
+   "url": "https://www.lefigaro.fr/automobile/privatisation-des-autoroutes-comment-dominique-de-villepin-veut-corriger-son-erreur-de-2006-20261126"
+  },
+  {
+   "name": "Huffington Post – Hausse des prix des autoroutes et campagne présidentielle (déc. 2026)",
+   "url": "https://www.huffingtonpost.fr/politique/article/comment-la-hausse-des-prix-des-autoroutes-s-invite-dans-la-campagne-presidentielle_374230.html"
+  },
+  {
+   "name": "Boussole 2027 – Réguler l'installation des médecins ou garder la liberté d'installation",
+   "url": "https://lcharvol.github.io/boussole-2027-site/questions/soc_medecins/"
+  },
+  {
+   "name": "Observatoire citoyen 2027 – Santé & Services publics (maj 11/12/2026)",
+   "url": "https://www.observatoire-citoyen-2027.fr/themes/sante-services-publics"
+  },
+  {
+   "name": "Kohen Avocats – Semaine obligatoire en désert médical, candidats 2027 (26/11/2026)",
+   "url": "https://kohenavocats.com/vaccins-hpv-grippe-obligatoires-semaine-desert-medical-presidentielle-2027-candidats-constitution/"
+  },
+  {
+   "name": "Relevons – Famille, fin de vie, IVG, laïcité : ce que disent 12 candidats (déc. 2026)",
+   "url": "https://relevons.fr/presidentielle-2027-societe-famille/"
+  },
+  {
+   "name": "Affinité politique – Société, laïcité et territoires (revu 17/12/2026)",
+   "url": "https://affinitepolitique.fr/themes/societe-laicite-territoires"
+  },
+  {
+   "name": "Canna Lova – Légalisation du cannabis 2027, position des candidats (maj 02/12/2026)",
+   "url": "https://www.cannalova.fr/blogs/cannanews/presidentielle-2027-candidats-cannabis-cbd"
+  },
+  {
+   "name": "À voter 2027 – La consommation de cannabis devrait être légalisée et encadrée",
+   "url": "https://avote2027.fr/sujets/consommation-cannabis-legalisee-encadree.html"
+  },
+  {
+   "name": "L'Hémicycle – Sécurité et justice (maj 19/12/2026)",
+   "url": "https://lhemicycle.com/theme/securite/"
+  },
+  {
+   "name": "Kohen Avocats – Surpopulation carcérale : construire, louer ou réguler (nov. 2026)",
+   "url": "https://kohenavocats.com/surpopulation-carcerale-construire-louer-prisons-etranger-reguler-presidentielle-2027-candidats-constitution/"
+  },
+  {
+   "name": "Poliscope – Laïcité : ce que proposent les candidats",
+   "url": "https://www.poliscope.info/themes/laicite"
+  },
+  {
+   "name": "Demandez le programme – Société & libertés, laïcité (déc. 2026)",
+   "url": "https://demandezleprogramme.eu/themes/societe/"
+  },
+  {
+   "name": "Voter en 2027 – Culture, médias et audiovisuel public (déc. 2026)",
+   "url": "https://voteren2027.fr/themes/culture/"
+  },
+  {
+   "name": "Le Figaro – Grand oral des candidats sur la presse et l'audiovisuel public (07/12/2026)",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/audiovisuel-public-ia-liberte-d-informer-ce-qu-il-faut-retenir-du-grand-oral-de-huit-candidats-a-la-presidentielle-sur-leur-rapport-a-la-presse-20261207"
+  },
+  {
+   "name": "Poliscope – Culture et médias : ce que proposent les candidats",
+   "url": "https://www.poliscope.info/themes/culture-et-medias"
+  },
+  {
+   "name": "Kohen Avocats – Interdiction des réseaux sociaux avant 15 ans, candidats 2027 (nov. 2026)",
+   "url": "https://kohenavocats.com/interdiction-reseaux-sociaux-moins-15-ans-presidentielle-2027-candidats-constitution/"
+  },
+  {
+   "name": "Affinité politique – Les candidats et le nucléaire, glyphosate et néonicotinoïdes (déc. 2026)",
+   "url": "https://affinitepolitique.fr/analyses/les-candidats-et-le-nucleaire"
+  },
+  {
+   "name": "République 2027 — Travail et pouvoir d'achat (mesures datées, déc. 2026)",
+   "url": "https://republique2027.fr/programmes/travail"
+  },
+  {
+   "name": "Poliscope — Chômage : ce que proposent les candidats (2026)",
+   "url": "https://www.poliscope.info/themes/chomage"
+  },
+  {
+   "name": "Certiforma — Présidentielle 2027 : les candidats et la formation pro (vérifié 18 déc. 2026)",
+   "url": "https://certiforma.fr/presidentielle-2027-formation-professionnelle-cpf/"
+  },
+  {
+   "name": "Lefebvre Dalloz — Formation professionnelle, débat Medef du 8 déc. 2026",
+   "url": "https://formation.lefebvre-dalloz.fr/actualite/presidentielle-2027-les-candidats-esquissent-leurs-propositions-en-matiere-de-formation-professionnelle"
+  },
+  {
+   "name": "Kohen Avocats — Parcoursup et sélection à l'université, positions au 27 nov. 2026",
+   "url": "https://kohenavocats.com/supprimer-parcoursup-selection-universite-presidentielle-2027-candidats-constitution/"
+  },
+  {
+   "name": "Le Figaro — Parcoursup : ce que proposent les candidats (29 nov. 2026)",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/programmes/parcoursup-ce-que-proposent-les-candidats-a-l-election-presidentielle-20261129"
+  },
+  {
+   "name": "Poliscope — Recherche : ce que proposent les candidats (2026)",
+   "url": "https://www.poliscope.info/themes/recherche"
+  },
+  {
+   "name": "Le Trombi 2027 — Industrie, agriculture et recherche (recherche du 03/12/2026)",
+   "url": "https://letrombi2027.org/propositions/industrie-agriculture-recherche/"
+  },
+  {
+   "name": "L'Hémicycle — Métaux critiques et industrie (déc. 2026)",
+   "url": "https://lhemicycle.com/en/theme/metaux-critiques/"
+  },
+  {
+   "name": "Poliscope — Glucksmann ou Mélenchon, programmes comparés (2026)",
+   "url": "https://www.poliscope.info/duel/jean-luc-melenchon-vs-raphael-glucksmann"
+  },
+  {
+   "name": "Ratio 2027 — Débat Medef du 27 août 2026, Lisnard face à Roussel",
+   "url": "https://www.ratio2027.fr/var/2026-08-27-lisnard-roussel-ref26/expert"
+  },
+  {
+   "name": "L'Hémicycle — Emploi et travail (maj 19 déc. 2026)",
+   "url": "https://lhemicycle.com/en/theme/emploi/"
+  },
+  {
+   "name": "PresiTracker2027 — Programme 2027 de Jean-Luc Mélenchon, mesures sourcées",
+   "url": "https://presitracker2027.fr/candidats/melenchon"
+  },
+  {
+   "name": "Allovote — Travail et emploi (maj 7 déc. 2026)",
+   "url": "https://allovote.com/themes/travail-et-emploi/"
+  },
+  {
+   "name": "Komune — Aides publiques aux entreprises, programmes sourcés",
+   "url": "https://www.komunemedia.fr/comparateur/programmes/aides-publiques-aux-entreprises/"
+  },
+  {
+   "name": "Quizz du Berger — Grève du 5 nov. 2026 et service minimum, positions des candidats (maj 15 déc. 2026)",
+   "url": "https://www.quizz-du-berger.com/blog/greve-5-novembre-service-minimum-transports-france-candidats-2027"
+  },
+  {
+   "name": "Sénat — Séance du 4 fév. 2020, proposition Retailleau service minimum",
+   "url": "https://www.senat.fr/seances/s202002/s20200204/s20200204004.html"
+  },
+  {
+   "name": "Baromètre citoyen 2027 — Institutions et démocratie (programmes au 7 déc. 2026)",
+   "url": "https://barometre-2027.fr/programmes?theme=institutions&candidats=bernard-cazeneuve,eric-zemmour,gabriel-attal,fabien-roussel,david-lisnard,jean-luc-melenchon,raphael-glucksmann,marine-tondelier,xavier-bertrand,nathalie-arthaud,nicolas-dupont-aignan,bruno-retailleau,edouard-philippe,marine-le-pen"
+  },
+  {
+   "name": "Swipe Your President — Vote des étrangers aux municipales (au 14 déc. 2026)",
+   "url": "https://swipeyourpresident.com/sujets/droit-de-vote-des-etrangers"
+  },
+  {
+   "name": "Swipe Your President — De Villepin ou Roussel, sources vérifiées 11 déc. 2026",
+   "url": "https://swipeyourpresident.com/comparer/dominique-de-villepin-et-fabien-roussel"
+  },
+  {
+   "name": "Affinité politique — Société, laïcité et territoires, Corse (revu 17 déc. 2026)",
+   "url": "https://affinitepolitique.fr/themes/societe-laicite-territoires"
+  },
+  {
+   "name": "Le Monde — Autonomie de la Corse, projet de réforme constitutionnelle (15 juin 2026)",
+   "url": "https://www.lemonde.fr/politique/article/2026/06/15/autonomie-de-la-corse-le-projet-de-reforme-constitutionnelle-arrive-a-l-assemblee-nationale_6703131_823448.html"
+  },
+  {
+   "name": "L'Hémicycle — Territoires, ruralité et outre-mer (déc. 2026)",
+   "url": "https://lhemicycle.com/theme/territoires/"
+  },
+  {
+   "name": "Programmes 2027 — Services publics et territoires",
+   "url": "https://programmes-2027.fr/themes/services_publics/"
+  },
+  {
+   "name": "Concorde 2027 — Décentralisation : qui propose quoi (maj 8 nov. 2026)",
+   "url": "https://concorde-2027.fr/programmes/sujet/decentralisation"
+  },
+  {
+   "name": "Kohen Avocats — Loi anti-squat et expulsions, positions au 27 nov. 2026",
+   "url": "https://kohenavocats.com/loi-anti-squat-expulsions-locatives-sans-relogement-dix-jours-presidentielle-2027-candidats-constitution/"
+  },
+  {
+   "name": "L'Hémicycle — Écologie, positions datées des candidats (màj 19 déc. 2026)",
+   "url": "https://lhemicycle.com/theme/ecologie/"
+  },
+  {
+   "name": "Poliscope — Biodiversité : eau, mégabassines, ZAN (relevé déc. 2026)",
+   "url": "https://www.poliscope.info/themes/biodiversite"
+  },
+  {
+   "name": "Boussole 2027 — Tenir ou assouplir le ZAN, positions sourcées (déc. 2026)",
+   "url": "https://lcharvol.github.io/boussole-2027-site/questions/ecol_zan/"
+  },
+  {
+   "name": "Tantième — Présidentielle 2027 immobilier, suppression du ZAN (état au 1er déc. 2026)",
+   "url": "https://www.tantiem.com/blog/presidentielle-immobilier"
+  },
+  {
+   "name": "LFI — Réponse au manifeste alimentation, cantine gratuite 100 % bio locale (30 nov. 2026)",
+   "url": "https://www.polyfact.com/sources/2f53baa5-1983-4b89-b0b7-2f917af04ad2"
+  },
+  {
+   "name": "Komune — Restauration collective, programmes des candidats (relevé 9-13 nov. 2026)",
+   "url": "https://www.komunemedia.fr/comparateur/programmes/restauration-collective/"
+  },
+  {
+   "name": "Poliscope — Glucksmann / Mélenchon : cantines, taxe ultra-transformés (déc. 2026)",
+   "url": "https://www.poliscope.info/duel/jean-luc-melenchon-vs-raphael-glucksmann"
+  },
+  {
+   "name": "Acturadar — Agriculture : cantines 80 % français, stockage d'eau (11-14 déc. 2026)",
+   "url": "https://acturadar.com/en/programmes/agriculture"
+  },
+  {
+   "name": "Avant/Après 2027 — Animaux : propositions citées des candidats (déc. 2026)",
+   "url": "https://avantapres2027.fr/themes/animaux/"
+  },
+  {
+   "name": "Engagement Animaux 2022 — corrida, chasse, positions des candidats (2022)",
+   "url": "https://www.relations-publiques.pro/241721/representations-et-realite-de-lengagement-des-candidats-a-la-presidentielle-sur-la-condition-animale-des-decalages-et-des-clivages-politiques.html"
+  },
+  {
+   "name": "L'Hémicycle — Famille et grand âge, positions datées (màj 19 déc. 2026)",
+   "url": "https://lhemicycle.com/theme/famille/"
+  },
+  {
+   "name": "Poliscope — Dépendance et grand âge : EHPAD, aidants (déc. 2026)",
+   "url": "https://www.poliscope.info/themes/dependance-et-grand-age"
+  },
+  {
+   "name": "Poliscope — Famille : crèches, congé de naissance (déc. 2026)",
+   "url": "https://www.poliscope.info/themes/famille"
+  },
+  {
+   "name": "Directeurs ESSMS — Présidentielle 2027 et handicap, état au 1er déc. 2026",
+   "url": "https://directeurs-essms.fr/articles/presidentielle-2027-handicap-programmes-candidats/"
+  },
+  {
+   "name": "Poliscope — Handicap : AAH au SMIC, AESH (déc. 2026)",
+   "url": "https://www.poliscope.info/themes/handicap"
+  },
+  {
+   "name": "Repère 2027 — Sécurité et justice, positions datées (déc. 2026)",
+   "url": "https://repere2027.fr/programmes/securite/"
+  },
+  {
+   "name": "Kohen Avocats — Excuse de minorité, majorité pénale 15/16 ans (26 nov. 2026)",
+   "url": "https://kohenavocats.com/excuse-de-minorite-majorite-penale-16-ans-candidats-presidentielle-2027-constitution/"
+  },
+  {
+   "name": "Polradar — Justice des mineurs, positions documentées (déc. 2026)",
+   "url": "https://www.polradar.fr/questions/securite-justice-mineurs/"
+  },
+  {
+   "name": "Orange Tech — Débat IA BFMTV, reconnaissance faciale (4 déc. 2026)",
+   "url": "https://tech.orange.fr/innovation/sciences/election-presidentielle-de-2027-on-a-suivi-le-grand-debat-ia-sur-bfm-tv-et-c-est-impossible-de-debattre-efficacement-de-l-ia-pour-le-moment-CNT000002uczru.html"
+  },
+  {
+   "name": "Wyp Agency — Vidéoprotection et reconnaissance faciale, positions sourcées (màj 1er déc. 2026)",
+   "url": "https://wyp.agency/presidentielle-2027-ia/questions/videoprotection-reconnaissance-faciale/"
+  },
+  {
+   "name": "Boussole 2027 — Vidéosurveillance algorithmique, positions sourcées (déc. 2026)",
+   "url": "https://lcharvol.github.io/boussole-2027-site/questions/sec_videosurveillance/"
+  },
+  {
+   "name": "L'Hémicycle — Défense : dissuasion, OTAN, positions datées (màj 19 déc. 2026)",
+   "url": "https://lhemicycle.com/en/theme/defense/"
+  },
+  {
+   "name": "Repère 2027 — Europe et défense : OTAN, dissuasion (déc. 2026)",
+   "url": "https://repere2027.fr/programmes/europe-defense/"
+  },
+  {
+   "name": "Demandez le programme — Europe/international : dissuasion Philippe (1er mars 2026)",
+   "url": "https://demandezleprogramme.eu/themes/international/"
+  },
+  {
+   "name": "L'Hémicycle — International : Palestine/Israël, positions datées (màj 19 déc. 2026)",
+   "url": "https://lhemicycle.com/theme/international/"
+  },
+  {
+   "name": "HaBayta — Reconnaissance de la Palestine : Retailleau, Lisnard, Le Pen (oct.-déc. 2026)",
+   "url": "https://www.habayta.org/p/presidentielle-2027-quand-les-candidats"
+  },
+  {
+   "name": "Observatoire citoyen 2027 — Europe et immigration, Schengen (màj 11 déc. 2026)",
+   "url": "https://www.observatoire-citoyen-2027.fr/themes/europe-international"
+  },
+  {
+   "name": "Baromètre 2027 — Immigration : verrou Schengen Philippe (19 nov. 2026)",
+   "url": "https://barometre-2027.fr/programmes?theme=immigration&candidats=bernard-cazeneuve,edouard-philippe,eric-zemmour,gabriel-attal,fabien-roussel,marine-tondelier,david-lisnard,jean-luc-melenchon,raphael-glucksmann,nicolas-dupont-aignan"
+  },
+  {
+   "name": "Election.fr — Positions comparées : bassines Zemmour (14 mai 2024), EHPAD Zemmour (25 mars 2022)",
+   "url": "https://election.fr/presidentielle-2027/positions/comparer/raphael-glucksmann-et-eric-zemmour/"
+  },
+  {
+   "name": "Trouve ton candidat — Roussel : eau, AAH au SMIC, ESAT (déc. 2026)",
+   "url": "https://trouvetoncandidat.fr/comparer/fabien-roussel-vs-natacha-polony/"
+  },
+  {
+   "name": "La France de 2027 — Famille et social : petite enfance gratuite Roussel (déc. 2026)",
+   "url": "https://lafrancede2027.fr/themes/famille-social/"
+  }
+ ]
+}

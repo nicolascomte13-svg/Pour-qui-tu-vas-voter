@@ -2,7 +2,8 @@ import json
 C=[("melenchon","Jean-Luc Mélenchon","La France insoumise"),("lepen","Marine Le Pen","Rassemblement national"),
 ("glucksmann","Raphaël Glucksmann","Place publique"),("philippe","Édouard Philippe","Horizons"),
 ("attal","Gabriel Attal","Renaissance"),("retailleau","Bruno Retailleau","Les Républicains"),
-("zemmour","Éric Zemmour","Reconquête"),("roussel","Fabien Roussel","Parti communiste français")]
+("zemmour","Éric Zemmour","Reconquête"),("roussel","Fabien Roussel","Parti communiste français"),
+("lisnard","David Lisnard","Nouvelle Énergie")]
 IDS=[c[0] for c in C]
 def S(**kw): return kw
 def Q(id,theme,question,options,positions):
@@ -186,6 +187,68 @@ Q("semaine-4-jours","Travail","Expérimenter la semaine de 4 jours ?",
   ("Travailler plus : heures sup. libres et exonérées",S(philippe=1,retailleau=1,zemmour=.5,attal=.5,roussel=0,melenchon=0))],
  P(attal="Expérimenter la semaine de 4 jours sans réduction du temps de travail.",roussel="32 heures comme horizon, semaine de 32 h sans baisse de salaire (programme repris).",melenchon="32 h métiers pénibles/nuit, généralisation négociée.",philippe="35 h non obligatoires, heures sup. exonérées.",retailleau="Sortir des 35 h en entreprise.",zemmour="Heures sup. exonérées, travailler plus.",glucksmann="Maintien de la durée actuelle du travail.")),
 ]
+# David Lisnard (Nouvelle Énergie), ajouté le 20/12/2026.
+# Scores par question, dans l'ordre des options ; None = non prononcé sur cette
+# option (ni point gagné ni point perdu, exclu du dénominateur).
+# Positions publiques 2026 relevées dans les sources datées du champ "sources"
+# (L'Hémicycle fiche Lisnard, Le Rempart fiche maj 12/12/2026, programmes-2027
+# 98 mesures sourcées Nouvelle Énergie, Repère 2027). Aucune position déduite :
+# "prix" et "institutions" (49.3/proportionnelle) restent non prononcés.
+LISNARD={
+"smic":([0,1,.5],"Pas de hausse du SMIC imposée : augmenter le net en baissant cotisations et CSG des actifs (9,2 % → 6,2/6,6 % selon les annonces), 120 Md€ rendus en salaire net (oct.-déc. 2026)."),
+"retraite":([0,0,1,0],"Âge légal à 65 ans, « impératif national urgent », 43,5 annuités citées (programme maj 27/11/2026, entretiens 22 et 26/11/2026)."),
+"capitalisation":([1,0],"Étage de capitalisation collective obligatoire en complément d'un socle par répartition dès 65 ans (2026)."),
+"nucleaire":([0,1],"Prolonger les réacteurs jusqu'à 60 ans, construire des EPR de nouvelle génération et des mini-réacteurs (2026)."),
+"eoliennes":([0,1],"Fin des régimes de soutien spécifiques : renouvelables ramenés au droit commun, éolien/solaire choisis localement en autoconsommation, pas de financement du dernier appel d'offres éolien en mer (26/10/2026)."),
+"immigration":([0,1,.5],"Titres de séjour divisés par huit, quotas de main-d'œuvre qualifiée, fin du droit du sol automatique, regroupement familial conditionné (ressources, intégration), référendum sur l'immigration (2026)."),
+"ame":([0,1],"Supprimer l'AME, remplacée par une aide d'urgence limitée aux soins vitaux (2026)."),
+"isf":([0,0,1],"Opposé à la taxe Zucman et à toute hausse d'impôt sur les très grandes fortunes ; supprimer l'IFI et les droits de succession en ligne directe (10/11/2026)."),
+"heritage":([0,1],"Supprimer les droits de succession en ligne directe, donations libéralisées (10/11/2026)."),
+"tva-energie":([0,0,1],"Pas de TVA énergie à 5,5 % (position relevée 18/09/2026) : suspendre les CEE carburant (−17 centimes/litre selon lui) et supprimer la part État de l'accise électricité (13/12/2026)."),
+"prix":([None,None,None],"Pas de position connue sur le blocage des prix de première nécessité au 20/12/2026 : ni point gagné ni point perdu."),
+"carburant":([0,1,0],"Suspendre six mois les certificats d'économies d'énergie sur les carburants, −17 centimes/litre selon lui ; refus des chèques carburant (sept.-oct. 2026)."),
+"ecole-examen":([1,0,None],"Certificat de fin de primaire conditionnant l'entrée au collège (programme École, 2026)."),
+"enseignants":([1,1,.5],"Enseignants +20 % en cinq ans sous conditions, autonomie des chefs d'établissement (recrutement, budget), fondamentaux le matin (2026)."),
+"sante":([0,.5,None],"Pas de 100 % Sécu : assurance maladie mise en concurrence (panier de soins garanti, libre choix de l'assureur, couverture dès le premier euro possible), suppression des ARS, maisons de santé par canton, accès direct remboursé aux paramédicaux (2026)."),
+"ric":([.5,1,.5],"Vrai référendum d'initiative populaire praticable et article 11 ouvert à tout sujet (discours de Bayeux, 17/06/2026) ; révocation des élus non prononcée."),
+"institutions":([None,None,None],"Septennat, référendum élargi et provinces proposés (17/06/2026), mais pas de position précise retrouvée sur 49.3, proportionnelle ou nombre de parlementaires : ni point gagné ni point perdu."),
+"ue":([0,1,0],"Réformer l'UE sans la quitter : compétences recentrées, primauté du droit national en matière migratoire, dérogation asile à la danoise, référendum d'arbitrage ; « souveraineté européenne » qualifiée d'oxymore (2026)."),
+"ukraine":([1,0,0],"Soutien militaire à l'Ukraine, produire et livrer des armes/munitions pour que la Russie ne gagne pas (programme 2026, positions 2024-2025 réaffirmées)."),
+"securite":([1,0,.5],"Peines planchers pour récidivistes, sanction dès la première infraction, fin des réductions automatiques, 20 000 places de prison, présence policière sur le terrain portée à 50 % (2026)."),
+"travail":([0,0,1],"Sortir du « carcan rigide des 35 heures » : accord d'entreprise pouvant déroger à la durée légale à la hausse comme à la baisse (13/12/2026)."),
+"logement-sru":([0,0,1],"Supprimer l'article 55 de la loi SRU (quotas de logements sociaux), remplacé le cas échéant par un objectif négocié avec les collectivités (2026)."),
+"priorite-nationale":([.5,0,.5],"Prestations non contributives des étrangers conditionnées à cinq ans de résidence régulière (2026) ; pas de priorité nationale annoncée pour le logement social."),
+"dette":([1,0],"200 Md€ d'économies, dont 80 Md€ la première année, dépense publique sous 50 % du PIB en dix ans (2026)."),
+"fonctionnaires":([1,.5],"400 000 à 450 000 postes publics en moins en net, non-remplacements surtout administratifs, agents réaffectés au terrain (10/12/2026)."),
+"famille":([.5,None,.5],"Allocation universelle de 150 €/mois dès le premier enfant, sans condition de ressources, prime de naissance 2 500 € (tribune 2025 reprise en 2026) ; allocations des étrangers conditionnées à cinq ans de résidence."),
+"service-national":([1,0,0],"Service militaire obligatoire court, universel, en caserne et en uniforme, environ trois mois (position 2025 reprise dans les fiches 2026)."),
+"aides-plafond":([.5,.5,0],"Allocation sociale unique plafonnée à un pourcentage du SMIC, pourcentage non chiffré, écart d'au moins 500 € avec un temps plein au plus bas salaire ; prestations non contributives des étrangers après cinq ans de résidence (2026)."),
+"salaires-indexation":([None,.5,.5],"Indexation des salaires non prononcée ; hausse du net par baisse des cotisations/CSG, heures supplémentaires majorées de 10 % par défaut sans supplément de charges patronales (2026)."),
+"ia":([0,1,.5],"Capacité française et européenne de production d'IA et de robots, amortissement accéléré de la robotique, simplification de la réglementation IA (nov.-déc. 2026) ; pas de taxe IA/robots."),
+"vehicules-electriques":([None,None,.5],"Plutôt contre l'interdiction des thermiques neuves en 2035, critique du principe sans projet opérationnel détaillé (relevé déc. 2026) ; neutralité technologique des transports."),
+"zfe":([1,0],"Supprimer les zones à faibles émissions par une loi dès l'arrivée au pouvoir (2026)."),
+"loyers":([0,1,None],"Pas d'encadrement des loyers proposé : libérer le marché du logement, fiscalité locative allégée (flat tax 25 % évoquée), expulsion des squatteurs facilitée (2026)."),
+"defense":([0,0,1],"Défense portée au-delà de 3 % du PIB, rester dans l'OTAN, refuser une armée européenne commune, moderniser la dissuasion nucléaire nationale (2025-2026)."),
+"immigration-legale":([1,.5,0],"Titres de séjour divisés par huit, objectif inférieur à 100 000 entrées par an étudiants compris, quotas de main-d'œuvre qualifiée (2026)."),
+"semaine-4-jours":([None,0,.5],"Semaine de 4 jours non prononcée ; durée du travail négociée en entreprise, heures supplémentaires sans supplément de charges patronales (2026)."),
+}
+for q in questions:
+    scores,position=LISNARD[q["id"]]
+    assert len(scores)==len(q["options"]),q["id"]
+    for opt,s in zip(q["options"],scores):
+        if s is not None: opt["scores"]["lisnard"]=s
+    q["positions"]["lisnard"]=position
+# Extension facultative : 36 questions supplémentaires (bloc 2), positions
+# publiques vérifiées le 20/12/2026, sources datées dans extension.json.
+# Parcours : résultat au bout des 36 premières, puis extension pour affiner
+# (72 au total), un seul rédhibitoire par bloc de 36.
+import os
+for q in questions: q["block"]=1
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"extension.json")) as f:
+    _ext=json.load(f)
+assert len(questions)==36 and len(_ext["questions"])==36
+assert len({q["id"] for q in questions+_ext["questions"]})==72
+questions=questions+_ext["questions"]
 data={"updated":"20 décembre 2026","disclaimer":"Aide ludique à la réflexion, pas une consigne de vote. Programmes évolutifs, vérifier les sources.",
 "candidates":[{"id":i,"name":n,"party":p} for i,n,p in C],"questions":questions,
 "sources":[
@@ -194,7 +257,15 @@ data={"updated":"20 décembre 2026","disclaimer":"Aide ludique à la réflexion,
  {"name":"Tracker 2027, pages Glucksmann / Mélenchon, crawl 19/12/2026","url":"https://tracker-2027.vercel.app/candidats/glucksmann.html"},
  {"name":"Le Rempart, programmes Roussel / Glucksmann / Zemmour, relevés déc. 2026","url":"https://www.le-rempart.org/presidentielle-2027/fabien-roussel"},
  {"name":"Le Figaro, temps de travail dans la campagne, 16/12/2026","url":"https://www.lefigaro.fr/social/du-travailler-plus-aux-32-heures-comment-le-temps-de-travail-s-invite-dans-la-campagne-presidentielle-20261216"},
- {"name":"Le Monde, IA des candidats, débat 04/12/2026","url":"https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html"}
+ {"name":"Le Monde, IA des candidats, débat 04/12/2026","url":"https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html"},
+ {"name":"L'Hémicycle, fiche David Lisnard, crawl 20/12/2026","url":"https://lhemicycle.com/candidat/david-lisnard/"},
+ {"name":"Le Rempart, programme David Lisnard, fiche maj 12/12/2026","url":"https://www.le-rempart.org/presidentielle-2027/david-lisnard"},
+ {"name":"Programmes 2027, David Lisnard, 98 mesures sourcées Nouvelle Énergie, consulté 20/12/2026","url":"https://programmes-2027.fr/candidats/lisnard/?nouveautes=1"},
+ {"name":"Repère 2027, programme David Lisnard thème par thème, consulté 20/12/2026","url":"https://repere2027.fr/programmes/david-lisnard/"}
 ]}
-with open('/home/hatch/workspace/pour-qui-tu-vas-voter/data.json','w') as f: json.dump(data,f,ensure_ascii=False,indent=1)
+_seen={(x["name"],x["url"]) for x in data["sources"]}
+for x in _ext["sources"]:
+    if (x["name"],x["url"]) not in _seen:
+        data["sources"].append(x); _seen.add((x["name"],x["url"]))
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"data.json"),'w') as f: json.dump(data,f,ensure_ascii=False,indent=1)
 print(len(questions),'questions')
