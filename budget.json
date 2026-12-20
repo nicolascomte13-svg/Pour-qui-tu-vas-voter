@@ -1,0 +1,571 @@
+{
+ "smic": {
+  "budget": "Repère : le budget de l'État tourne autour de 600 Md€ par an, et les allègements de cotisations sur les bas salaires coûtent déjà plusieurs dizaines de milliards. Porter le SMIC à 1 700 € net serait surtout payé par les employeurs, mais l'État paierait aussi (fonctionnaires au SMIC, allègements accrus), en récupérant une partie en cotisations et en moindres aides au revenu. Baisser cotisations ou CSG, c'est l'inverse : le salaire net monte sans coût pour l'entreprise, mais la Sécu perd directement des recettes. Tout dépend donc de l'ampleur de la baisse et de la compensation annoncée, rarement détaillée.",
+  "options": [
+   "Estimation : coût net pour les finances publiques de l'ordre de 5 à 15 Md€/an (environ 1 à 2,5 % du budget de l'État), le reste étant à la charge des employeurs, avec un risque d'effet sur l'emploi peu qualifié difficile à chiffrer.",
+   "Très variable selon l'ampleur : quelques milliards pour un geste ciblé, mais 40 Md€/an ou plus si l'on baisse la CSG de plusieurs points, soit près de 7 % du budget de l'État à compenser.",
+   "Quasi neutre à quelques Md€/an de recettes perdues si l'exonération des heures supplémentaires est élargie, le gain ne profitant qu'aux salariés qui en font."
+  ]
+ },
+ "retraite": {
+  "budget": "Les retraites coûtent environ 380 Md€ par an, de loin le premier poste de dépense publique, devant la santé (~330 Md€). L'âge de départ est le levier le plus puissant : selon les estimations publiques, chaque année d'âge en plus ou en moins vaut, à terme, de l'ordre de 15 à 20 Md€ par an. Partir plus tôt coûte donc des dizaines de milliards, qu'il faut financer par des cotisations, des impôts ou des pensions plus faibles. Les effets sont progressifs : faibles les premières années, pleins au bout d'une dizaine d'années.",
+  "options": [
+   "Estimation : 50 à 80 Md€/an de coût supplémentaire à terme par rapport à 64 ans, soit 8 à 13 % du budget de l'État, sauf hausse forte des cotisations ou baisse des pensions.",
+   "Estimation : environ 15 à 25 Md€/an de plus que le départ à 64 ans à terme, soit 2,5 à 4 % du budget de l'État, à financer d'une manière ou d'une autre.",
+   "C'est l'option qui économise le plus : passer à 65 ans rapporterait de l'ordre de 10 à 20 Md€/an à terme par rapport à 62 ans, en cotisations en plus et pensions versées plus tard.",
+   "Difficile à chiffrer sans connaître la durée exigée : à durée égale, l'effet peut être proche de celui des 64 ans, mais tout dépend des décotes et des carrières longues."
+  ]
+ },
+ "capitalisation": {
+  "budget": "Aujourd'hui, les cotisations des actifs paient directement les pensions des retraités (répartition, ~380 Md€/an). Ajouter de la capitalisation ne fait pas disparaître ce coût : si une part des cotisations part vers des fonds, il manque d'autant d'argent pour les pensions actuelles, sauf à cotiser double pendant la transition. En simple complément volontaire, le coût public se limite à des avantages fiscaux de quelques milliards. Le vrai enjeu est donc la transition, qui peut coûter des dizaines de milliards par an pendant des années.",
+  "options": [
+   "Si elle remplace une partie des cotisations, trou de financement de plusieurs dizaines de Md€/an pendant la transition ; en pur complément, seulement quelques Md€/an d'avantages fiscaux.",
+   "Quasi neutre en soi : on garde le système actuel, mais il faut alors financer l'équilibre des retraites (~380 Md€/an) par l'âge, les cotisations ou le niveau des pensions."
+  ]
+ },
+ "nucleaire": {
+  "budget": "Construire des réacteurs est un investissement énorme mais étalé : un EPR coûte de l'ordre de 10 à 15 Md€, et un programme de 6 à 14 réacteurs représente donc 70 à plus de 150 Md€ sur quinze à vingt ans, porté surtout par EDF avec la garantie de l'État. Sortir du nucléaire impose de construire très vite autant d'éolien, de solaire, de stockage et de réseaux, un investissement du même ordre de grandeur, voire supérieur. Dans les deux cas, ce sont quelques milliards par an d'argent public ou garanti, à comparer aux ~50 Md€ du budget de la défense. L'incertitude principale : les délais et les dépassements de coût, fréquents dans les deux filières.",
+  "options": [
+   "Investissement de remplacement de plusieurs dizaines de Md€ étalés sur des décennies, plus le démantèlement ; coût annuel public difficile à chiffrer précisément, de l'ordre de quelques Md€/an.",
+   "De l'ordre de 5 à 10 Md€/an d'investissement pendant la construction (EDF et garanties de l'État), récupérés ensuite par la vente d'électricité si les chantiers tiennent leurs délais."
+  ]
+ },
+ "eoliennes": {
+  "budget": "Le soutien public aux énergies renouvelables (éolien et solaire) coûte de l'ordre de 5 à 9 Md€ par an selon les prix de l'électricité, car l'État compense l'écart avec le prix de marché. C'est environ 1 % du budget de l'État, mais les contrats signés engagent pour quinze à vingt ans. Arrêter les nouveaux projets économise surtout à l'avenir, pas tout de suite, et peut coûter des indemnités si l'on casse des contrats. À l'inverse, développer l'éolien en mer engage de gros volumes de subventions futures si les prix garantis sont élevés.",
+  "options": [
+   "Quelques Md€/an de soutien supplémentaire à terme selon les prix garantis des appels d'offres, en échange d'une électricité sans combustible importé.",
+   "Économie progressive de quelques Md€/an sur les nouveaux contrats seulement, les engagements déjà signés continuant d'être payés pendant des années."
+  ]
+ },
+ "immigration": {
+  "budget": "C'est un sujet où le chiffrage net est très disputé : l'accueil, l'asile et les contrôles coûtent quelques Md€ par an (AME ~1,2 Md€ comprise), tandis que les immigrés qui travaillent paient cotisations et impôts comme les autres. Les études publiques concluent à un effet budgétaire global faible, positif ou négatif selon l'âge d'arrivée et le taux d'emploi. Régulariser des travailleurs fait rentrer des cotisations ; réduire fortement les entrées économise des prestations mais prive aussi l'économie de main-d'œuvre et de cotisants. Aucun ordre de grandeur ne permet de financer, à lui seul, les retraites ou la santé.",
+  "options": [
+   "Plutôt favorable aux recettes : des travailleurs régularisés cotisent et paient des impôts, soit un gain estimé de quelques Md€/an au maximum, difficile à isoler.",
+   "Économies possibles de quelques Md€/an sur l'accueil et certaines prestations, en partie annulées par des cotisations en moins et des pénuries de main-d'œuvre.",
+   "Mesure surtout symbolique et juridique : effet budgétaire direct faible et très incertain, de l'ordre de 1 Md€/an au plus, hors coût d'un référendum."
+  ]
+ },
+ "ame": {
+  "budget": "L'aide médicale d'État coûte environ 1,2 Md€ par an, soit 0,2 % du budget de l'État et une goutte d'eau face aux ~330 Md€ de dépenses de santé. La limiter à l'urgence vitale ne peut donc économiser qu'une partie de cette somme. Les médecins alertent en outre sur les reports de soins : une maladie soignée tard, aux urgences, ou une épidémie non traitée peuvent coûter plus cher ensuite. C'est donc un débat de principe bien plus qu'un levier d'économies.",
+  "options": [
+   "Environ 1,2 Md€/an, soit 0,2 % du budget de l'État ; l'intégrer au régime général ne changerait guère ce montant.",
+   "Économie maximale théorique inférieure à 1 Md€/an, et sans doute bien moins une fois comptés les soins d'urgence et les complications évitées trop tard."
+  ]
+ },
+ "isf": {
+  "budget": "L'ancien ISF rapportait environ 5 Md€ par an avant sa suppression ; l'IFI actuel, limité à l'immobilier, rapporte de l'ordre de 2 à 3 Md€. Une taxe de 2 % sur les fortunes de plus de 100 M€ rapporterait, sur le papier, 15 à 25 Md€, mais ce calcul suppose que personne ne s'exile ni n'optimise, ce qui le rend très incertain. À l'inverse, supprimer l'IFI et alléger les successions coûte quelques milliards par an. Même dans le scénario le plus favorable, on parle de 1 à 4 % du budget de l'État : utile, mais loin de boucher le déficit à soi seul.",
+  "options": [
+   "Estimation : +5 à +10 Md€/an selon l'assiette et les taux, soit environ 1 à 1,7 % du budget de l'État.",
+   "Rendement théorique de 15 à 25 Md€/an pour une taxe de 2 % au-delà de 100 M€, mais très incertain car concentré sur quelques centaines de foyers mobiles.",
+   "Coût de l'ordre de 3 à 8 Md€/an si l'on supprime l'IFI et qu'on allège fortement les successions, à compenser ailleurs."
+  ]
+ },
+ "heritage": {
+  "budget": "Les droits de succession et de donation rapportent environ 17 à 20 Md€ par an, soit près de 3 % du budget de l'État, et l'essentiel vient des gros patrimoines, la plupart des héritages étant peu ou pas taxés. Taxer davantage les très gros héritages peut rapporter quelques milliards supplémentaires, mais les stratégies d'optimisation (donations anticipées, démembrement) limitent le rendement. Supprimer ces droits en ligne directe, en revanche, ferait perdre la majeure partie de la recette. L'arbitrage est donc réel, mais borné par ces ~20 Md€.",
+  "options": [
+   "Estimation : +2 à +5 Md€/an si l'on durcit vraiment les très gros héritages et qu'on limite l'optimisation, soit moins de 1 % du budget de l'État.",
+   "Coût élevé : supprimer les droits en ligne directe ferait perdre de l'ordre de 10 à 15 Md€/an, soit environ 2 % du budget de l'État."
+  ]
+ },
+ "tva-energie": {
+  "budget": "La TVA est la première recette de l'État, de l'ordre de 200 Md€ par an. Baisser son taux de 20 % à 5,5 % sur toute l'énergie (électricité, gaz, fioul, carburants) coûterait très cher, car tout le monde en profiterait, y compris les ménages aisés et les entreprises qui la récupèrent déjà. Des aides ciblées sur les ménages modestes coûtent beaucoup moins pour le même soulagement. Baisser les taxes sur le carburant se chiffre facilement : chaque centime par litre représente environ 0,4 à 0,5 Md€ par an.",
+  "options": [
+   "Estimation : 15 à 25 Md€/an de recettes perdues, soit 2,5 à 4 % du budget de l'État, pour un gain diffus pour tous les consommateurs.",
+   "Beaucoup moins cher : 1 à 3 Md€/an d'aides ciblées peuvent soulager autant les ménages modestes, mais c'est plus compliqué à distribuer.",
+   "De l'ordre de 6 à 8 Md€/an pour 15 centimes par litre, et jusqu'à environ 18 Md€/an pour 40 centimes, sauf si la baisse passe par des dispositifs hors budget comme les certificats d'économies d'énergie."
+  ]
+ },
+ "prix": {
+  "budget": "Bloquer les prix ne coûte presque rien directement à l'État si ce sont les marges des entreprises qui absorbent l'effort, mais il faut alors accepter des risques de pénuries, de baisse de qualité ou de faillites de petits commerces. Si l'État compense les vendeurs, la facture peut en revanche grimper vite et sans plafond clair. La TVA à 0 % sur des produits essentiels a un coût connu : une recette perdue de plusieurs milliards. Les aides ciblées restent l'option la moins chère, au prix d'une usine à gaz administrative.",
+  "options": [
+   "Quasi neutre pour le budget si les marges absorbent le blocage, mais coût indirect possible (pénuries, compensations) difficile à chiffrer à l'avance.",
+   "Estimation : 4 à 8 Md€/an de TVA perdue selon la liste des 100 produits, soit environ 1 % du budget de l'État.",
+   "De l'ordre de 1 à 3 Md€/an pour des aides aux ménages modestes, bien moins qu'une baisse générale de TVA."
+  ]
+ },
+ "carburant": {
+  "budget": "Les taxes sur le carburant rapportent de l'ordre de 30 Md€ par an à l'État, et chaque centime par litre vaut environ 0,4 à 0,5 Md€ de recette annuelle. Plafonner le prix à la pompe ne coûte rien tant que le prix de marché reste sous le plafond, mais devient très cher si le pétrole flambe et que l'État compense la différence. Baisser les taxes a un coût prévisible et immédiat. Les aides aux gros rouleurs coûtent bien moins cher, mais laissent de côté ceux qui ne remplissent pas les critères.",
+  "options": [
+   "Coût nul si le marché reste sous le plafond, mais potentiellement 5 à 15 Md€/an de compensation si les prix mondiaux dépassent durablement 1,60-1,70 € le litre.",
+   "Coût prévisible : environ 6 à 8 Md€/an pour 15 centimes de baisse, jusqu'à ~18 Md€/an pour 40 centimes, soit 1 à 3 % du budget de l'État.",
+   "De l'ordre de 0,5 à 2 Md€/an selon le nombre de bénéficiaires, l'option la moins coûteuse mais aussi la plus étroite."
+  ]
+ },
+ "ecole-examen": {
+  "budget": "L'éducation nationale coûte environ 65 Md€ par an à l'État, presque entièrement en salaires d'enseignants. Un examen d'entrée en 6e, en lui-même, ne coûte que l'organisation des épreuves : quelques dizaines de millions. Le vrai coût viendrait de ce qu'on fait des élèves qui échouent : redoublements et accompagnement renforcé, qui mobilisent des enseignants supplémentaires. Investir dans les effectifs et les salaires, en revanche, se chiffre en milliards (voir question suivante).",
+  "options": [
+   "Organisation quasi neutre (quelques dizaines de M€), mais redoublements et soutien aux élèves en échec : de l'ordre de 0,5 à 2 Md€/an selon le dispositif.",
+   "C'est là que sont les milliards : recruter et mieux payer les enseignants coûte plusieurs Md€/an, à comparer aux ~65 Md€ du budget de l'éducation.",
+   "Quasi neutre budgétairement : réorganiser les filières et les épreuves coûte surtout en préparation des programmes, pas en dépenses nouvelles."
+  ]
+ },
+ "enseignants": {
+  "budget": "Le budget de l'éducation (~65 Md€) est d'abord une masse salariale : environ 900 000 enseignants. Les augmenter tous de 20 % coûterait donc de l'ordre de 7 à 9 Md€ par an, et recruter 90 000 enseignants supplémentaires environ 5 Md€ par an charges comprises. C'est plus de 1 % du budget de l'État, mais c'est aussi le cœur du service rendu. L'autonomie des établissements et la priorité aux fondamentaux coûtent, eux, très peu en comparaison : ce sont des choix d'organisation.",
+  "options": [
+   "Estimation : 5 à 9 Md€/an selon qu'on recrute massivement, qu'on augmente les salaires de 20 %, ou les deux, soit environ 1 à 1,5 % du budget de l'État.",
+   "Quasi neutre : donner plus de liberté aux chefs d'établissement ne coûte presque rien, l'effet dépend de l'usage qu'ils en font.",
+   "Faible coût : formation, manuels et horaires réorganisés, de l'ordre de 0,1 à 0,5 Md€/an au maximum."
+  ]
+ },
+ "sante": {
+  "budget": "La santé coûte environ 330 Md€ par an au total, dont l'essentiel via l'assurance maladie. Rembourser 100 % des soins prescrits ne créerait pas de soins nouveaux : cela transférerait à la Sécu ce que paient aujourd'hui les mutuelles et les patients, soit plusieurs dizaines de milliards à financer par des cotisations ou des impôts. Réorganiser l'hôpital et les soins de proximité demande des investissements, avec des économies espérées mais incertaines. Les arrêts maladie, eux, coûtent de l'ordre de 15 à 17 Md€ d'indemnités par an : c'est là que les jours de carence cherchent des économies.",
+  "options": [
+   "Transfert massif vers la Sécu : de l'ordre de 30 à 40 Md€/an supplémentaires à financer, compensés en partie par la disparition des cotisations de mutuelle des ménages.",
+   "Investissements de quelques Md€ (maisons de santé, hôpital) pour des économies d'organisation espérées mais difficiles à garantir et à chiffrer.",
+   "Économie possible de 2 à 4 Md€/an pour la Sécu avec des jours de carence généralisés, mais une partie du coût serait simplement transférée aux employeurs et aux salariés."
+  ]
+ },
+ "ric": {
+  "budget": "Un référendum national coûte de l'ordre de 50 à 150 M€ en organisation (bureaux de vote, matériel, campagne officielle), soit une fraction minuscule du budget de l'État (~600 Md€). Le coût budgétaire direct du RIC est donc faible, même avec plusieurs votes par an. Le vrai enjeu financier est indirect : les mesures votées par référendum peuvent, elles, coûter ou rapporter des milliards. Un vote par Internet sécurisé demanderait un investissement initial, puis réduirait le coût de chaque consultation.",
+  "options": [
+   "Quelques dizaines à une centaine de M€ par scrutin, plus des élections partielles en cas de révocation : quasi neutre à l'échelle du budget de l'État.",
+   "Même ordre de grandeur : moins de 0,2 Md€ par référendum, l'essentiel du coût ou du gain venant des décisions votées.",
+   "Quasi neutre aussi : un référendum présidentiel coûte le même prix d'organisation, seule la fréquence des votes change la facture."
+  ]
+ },
+ "institutions": {
+  "budget": "Les institutions coûtent peu à l'échelle du pays : l'Assemblée nationale et le Sénat représentent ensemble de l'ordre de 1,2 Md€ par an, soit 0,2 % du budget de l'État. Une assemblée constituante ou le passage à la proportionnelle sont des choix démocratiques presque gratuits. Réduire le nombre de parlementaires économiserait quelques centaines de millions au maximum. Aucune de ces options ne change donc l'équilibre des finances publiques.",
+  "options": [
+   "Quasi neutre : organiser une constituante et un référendum coûterait quelques dizaines à une centaine de M€, une seule fois.",
+   "Quasi neutre : changer le mode de scrutin et supprimer le 49.3 ne coûte presque rien, les effets sont politiques, pas budgétaires.",
+   "Économie modeste, de l'ordre de 0,1 à 0,3 Md€/an au maximum en réduisant fortement députés et sénateurs."
+  ]
+ },
+ "ue": {
+  "budget": "La France verse environ 25 à 28 Md€ par an au budget européen et en récupère une bonne partie (agriculture, régions, recherche) : sa contribution nette est de l'ordre de 10 à 12 Md€ par an, soit environ 2 % du budget de l'État. Plafonner cette contribution nette à 5 Md€ économiserait donc 5 à 7 Md€, si les partenaires acceptaient, ce qui est loin d'être acquis. À l'inverse, financer ensemble défense, IA ou énergie demande de nouveaux fonds européens : un fonds de 500 Md€ à l'échelle de l'UE représenterait, pour la France, de l'ordre de 80 Md€ étalés sur plusieurs années.",
+  "options": [
+   "Peut coûter plus cher si l'intégration s'accompagne de nouveaux fonds communs : la part française d'un grand fonds défense se compterait en dizaines de Md€ étalés sur des années.",
+   "Économie visée de 5 à 7 Md€/an si la contribution nette était plafonnée à 5 Md€, mais cela suppose l'accord des autres pays et moins de retours pour la France.",
+   "Investissements communs en défense et technologies : de l'ordre de quelques Md€/an pour la France selon l'ampleur, en échange d'économies d'échelle possibles."
+  ]
+ },
+ "ukraine": {
+  "budget": "Le budget de la défense française est d'environ 50 Md€ par an, et l'aide à l'Ukraine, militaire et financière, représente de l'ordre de quelques Md€ par an ces dernières années, en partie via l'Union européenne. Renforcer cette aide coûterait quelques milliards supplémentaires, en armes, munitions et production à relancer. L'arrêter économiserait cette somme, mais les partisans de l'aide font valoir qu'une victoire russe obligerait à dépenser bien davantage pour défendre l'Europe. C'est donc un choix stratégique autant que budgétaire, à l'échelle de 0,5 % du budget de l'État environ.",
+  "options": [
+   "De l'ordre de 1 à 3 Md€/an supplémentaires selon l'ampleur, à comparer aux ~50 Md€ du budget de la défense.",
+   "Économie possible sur les livraisons d'armes, mais coût incertain si la guerre se prolonge ou s'étend : difficile à chiffrer honnêtement.",
+   "Économie de l'ordre de 2 à 4 Md€/an d'aide militaire et financière, hors effets sur les prix de l'énergie et la sécurité européenne."
+  ]
+ },
+ "securite": {
+  "budget": "La sécurité coûte cher surtout en personnel et en prisons : un policier ou un gendarme supplémentaire représente de l'ordre de 60 000 € par an charges comprises, et une place de prison 200 000 à 400 000 € à construire, puis environ 40 000 € par an et par détenu. Les peines planchers et les courtes peines exigent donc des dizaines de milliers de places nouvelles pour être réellement appliquées. La police de proximité et la prévention coûtent aussi en effectifs, mais sans construction de prisons. Dans tous les cas, on parle de quelques milliards par an, pas de dizaines.",
+  "options": [
+   "Très coûteux en prisons : 20 000 à 30 000 places nouvelles représentent 6 à 12 Md€ d'investissement, plus environ 1 Md€/an de fonctionnement.",
+   "Recruter et déployer des policiers de proximité et des médiateurs : de l'ordre de 0,5 à 2 Md€/an selon les effectifs, sans coût de prison supplémentaire.",
+   "60 000 agents supplémentaires coûteraient de l'ordre de 3,5 à 5 Md€/an charges comprises, soit environ 0,7 % du budget de l'État."
+  ]
+ },
+ "travail": {
+  "budget": "Passer de 35 à 32 heures sans baisse de salaire renchérirait le coût du travail d'environ 9 % à production égale : pour l'État employeur comme pour les entreprises, il faudrait embaucher ou gagner en productivité, un coût total très difficile à chiffrer mais potentiellement de plusieurs dizaines de milliards. Maintenir les 35 heures est neutre. Sortir du cadre légal pour négocier entreprise par entreprise peut augmenter la production et donc les recettes publiques, mais les exonérations d'heures supplémentaires coûtent, elles, quelques milliards par an.",
+  "options": [
+   "Coût très incertain et potentiellement massif : plusieurs dizaines de Md€/an si les salaires sont maintenus sans gains de productivité équivalents.",
+   "Quasi neutre : on garde le cadre actuel, ni coût ni économie directe pour les finances publiques.",
+   "Effet probablement favorable aux recettes (plus d'activité) de quelques Md€/an, mais difficile à garantir et dépendant des accords signés."
+  ]
+ },
+ "logement-sru": {
+  "budget": "Construire 200 000 logements sociaux par an représente un investissement total de l'ordre de 30 à 40 Md€, mais l'essentiel est emprunté par les bailleurs sociaux et remboursé par les loyers : l'aide directe de l'État n'en est qu'une fraction, quelques Md€ par an. Le quota SRU lui-même ne coûte presque rien : ce sont des amendes pour les communes récalcitrantes et une obligation de construire. L'abroger n'économise donc pas grand-chose directement, mais réduit la construction de logements abordables là où ils manquent le plus.",
+  "options": [
+   "Aides publiques de l'ordre de 3 à 6 Md€/an pour soutenir 200 000 logements sociaux, le reste étant financé par emprunts remboursés par les loyers.",
+   "Coût modéré et proche de l'existant : quelques Md€/an d'aides à la construction, en élargissant les types de logements comptés dans le quota.",
+   "Quasi neutre pour le budget de l'État à court terme : l'économie directe est faible, l'effet principal est moins de logements sociaux construits."
+  ]
+ },
+ "priorite-nationale": {
+  "budget": "Les aides au logement (APL) coûtent environ 15 Md€ par an et les prestations familiales une somme comparable ; les étrangers en situation régulière n'en touchent qu'une fraction, de l'ordre de quelques milliards. Réserver ces aides aux Français économiserait donc au maximum quelques Md€ par an, sous réserve de compatibilité avec le droit européen. Pour le logement social, c'est surtout une réallocation : les mêmes logements iraient à d'autres ménages, sans économie pour l'État. Conditionner les prestations à cinq ans de résidence se situe entre les deux.",
+  "options": [
+   "Économie maximale de quelques Md€/an sur les prestations, et quasi neutre sur le logement social où l'on réalloue les mêmes logements.",
+   "Quasi neutre : on maintient les règles actuelles, le coût des aides aux étrangers réguliers reste de l'ordre de quelques Md€/an.",
+   "Économie estimée de 1 à 3 Md€/an selon les prestations concernées, avec une incertitude juridique vis-à-vis du droit européen."
+  ]
+ },
+ "dette": {
+  "budget": "L'État dépense environ 600 Md€ par an, l'ensemble des dépenses publiques environ 1 700 Md€, et les seuls intérêts de la dette coûtent de l'ordre de 60 Md€ par an. Les économies annoncées, 140 à 280 Md€, représentent donc un quart à près de la moitié du budget de l'État : ce sont des objectifs à horizon 2032, qui supposent de toucher aux retraites (~380 Md€), à la santé (~330 Md€) ou aux effectifs publics. À l'inverse, lever 80 à 106 Md€ de recettes nouvelles et investir massivement suppose que ces impôts rapportent vraiment ce qui est annoncé. Dans les deux cas, les hypothèses de croissance font une grande partie du résultat promis.",
+  "options": [
+   "Objectif énorme : 140 à 280 Md€ d'économies d'ici 2032, soit 8 à 16 % de toutes les dépenses publiques, ce qui suppose des réformes touchant retraites, santé et fonction publique.",
+   "Recettes nouvelles annoncées de 80 à 106 Md€/an et investissements de dizaines de Md€ : tout repose sur le rendement réel des impôts créés et sur la croissance espérée."
+  ]
+ },
+ "aides-plafond": {
+  "budget": "Estimation : les minima sociaux (RSA, allocation adulte handicapé, minimum vieillesse…) représentent de l'ordre de 30 Md€ par an, au sein de dépenses publiques totales d'environ 1 700 Md€, bien plus larges que le seul budget de l'État (~600 Md€). Plafonner le cumul des aides à 70 % du SMIC net, soit environ 1 050 € par adulte, ne toucherait qu'une partie des bénéficiaires : les économies sont estimées à quelques Md€ par an, sans chiffrage officiel précis. Revaloriser les minima de 10 % coûterait environ 3 Md€ par an. Limite : les effets sur le retour à l'emploi, qui changeraient la facture, sont très incertains.",
+  "options": [
+   "Plafond à 70 % du SMIC net : économies estimées à quelques Md€ par an, mais difficiles à chiffrer précisément faute de données sur les cumuls réels.",
+   "Réserver les aides aux Français : économies estimées de 1 à quelques Md€ par an, limitées car les étrangers en situation régulière sont une minorité des bénéficiaires.",
+   "Revaloriser minima et allocations : coût estimé d'environ 3 Md€ par an pour une hausse de 10 % des minima sociaux."
+  ]
+ },
+ "defense": {
+  "budget": "Estimation : le budget de la défense est de l'ordre de 50 à 60 Md€ par an, soit environ 2 % du PIB et près de 10 % du budget de l'État (~600 Md€). Un fonds européen commun de 500 Md€ au total représenterait, pour la France qui finance environ un sixième du budget européen, de l'ordre de 80 Md€ étalés sur plusieurs années, soit environ 8 Md€ par an sur dix ans. Porter l'effort national à 2,5 % du PIB coûterait environ 15 Md€ de plus par an. Limite : ces montants dépendent de la durée, des achats communs et de ce que les autres pays acceptent de financer.",
+  "options": [
+   "Fonds européen commun massif : part française estimée de l'ordre de 8 Md€ par an si le fonds atteint 500 Md€ sur dix ans.",
+   "Diplomatie et refus de l'économie de guerre : économies possibles de quelques Md€ par an si l'effort de défense baisse, mais difficiles à chiffrer car les programmes déjà lancés se paient quand même.",
+   "Souveraineté nationale d'abord : coût estimé jusqu'à environ 15 Md€ de plus par an si la défense passe de 2 % à 2,5 % du PIB."
+  ]
+ },
+ "ext-a-agriculture-pesticides": {
+  "budget": "Estimation : interdire les pesticides controversés ne coûte pas directement grand-chose à l'État, mais accompagner les agriculteurs vers d'autres méthodes et compenser des pertes de récoltes coûterait de l'ordre de 0,5 à 3 Md€ par an, soit moins de 0,5 % du budget de l'État (~600 Md€). Des dérogations encadrées seraient quasi neutres budgétairement. Réduire l'usage par des contrats et des incitations coûterait plutôt 0,3 à 1,5 Md€ par an d'aides ciblées. Limite : les bénéfices de santé et d'environnement à long terme, potentiellement importants, sont très difficiles à convertir en économies budgétaires.",
+  "options": [
+   "Interdire ces pesticides : coût estimé de 0,5 à 3 Md€ par an d'accompagnement et de compensations pour les filières touchées.",
+   "Dérogations encadrées : quasi neutre pour le budget, hors contrôles de quelques dizaines de millions d'euros.",
+   "Contrats et incitations sans interdiction générale : coût estimé de 0,3 à 1,5 Md€ par an d'aides aux agriculteurs."
+  ]
+ },
+ "ext-a-audiovisuel-public": {
+  "budget": "Estimation : l'audiovisuel public reçoit de l'ordre de 4 Md€ par an d'argent public, dont environ 2,5 Md€ pour France Télévisions et 0,7 Md€ pour Radio France, soit environ 0,7 % du budget de l'État (~600 Md€). Privatiser permettrait d'économiser une grande partie de ces 4 Md€ par an si l'État ne garde aucune mission, plus une recette de vente ponctuelle très incertaine, mais il faudrait continuer à financer l'outre-mer, l'international ou Arte si on les conserve. Réformer par une fusion et des économies rapporterait plutôt 0,2 à 0,8 Md€ par an, tandis que renforcer le financement coûterait 0,2 à 0,6 Md€ de plus par an. Limite : la valeur de vente et le coût des missions conservées changent complètement le bilan.",
+  "options": [
+   "Privatiser France Télévisions et Radio France : économies estimées jusqu'à environ 3 Md€ par an si peu de missions sont conservées, plus une recette de vente ponctuelle incertaine.",
+   "Conserver en réformant et fusionnant : économies estimées de 0,2 à 0,8 Md€ par an.",
+   "Renforcer l'audiovisuel public : coût estimé de 0,2 à 0,6 Md€ de plus par an selon le financement garanti."
+  ]
+ },
+ "ext-a-autoroutes-peages": {
+  "budget": "Estimation : les péages d'autoroutes rapportent de l'ordre de 12 Md€ par an aux sociétés concessionnaires, qui paient l'entretien, les investissements et des taxes à l'État. Reprendre les autoroutes en gestion publique à la fin des concessions, sans rachat coûteux, donnerait à l'État des recettes brutes de l'ordre de 10 à 12 Md€ par an, dont il faudrait déduire 4 à 6 Md€ d'entretien et de travaux, soit un gain net possible de 4 à 7 Md€ par an avant toute baisse des péages, environ 1 % du budget de l'État (~600 Md€). Racheter les concessions avant leur terme coûterait en revanche des dizaines de Md€. Limite : baisser fortement les péages réduirait d'autant ce gain, et l'état réel des ouvrages reste à vérifier.",
+  "options": [
+   "Reprendre en gestion publique à la fin des concessions : gain net estimé de 4 à 7 Md€ par an avant baisse des péages, mais rachat anticipé très coûteux.",
+   "Renouveler des concessions encadrées : recettes de redevances estimées de 1 à quelques Md€ par an selon les conditions imposées aux concessionnaires.",
+   "Maintenir des concessions privées en concurrence : quasi neutre pour l'État, qui continue de percevoir taxes et redevances sans gérer les autoroutes."
+  ]
+ },
+ "ext-a-cannabis": {
+  "budget": "Estimation : le marché du cannabis en France est estimé à plusieurs Md€ par an, donc une légalisation encadrée avec des taxes comparables à celles du tabac ou de l'alcool pourrait rapporter de l'ordre de 0,5 à 2 Md€ par an, soit environ 0,1 à 0,3 % du budget de l'État (~600 Md€). Elle réduirait aussi une partie des coûts de police et de justice, estimés à environ 1 Md€ par an pour la répression des stupéfiants au sens large, dont seule une partie concerne le cannabis. Maintenir l'interdiction conserve ces coûts et renonce aux recettes, tout en finançant la prévention. Limite : les recettes réelles dépendent du prix légal, de la part du marché noir qui subsiste et des effets sur la santé.",
+  "options": [
+   "Légaliser et encadrer : recettes estimées de 0,5 à 2 Md€ par an en taxes, plus des économies de police et de justice difficiles à isoler.",
+   "Débat, convention citoyenne ou dépénalisation : quasi neutre, quelques dizaines de millions d'euros d'organisation et d'éventuelles économies de justice limitées.",
+   "Maintenir l'interdiction : coût estimé d'une partie du milliard d'euros annuel de répression des stupéfiants, sans recettes fiscales en face."
+  ]
+ },
+ "ext-a-deserts-medicaux": {
+  "budget": "Estimation : réguler l'installation des médecins ne coûte presque rien à l'État, seulement de l'administration, très loin de 1 % du budget de l'État (~600 Md€), l'enjeu étant la répartition des médecins plutôt que l'argent. Des incitations renforcées, des médecins salariés dans les zones sous-dotées et des maisons de santé coûteraient de l'ordre de 0,5 à 2 Md€ par an. Former davantage de médecins coûte aussi, mais progressivement, de l'ordre de quelques centaines de millions d'euros par an, avec des effets seulement après une dizaine d'années d'études. Limite : aucune mesure ne crée de médecins du jour au lendemain, donc le coût par médecin réellement installé reste incertain.",
+  "options": [
+   "Réguler l'installation : quasi neutre pour le budget, l'effet attendu étant une meilleure répartition des médecins existants.",
+   "Incitations renforcées et médecins salariés ciblés : coût estimé de 0,5 à 2 Md€ par an selon le nombre de postes créés.",
+   "Liberté d'installation, incitations et formation : coût estimé de quelques centaines de millions à 1 Md€ par an, avec des effets lents."
+  ]
+ },
+ "ext-a-fin-de-vie": {
+  "budget": "Estimation : l'aide à mourir elle-même coûterait très peu au budget, de l'ordre de quelques dizaines de millions d'euros pour l'encadrement et les actes, donc moins de 0,1 % du budget de l'État (~600 Md€). Le vrai poste financier, ce sont les soins palliatifs : les plans publics évoquent de l'ordre de 1 Md€ sur plusieurs années pour créer des unités et former des équipes. Un référendum coûterait ponctuellement de l'ordre de 100 à 200 millions d'euros d'organisation. Limite : il serait indécent et faux de présenter d'éventuelles économies de soins de fin de vie comme un argument budgétaire, et elles sont de toute façon incertaines.",
+  "options": [
+   "Inscrire le droit de mourir dans la Constitution : quasi neutre pour le budget, hors coût des soins palliatifs à développer en parallèle.",
+   "Appliquer la loi en développant les soins palliatifs : coût estimé de l'ordre de 1 Md€ sur plusieurs années pour les soins palliatifs, l'aide à mourir elle-même coûtant très peu.",
+   "Référendum, abrogation ou soins palliatifs seuls : coût ponctuel estimé de 100 à 200 millions d'euros pour un référendum, plus l'effort sur les soins palliatifs."
+  ]
+ },
+ "ext-a-laicite-voile-sport": {
+  "budget": "Estimation : interdire le voile dans l'espace public, dans le sport ou à l'université, ou ne pas étendre les interdictions actuelles, a un effet budgétaire quasi neutre dans tous les cas, très loin de 0,1 % du budget de l'État (~600 Md€). Les seuls coûts publics seraient des contrôles, des formations et d'éventuels contentieux devant les tribunaux, de l'ordre de quelques millions à quelques dizaines de millions d'euros. Le débat porte donc sur les libertés, l'égalité et la cohésion, pas sur l'argent public. Limite : des effets indirects sur la participation au sport ou aux études sont possibles mais impossibles à convertir en euros de façon fiable.",
+  "options": [
+   "Interdire progressivement dans l'espace public : quasi neutre pour le budget, hors coûts de contrôle et de contentieux de quelques dizaines de millions d'euros au plus.",
+   "Interdire dans des cadres ciblés : quasi neutre aussi, les fédérations et établissements portant l'essentiel de l'application.",
+   "Ne pas étendre les interdictions : quasi neutre pour le budget de l'État."
+  ]
+ },
+ "ext-a-mercosur-libre-echange": {
+  "budget": "Estimation : un accord commercial comme celui avec le Mercosur a un effet direct très faible sur le budget de l'État (~600 Md€), car les droits de douane vont surtout au budget européen et les volumes concernés restent limités. Les études estiment en général un effet global sur l'économie de l'ordre de quelques Md€ de PIB, positif ou négatif selon les secteurs, l'agriculture étant la plus exposée. Refuser l'accord serait donc quasi neutre budgétairement, sauf si l'État compense les filières touchées, pour quelques centaines de millions d'euros. Limite : les effets réels dépendent des quotas, des normes imposées et des réactions des partenaires commerciaux.",
+  "options": [
+   "Refuser définitivement l'accord : quasi neutre pour le budget, hors éventuelles compensations aux filières de quelques centaines de millions d'euros.",
+   "Refuser en l'état et exiger des clauses miroir : quasi neutre aussi, l'enjeu étant les normes et les contrôles plus que l'argent public.",
+   "Accepter l'accord : effet budgétaire direct quasi neutre, avec des gains ou pertes de quelques Md€ de PIB répartis entre secteurs selon les études."
+  ]
+ },
+ "ext-a-prison-narcotrafic": {
+  "budget": "Estimation : construire une place de prison coûte de l'ordre de 200 000 à 400 000 €, donc 20 000 places représenteraient 4 à 8 Md€ d'investissement, puis environ 30 000 à 40 000 € par détenu et par an pour faire fonctionner les prisons, soit 0,6 à 0,8 Md€ par an de plus pour 20 000 détenus. Durcir les peines augmente mécaniquement le nombre de détenus et donc cette facture, qui reste de l'ordre de 1 % du budget de l'État (~600 Md€) pour un programme massif. Les peines alternatives et la réinsertion coûtent en général moins cher par personne, de l'ordre de quelques centaines de millions d'euros par an pour un vrai développement. Limite : construire prend des années et recruter des surveillants est aussi difficile que construire des murs.",
+  "options": [
+   "Construire massivement et durcir les peines : coût estimé de 4 à 8 Md€ pour 20 000 places, plus 0,6 à 0,8 Md€ par an de fonctionnement.",
+   "Peines alternatives, réinsertion et rénovation : coût estimé de quelques centaines de millions d'euros par an, moins cher par personne que la prison.",
+   "Réponse ciblée sur le narcotrafic : coût estimé de 0,3 à 1 Md€ par an en enquêteurs, magistrats et moyens spécialisés selon l'ampleur."
+  ]
+ },
+ "ext-a-renovation-thermique": {
+  "budget": "Estimation : les aides à la rénovation thermique, comme MaPrimeRénov', coûtent de l'ordre de 3 à 4 Md€ par an, soit environ 0,5 % du budget de l'État (~600 Md€). Maintenir l'interdiction de louer les passoires thermiques en augmentant les aides coûterait de l'ordre de 2 à 6 Md€ de plus par an selon l'ambition. Suspendre ou supprimer l'interdiction serait quasi neutre directement, et pourrait même permettre d'économiser 1 à 3 Md€ d'aides, mais laisserait des factures d'énergie et des problèmes de santé plus élevés. Limite : le rythme réel des travaux et le prix des artisans changent beaucoup la facture.",
+  "options": [
+   "Maintenir le calendrier et augmenter les aides : coût estimé de 2 à 6 Md€ de plus par an selon le nombre de logements rénovés.",
+   "Suspendre l'interdiction pendant le quinquennat : quasi neutre directement pour le budget, les aides pouvant rester ou baisser selon les choix.",
+   "Supprimer les interdictions liées au DPE : économies possibles de 1 à 3 Md€ par an si les aides sont réduites, avec des coûts d'énergie et de santé reportés sur les ménages."
+  ]
+ },
+ "ext-a-reseaux-sociaux-mineurs": {
+  "budget": "Estimation : interdire les réseaux sociaux aux moins de 15 ans, obliger les plateformes à couper les fonctions addictives pour les mineurs, ou ne rien interdire, coûte très peu directement à l'État dans les trois cas, de l'ordre de quelques dizaines de millions d'euros de régulation et de contrôle, donc moins de 0,1 % du budget de l'État (~600 Md€). L'essentiel des coûts de vérification de l'âge ou de modification des applications serait porté par les plateformes, puis éventuellement répercuté sur les utilisateurs et les annonceurs. Le débat porte donc sur la santé des adolescents et les libertés, pas sur l'argent public. Limite : les effets de santé évités à long terme sont réels selon de nombreux médecins, mais impossibles à chiffrer en économies budgétaires précises.",
+  "options": [
+   "Interdire aux moins de 15 ans : quasi neutre pour l'État, quelques dizaines de millions d'euros de contrôle, la vérification d'âge étant payée par les plateformes.",
+   "Couper les fonctions addictives pour les mineurs : quasi neutre aussi pour l'État, les coûts techniques étant portés par les plateformes.",
+   "Pas d'interdiction, responsabilité des parents : quasi neutre pour le budget, hors campagnes de prévention éventuelles."
+  ]
+ },
+ "ext-a-train-avion": {
+  "budget": "Estimation : les taxes sur les billets d'avion rapportent de l'ordre de 1 Md€ par an, et les relever ou taxer davantage le kérosène et les jets pourrait rapporter 0,5 à 2 Md€ de plus par an. Investir sérieusement dans le rail, pour entretenir et moderniser les voies, demanderait de l'ordre de 3 Md€ de plus par an selon les rapports publics, soit environ 0,5 % du budget de l'État (~600 Md€). Réduire les taxes sur l'avion coûterait à l'inverse quelques centaines de millions à 1 Md€ par an de recettes perdues. Limite : si les voyageurs se reportent sur le train ou renoncent à voyager, les recettes réelles seront inférieures aux calculs simples.",
+  "options": [
+   "Supprimer les vols courts et taxer davantage l'aérien : recettes estimées de 0,5 à 2 Md€ de plus par an, à réinvestir éventuellement dans le train.",
+   "Taxer l'aérien et investir dans le rail : recettes de 0,5 à 2 Md€ par an, face à un besoin d'investissement ferroviaire estimé à environ 3 Md€ par an.",
+   "Ne pas alourdir ou réduire les taxes avion : perte de recettes estimée de quelques centaines de millions à 1 Md€ par an en cas de baisse."
+  ]
+ },
+ "famille": {
+  "budget": "Estimation : les allocations familiales actuelles coûtent de l'ordre de 12 Md€ par an, versés par la Sécurité sociale plutôt que par le budget de l'État (~600 Md€). Étendre une allocation de 240 à 350 € par mois dès le premier enfant concernerait plusieurs millions de familles : le coût brut pourrait atteindre 10 à 25 Md€ par an, réduit si elle remplace d'autres aides existantes. Une simple revalorisation de 10 % coûterait plutôt 1 à 2 Md€ par an. Limite : tout dépend du montant exact, des conditions de ressources et des aides supprimées en échange.",
+  "options": [
+   "Allocation dès le premier enfant : coût estimé de 10 à 25 Md€ par an en brut, moins si elle remplace d'autres prestations.",
+   "Revaloriser les allocations existantes de 10 % : coût estimé de 1 à 2 Md€ par an.",
+   "Réserver les prestations aux Français : économies difficiles à chiffrer mais sans doute limitées, de l'ordre de 1 à quelques Md€ par an, car la plupart des bénéficiaires sont déjà français."
+  ]
+ },
+ "fonctionnaires": {
+  "budget": "Estimation : un poste public coûte en moyenne de l'ordre de 45 000 à 60 000 € par an charges comprises, donc 100 000 postes en moins représentent environ 5 Md€ d'économies par an une fois l'objectif atteint, soit un peu moins de 1 % du budget de l'État (~600 Md€). Les programmes annonçant 250 000 à 800 000 suppressions viseraient donc, à terme, de l'ordre de 10 à plus de 30 Md€ par an, mais très progressivement, au rythme des départs à la retraite. À l'inverse, recruter 100 000 agents de terrain coûterait aussi environ 5 Md€ par an, hors bâtiments et matériel. Limite : tout dépend des métiers touchés, des primes, et du fait qu'on remplace ou non par des prestataires privés.",
+  "options": [
+   "Réduire les effectifs : économies estimées de 5 Md€ par an pour 100 000 postes en moins, davantage à terme si les suppressions sont massives, mais seulement au fil des départs.",
+   "Recruter dans la santé, l'école et la police : coût estimé d'environ 5 Md€ par an pour 100 000 recrutements, hors équipements et locaux."
+  ]
+ },
+ "ia": {
+  "budget": "Estimation : taxer l'IA et les robots rapporterait un montant très incertain, car on ne sait pas encore quelle assiette taxer (robots, logiciels, profits), avec des recettes possibles de quasi zéro à quelques Md€ par an au départ. Investir massivement dans une IA européenne souveraine supposerait un effort public de l'ordre de 2 à 10 Md€ par an pour la France, soit jusqu'à environ 1,5 % du budget de l'État (~600 Md€), en plus des investissements privés. Déréguler ne coûte presque rien directement, mais renonce à des recettes et à un contrôle public. Limite : les retombées en emplois, productivité et impôts futurs sont impossibles à prévoir finement.",
+  "options": [
+   "Taxer IA et robots : recettes estimées de quasi zéro à quelques Md€ par an au départ, très difficiles à chiffrer car l'assiette de la taxe reste à inventer.",
+   "Investir dans une IA européenne souveraine : coût estimé de 2 à 10 Md€ par an pour la France selon l'ambition, hors argent privé.",
+   "Déréguler et compter sur le privé : quasi neutre directement pour le budget, mais sans recettes nouvelles ni investissement public."
+  ]
+ },
+ "immigration-legale": {
+  "budget": "Estimation : environ 300 000 titres de séjour sont délivrés chaque année, et les études publiques estiment l'effet net de l'immigration sur les finances publiques comme faible, de l'ordre de plus ou moins 0,5 % du PIB selon les profils, soit une quinzaine de Md€ dans un sens ou dans l'autre. Diviser l'immigration légale par deux réduirait certaines dépenses (aides, école, santé) mais aussi les cotisations et impôts payés par des personnes souvent en âge de travailler : le solde est donc difficile à chiffrer. Régulariser des dizaines de milliers de travailleurs rapporterait de l'ordre de 0,5 à 2 Md€ par an de cotisations et d'impôts, avant les droits ouverts en échange. Limite : tout dépend de l'âge, de l'emploi et de la durée de séjour des personnes concernées.",
+  "options": [
+   "Diviser l'immigration légale par deux : effet budgétaire difficile à chiffrer, économies d'aides et de services d'un côté, cotisations et impôts perdus de l'autre.",
+   "Quotas et système à points : quasi neutre directement, hors coûts d'administration de quelques dizaines de millions d'euros.",
+   "Voies légales et régularisations : recettes estimées de 0,5 à 2 Md€ par an en cotisations et impôts, avant le coût des droits sociaux ouverts."
+  ]
+ },
+ "loyers": {
+  "budget": "Estimation : encadrer les loyers ne coûte presque rien à l'État, seulement des contrôles et des observatoires pour quelques dizaines de millions d'euros, donc moins de 0,1 % du budget de l'État (~600 Md€), l'essentiel étant un transfert des propriétaires vers les locataires. Renforcer les droits des propriétaires est également quasi neutre directement. Une garantie universelle des loyers pour les jeunes et étudiants, si l'État couvre les impayés, coûterait selon le périmètre de l'ordre de 0,3 à 1,5 Md€ par an. Limite : les effets indirects sur l'offre de logements à louer sont le vrai débat, plus que le coût budgétaire.",
+  "options": [
+   "Encadrer les loyers : quasi neutre pour le budget, quelques dizaines de millions d'euros de contrôle, l'effort étant porté par les propriétaires.",
+   "Renforcer les droits des propriétaires : quasi neutre directement pour le budget de l'État.",
+   "Garantie universelle des loyers pour jeunes et étudiants : coût estimé de 0,3 à 1,5 Md€ par an si l'État couvre les impayés."
+  ]
+ },
+ "salaires-indexation": {
+  "budget": "Estimation : indexer les salaires sur l'inflation coûte d'abord aux entreprises, pas directement à l'État, mais l'État employeur paierait ses fonctionnaires plus cher et les minima sociaux suivraient souvent. Chaque point d'inflation supplémentaire indexé représenterait de l'ordre de 5 à 15 Md€ de dépenses publiques en plus, soit environ 1 à 2,5 % du budget de l'État (~600 Md€), en partie compensés par des cotisations et impôts en hausse. Exonérer les hausses de salaire de cotisations coûterait, selon l'ampleur, de quelques Md€ à plus de 10 Md€ par an de recettes perdues. Limite : les effets sur l'emploi, les prix et la compétitivité sont débattus et changent le bilan final.",
+  "options": [
+   "Indexer les salaires sur l'inflation : coût public estimé de 5 à 15 Md€ par point d'inflation, le reste étant payé par les entreprises et en partie récupéré en cotisations.",
+   "Hausses de salaire exonérées de cotisations : perte de recettes estimée de quelques Md€ à plus de 10 Md€ par an selon le périmètre choisi.",
+   "Heures supplémentaires exonérées : perte de recettes estimée de 2 à 5 Md€ par an si l'exonération est étendue, les dispositifs actuels coûtant déjà de l'ordre de 2 à 3 Md€."
+  ]
+ },
+ "semaine-4-jours": {
+  "budget": "Estimation : expérimenter la semaine de 4 jours, à durée hebdomadaire inchangée, ne coûte presque rien à l'État, seulement des aides éventuelles aux entreprises volontaires. Passer à 32 heures sans baisse de salaire obligerait en revanche à embaucher pour maintenir les services publics, avec un coût estimé de 10 à 30 Md€ par an pour la fonction publique, soit environ 2 à 5 % du budget de l'État (~600 Md€), sauf gains de productivité. Libérer et exonérer les heures supplémentaires coûterait de l'ordre de 2 à 5 Md€ par an de cotisations perdues. Limite : dans le privé, l'effet dépend entièrement de la productivité et des embauches réelles.",
+  "options": [
+   "Expérimenter la semaine de 4 jours : quasi neutre pour le budget si la durée hebdomadaire ne change pas, hors petites aides aux entreprises.",
+   "Aller vers 32 heures sans baisse de salaire : coût estimé de 10 à 30 Md€ par an pour les seuls services publics, sauf gains de productivité importants.",
+   "Heures supplémentaires libres et exonérées : perte de recettes estimée de 2 à 5 Md€ par an."
+  ]
+ },
+ "service-national": {
+  "budget": "Estimation : une classe d'âge compte environ 800 000 jeunes, donc même un service court coûte cher en encadrement, hébergement, nourriture et solde. Un service militaire de trois mois coûterait sans doute 3 à 6 Md€ par an, soit environ 0,5 à 1 % du budget de l'État (~600 Md€), et un service de neuf à dix mois plutôt 10 à 20 Md€. Un service civique d'un mois coûterait de l'ordre de 1 à 3 Md€ par an. Limite : le coût réel dépend des infrastructures disponibles, du nombre d'exemptés et de la solde versée.",
+  "options": [
+   "Service militaire obligatoire : coût estimé de 3 à 6 Md€ par an pour trois mois, et bien davantage pour neuf mois.",
+   "Service civique obligatoire : coût estimé de 1 à 3 Md€ par an pour un mois, mais 10 à 20 Md€ pour dix mois.",
+   "Pas d'obligation : quasi neutre pour le budget, hors dispositifs volontaires existants qui coûtent quelques centaines de millions d'euros."
+  ]
+ },
+ "vehicules-electriques": {
+  "budget": "Estimation : le leasing social a coûté de l'ordre de 650 millions d'euros pour environ 50 000 voitures, donc aider un million de petites voitures électriques représenterait environ 5 à 13 Md€ au total, étalés sur plusieurs années, soit 1 à 3 Md€ par an. Baisser la TVA des voitures électriques à 5,5 % coûterait de l'ordre de 1 à 3 Md€ par an de recettes perdues, selon le nombre de ventes. Revenir sur l'interdiction des thermiques neuves en 2035 ne coûterait presque rien directement et pourrait même réduire les aides, mais augmenterait les émissions. Limite : tout dépend du prix des voitures, du nombre d'acheteurs et des aides maintenues par ailleurs.",
+  "options": [
+   "Un million de voitures électriques aidées : coût estimé de 5 à 13 Md€ au total, soit environ 1 à 3 Md€ par an si c'est étalé sur un quinquennat.",
+   "TVA à 5,5 % sur les véhicules électriques : perte de recettes estimée de 1 à 3 Md€ par an selon les ventes.",
+   "Revenir sur l'interdiction des thermiques en 2035 : quasi neutre à court terme pour le budget, avec des économies possibles sur les aides mais un coût climatique non chiffré ici."
+  ]
+ },
+ "zfe": {
+  "budget": "Estimation : les zones à faibles émissions (ZFE) elles-mêmes coûtent peu à l'État, surtout de la signalisation et des contrôles pour les collectivités, très loin de 1 % du budget de l'État (~600 Md€). Le vrai enjeu budgétaire, ce sont les aides pour changer de véhicule : les maintenir ou les renforcer coûterait de l'ordre de 0,5 à 2 Md€ par an. Supprimer les ZFE serait donc quasi neutre pour les finances publiques, mais renoncerait à des bénéfices de santé liés à un air plus propre, difficiles à convertir en euros. Limite : les effets sanitaires et sur la valeur des voitures concernées restent débattus.",
+  "options": [
+   "Supprimer les ZFE : quasi neutre pour le budget de l'État, avec seulement de petites économies de contrôle et de signalisation.",
+   "Maintenir les ZFE avec des aides : coût estimé de 0,5 à 2 Md€ par an pour aider les ménages à changer de véhicule."
+  ]
+ },
+ "chomage-rsa-activite": {
+  "budget": "Repère : l'assurance chômage dépense environ 40 Md€ par an et le RSA environ 12 Md€, surtout payés par les départements ; on est donc dans les dépenses sociales, bien au-delà du seul budget de l'État d'environ 600 Md€. Les durcissements récents visaient quelques milliards d'économies par an à plein effet, selon le nombre de personnes touchées et le retour à l'emploi. Abroger coûte donc de l'ordre de 2 à 5 Md€ par an par rapport à la trajectoire durcie, durcir davantage peut économiser un ordre de grandeur comparable, mais une partie peut revenir en RSA, aides sociales ou moindre consommation. Ce sont des estimations très sensibles au chômage : en récession, toutes les options coûtent plus cher.",
+  "options": [
+   "Abroger les durcissements et lever la condition d'activité : surcoût estimé à environ 2 à 5 Md€ par an, soit autour de 0,3 à 0,8 % du budget de l'État, surtout en allocations versées plus longtemps.",
+   "Durcir durées, dégressivité et RSA conditionné : économie possible de l'ordre de 2 à 5 Md€ par an sur le papier, réduite si les personnes basculent vers d'autres aides ou sortent durablement de l'emploi.",
+   "Garder les durées et investir dans formation et accompagnement : quasi neutre sur les allocations, avec un effort supplémentaire plausible de 0,5 à 2 Md€ par an si l'accompagnement est réellement renforcé."
+  ]
+ },
+ "apprentissage-aides": {
+  "budget": "Repère : l'effort public pour l'apprentissage a atteint, aides à l'embauche et financement des formations compris, un ordre de grandeur de 15 à 20 Md€ par an au plus fort du dispositif, partagé entre État, France compétences, régions et entreprises. Recentrer sur les bas niveaux et les métiers en tension peut donc dégager quelques milliards, car une part importante des contrats concerne aujourd'hui le supérieur. À l'inverse, stabiliser un effort large coûte surtout le maintien de cette enveloppe élevée. L'incertitude principale est l'effet réel sur l'emploi des jeunes : une aide qui finance un recrutement qui aurait eu lieu quand même coûte cher pour peu d'effet.",
+  "options": [
+   "Recentrer sur les premiers niveaux et les métiers en tension : économie estimée de l'ordre de 2 à 5 Md€ par an, soit environ 0,3 à 0,8 % du budget de l'État, si les aides au supérieur sont vraiment réduites.",
+   "Maintenir un effort large et stable : coût de maintien de l'ordre de 15 à 20 Md€ par an d'effort public total, donc pas d'économie, mais plus de visibilité pour les entreprises et les CFA.",
+   "Priorité au public et taxe d'apprentissage réservée au public : surtout un transfert d'argent du privé vers le public, quasi neutre au total au départ, avec un coût de transition et de places publiques difficile à chiffrer, sans doute des centaines de millions d'euros."
+  ]
+ },
+ "universite-selection-frais": {
+  "budget": "Repère : l'enseignement supérieur public représente un ordre de grandeur de 20 à 25 Md€ par an, principalement en salaires d'enseignants et de personnels. Les frais d'inscription actuels en licence sont faibles, quelques centaines d'euros, donc les supprimer coûte seulement quelques centaines de millions, alors que créer des places coûte beaucoup plus cher en encadrement et en locaux. À l'inverse, des frais nettement plus élevés rapporteraient de l'ordre de 0,5 à 2 Md€ selon leur niveau et les bourses compensatoires. La sélection, elle, ne rapporte rien en soi : elle déplace surtout les étudiants entre filières.",
+  "options": [
+   "Pas de sélection, places en plus et gratuité : gratuité de l'ordre de quelques centaines de millions d'euros, mais places et encadrement supplémentaires plutôt de 2 à 5 Md€ par an à terme, soit environ 0,3 à 0,8 % du budget de l'État.",
+   "Sélection dès la première année et frais plus élevés : recette possible de l'ordre de 0,5 à 2 Md€ par an selon le montant des frais, avant bourses et aides pour ne pas exclure les étudiants modestes.",
+   "Réformer Parcoursup sans sélection généralisée : quasi neutre budgétairement, de l'ordre de quelques dizaines de millions pour l'orientation et les outils, l'essentiel étant une question de règles d'affectation."
+  ]
+ },
+ "recherche-cir": {
+  "budget": "Repère donné dans la question : le crédit d'impôt recherche (CIR) coûte plus de 8 Md€ par an en recettes fiscales non perçues, soit plus de 1,3 % du budget de l'État d'environ 600 Md€. La France dépense environ 2,2 % de son PIB en recherche, publique et privée confondues ; passer à 3 % représenterait de l'ordre de 20 à 25 Md€ supplémentaires par an au total, pas seulement pour l'État. Supprimer le CIR ne suffit donc pas à financer cet objectif : il faudrait en plus mobiliser entreprises et budget public. L'enjeu est l'efficacité : 1 € de CIR ne crée pas forcément 1 € de recherche nouvelle, surtout dans les très grands groupes.",
+  "options": [
+   "Supprimer le CIR, financer le public et viser 3 % du PIB : redéploiement des plus de 8 Md€ du CIR, plus un effort public supplémentaire plausible de 5 à 15 Md€ par an selon la part demandée aux entreprises.",
+   "Plafonner le CIR des grands groupes et sanctuariser les laboratoires : économie ou redéploiement estimé de l'ordre de 1 à 3 Md€ par an, selon le plafond et les contrôles sur la vraie recherche.",
+   "Sanctuariser le CIR par une loi de stabilité : maintien d'un coût de plus de 8 Md€ par an, soit plus de 1,3 % du budget de l'État, avec seulement le coût modeste de contrôles renforcés."
+  ]
+ },
+ "industrie-relocalisation": {
+  "budget": "Repère : les aides aux entreprises et les impôts de production se comptent chacun en dizaines de milliards d'euros par an, donc de petits pourcentages font vite de grosses sommes face au budget de l'État d'environ 600 Md€. Un fonds d'investissement industriel annoncé à plusieurs dizaines de milliards sur un quinquennat représente en général quelques milliards par an, pas des dizaines chaque année. Baisser fortement les impôts de production coûterait aussi des dizaines de milliards si la baisse est large, même en supprimant des aides en échange. Les retombées en emploi, impôts et cotisations existent mais sont lentes et très incertaines : il ne faut pas les compter comme un remboursement garanti.",
+  "options": [
+   "Planification, agence par filière et aides conditionnées : effort de l'ordre de quelques milliards d'euros par an, en partie par redéploiement d'aides existantes, avec remboursement possible en cas de délocalisation.",
+   "Fonds de production et commande publique « Buy European » : investissement public plausible de quelques milliards d'euros par an, le surcoût éventuel des achats européens étant difficile à chiffrer filière par filière.",
+   "Baisser fortement les impôts de production en supprimant les aides : opération qui peut être quasi neutre si les deux mouvements se compensent, mais qui peut aussi coûter ou rapporter des dizaines de milliards selon les taux et les aides supprimées."
+  ]
+ },
+ "partage-valeur-dividendes": {
+  "budget": "Repère : les dividendes des grandes entreprises françaises cotées se comptent en dizaines de milliards d'euros par an, de l'ordre de 70 Md€ pour le CAC 40 les bonnes années. Taxer davantage ou plafonner la part distribuée peut donc rapporter quelques milliards, mais les entreprises peuvent réagir en investissant, rachetant leurs actions ou déplaçant des bénéfices. Étendre participation et intéressement coûte surtout en exonérations fiscales et sociales, de l'ordre de 1 à 3 Md€ si l'extension est large. Laisser faire ne coûte rien directement au budget, mais ne change pas la répartition entre actionnaires et salariés.",
+  "options": [
+   "Plafonner ou taxer les dividendes comme le travail : recette estimée de l'ordre de 2 à 10 Md€ par an selon l'assiette et le taux, soit environ 0,3 à 1,7 % du budget de l'État, avant réactions des entreprises.",
+   "Étendre participation, intéressement et actionnariat salarié : coût fiscal et social plausible de 1 à 3 Md€ par an si c'est obligatoire ou fortement incité, en échange d'un complément de revenu pour les salariés concernés.",
+   "Pas d'obligation nouvelle : quasi neutre pour le budget public, le partage restant décidé entreprise par entreprise, sans recette ni dépense nouvelle."
+  ]
+ },
+ "greve-service-minimum": {
+  "budget": "Repère : un service minimum dans les transports est d'abord une question d'organisation, pas un gros poste du budget de l'État d'environ 600 Md€. Les coûts directs sont les primes, astreintes, heures supplémentaires et éventuels recrutements pour tenir un niveau plancher, plutôt en dizaines ou centaines de millions d'euros par an pour les opérateurs publics. Les effets économiques d'une grève évitée ou d'un conflit durci sont réels mais indirects et très difficiles à chiffrer honnêtement. La réquisition ne crée pas non plus de recette : elle déplace le coût vers l'organisation et le climat social.",
+  "options": [
+   "Aucune contrainte nouvelle et dialogue social : quasi neutre budgétairement, sans dépense ni économie directe identifiable.",
+   "Service minimum garanti, y compris aux heures de pointe : coût d'organisation estimé en dizaines à quelques centaines de millions d'euros par an, selon les primes et effectifs nécessaires.",
+   "Réquisition, voire interdiction de grève dans les services essentiels : coût direct du même ordre, dizaines à centaines de millions, l'essentiel de l'impact étant juridique et social plutôt que budgétaire."
+  ]
+ },
+ "vote-16-ans": {
+  "budget": "Repère : ouvrir le vote à 16 ans ajouterait de l'ordre de 1,5 million d'électeurs, mais l'organisation des élections coûte déjà l'essentiel de son prix avec les bureaux de vote existants. Le surcoût serait donc marginal : inscription, cartes électorales, information et quelques bureaux ou assesseurs supplémentaires. On parle de quelques millions à quelques dizaines de millions d'euros par cycle électoral, soit une fraction infime du budget de l'État d'environ 600 Md€. Le vrai enjeu est démocratique et éducatif, pas financier.",
+  "options": [
+   "Vote dès 16 ans pour toutes les élections : coût estimé de quelques millions à quelques dizaines de millions d'euros par élection, donc quasi neutre à l'échelle du budget de l'État.",
+   "Vote local seulement ou expérimentation : coût encore plus faible, de l'ordre de quelques millions d'euros pour les communes concernées et l'évaluation.",
+   "Garder la majorité électorale à 18 ans : quasi neutre, aucun coût nouveau par rapport à aujourd'hui."
+  ]
+ },
+ "corse-autonomie": {
+  "budget": "Repère : la Corse reçoit déjà des dotations et des dépenses publiques de l'État et de la Sécurité sociale comme les autres territoires ; une autonomie normative ne crée pas automatiquement une grosse dépense nouvelle. Si les compétences transférées sont compensées à l'euro près, l'opération est quasi neutre pour le budget de l'État d'environ 600 Md€. Le coût peut apparaître si l'autonomie s'accompagne de règles fiscales dérogatoires, d'aides locales supplémentaires ou de doublons administratifs, plutôt en dizaines à centaines de millions d'euros. Tout dépend donc du contenu exact du statut et de qui paie quoi.",
+  "options": [
+   "Autonomie étendue avec pouvoir normatif propre : quasi neutre si les transferts sont compensés, mais risque de coût de dizaines à centaines de millions d'euros par an si des dérogations fiscales ou aides nouvelles sont créées.",
+   "Adaptation locale sans autonomie législative large : quasi neutre budgétairement, de l'ordre de quelques millions pour adapter les règles et l'administration.",
+   "Refuser l'autonomie législative : quasi neutre, maintien des dotations et règles actuelles sans dépense nouvelle."
+  ]
+ },
+ "decentralisation-echelons": {
+  "budget": "Repère : les collectivités locales dépensent déjà de l'ordre de 300 Md€ par an, dans des dépenses publiques totales d'environ 1 700 Md€, bien plus que le seul budget de l'État d'environ 600 Md€. Transférer massivement des compétences déplacerait donc des dizaines de milliards de dépenses de l'État vers les collectivités, sans économie automatique si l'État compense. Supprimer un échelon peut économiser des doublons, mais les fusions coûtent d'abord cher en transition, harmonisation des salaires et systèmes informatiques. Les économies annoncées sont souvent surestimées : le personnel et les services transférés continuent d'exister.",
+  "options": [
+   "Transfert massif et fusion ou suppression d'un échelon : dizaines de milliards d'euros de dépenses transférées mais quasi neutres au total si compensées, avec des coûts de transition de centaines de millions et des économies de long terme incertaines, de 0 à quelques milliards.",
+   "Clarifier les compétences et renforcer les maires : quasi neutre à quelques centaines de millions d'euros près, selon les dotations et moyens donnés aux communes.",
+   "Supprimer métropoles et intercommunalités, encadrer d'en haut : économies théoriques difficiles à prouver, plutôt inférieures à 1 à 2 Md€ par an, avec des coûts de réorganisation au départ."
+  ]
+ },
+ "vote-etrangers-locales": {
+  "budget": "Repère : ouvrir le vote municipal aux résidents étrangers non européens, ou au contraire le retirer aux citoyens européens, ne change presque rien au coût d'organisation des élections. Les bureaux de vote, le dépouillement et les campagnes existent déjà ; seuls les listes électorales, les cartes et l'information des électeurs bougeraient à la marge. On parle de quelques millions d'euros au maximum par cycle électoral, soit une part infime du budget de l'État d'environ 600 Md€. L'enjeu est celui de la citoyenneté et de l'intégration, pas du budget.",
+  "options": [
+   "Ouvrir le vote local aux résidents étrangers non européens : coût marginal estimé à quelques millions d'euros par élection, donc quasi neutre budgétairement.",
+   "Ne pas étendre au-delà des citoyens de l'Union européenne : quasi neutre, maintien du système actuel sans dépense nouvelle.",
+   "Retirer le vote municipal aux citoyens européens : quasi neutre aussi, avec au plus quelques millions d'économies ou de coûts d'adaptation des listes."
+  ]
+ },
+ "squat-expulsions": {
+  "budget": "Repère : les expulsions et le squat concernent un nombre de situations limité à l'échelle du pays, mais chaque relogement, indemnisation ou procédure coûte cher à l'unité. Interdire les expulsions sans relogement tout en indemnisant les bailleurs peut vite représenter des centaines de millions d'euros, voire plus d'1 Md€ si le périmètre inclut tous les impayés de loyer. Accélérer les procédures coûte surtout en juges, huissiers et forces de l'ordre, plutôt en dizaines de millions. Une indemnisation automatique du propriétaire si l'État tarde crée une dépense ouverte, difficile à plafonner à l'avance.",
+  "options": [
+   "Abroger la loi anti-squat, pas d'expulsion sans relogement, garantie pour les bailleurs : coût estimé de plusieurs centaines de millions à plus d'1 Md€ par an selon le nombre de ménages relogés et indemnisés.",
+   "Accélérer les procédures et renforcer les droits des propriétaires : coût direct de l'ordre de quelques dizaines de millions d'euros par an en justice et exécution, sans grosse dépense nouvelle.",
+   "Expulsion sous dix jours et indemnisation automatique si l'État tarde : coût en forces de l'ordre et indemnisations de l'ordre de centaines de millions d'euros, très dépendant du nombre de dossiers et des délais réels."
+  ]
+ },
+ "eau-secheresse-bassines": {
+  "budget": "Repère : les agences de l'eau disposent d'environ 2 Md€ par an et les plans nationaux pour l'eau se comptent en centaines de millions, loin du budget de l'État d'environ 600 Md€. Une méga-bassine coûte en général des millions à des dizaines de millions d'euros, souvent subventionnés en partie ; un programme national de stockage représenterait donc des centaines de millions à 1 ou 2 Md€ étalés sur plusieurs années. Rénovérer les réseaux qui fuient coûte beaucoup plus cher au total : des dizaines de milliards cumulés, soit de l'ordre d'1 Md€ par an d'effort supplémentaire. La tarification sociale, elle, est payée par les collectivités ou les autres usagers de l'eau, pas forcément par l'État.",
+  "options": [
+   "Moratoire sur les bassines, gestion publique et tarification sociale : économies de subventions aux bassines de dizaines à centaines de millions, mais tarification sociale à financer pour les collectivités, de l'ordre de centaines de millions d'euros par an si elle est large.",
+   "Simplifier le stockage hivernal pour irriguer l'été : investissement public plausible de centaines de millions à 1 ou 2 Md€ sur plusieurs années, selon le nombre d'ouvrages et le taux de subvention.",
+   "Ministère de l'eau, réutilisation des eaux usées et rénovation des réseaux : effort de l'ordre d'1 Md€ par an si on rénove vraiment les réseaux, la réutilisation et les sanctions coûtant beaucoup moins cher."
+  ]
+ },
+ "zan-artificialisation": {
+  "budget": "Repère : le zéro artificialisation nette (ZAN) est d'abord une règle d'urbanisme, pas un gros poste de dépense publique. Son coût direct pour l'État est faible : planification, renaturation de sols et aides aux communes, plutôt en dizaines à centaines de millions d'euros par an. Ses effets indirects sont plus importants mais difficiles à chiffrer : prix du foncier, construction de logements, recettes locales de taxe foncière et de droits de mutation. Supprimer le ZAN ne rapporte donc pas une somme claire au budget, et le tenir ne coûte pas des milliards en soi.",
+  "options": [
+   "Tenir le ZAN et protéger les sols agricoles et naturels : coût direct estimé en dizaines à centaines de millions d'euros par an pour la renaturation et l'accompagnement des communes.",
+   "Garder l'objectif en sortant de la logique comptable : quasi neutre budgétairement, l'essentiel étant un changement de règles d'application.",
+   "Supprimer le ZAN pour libérer la construction : quasi neutre en dépense directe, avec des recettes indirectes possibles mais incertaines via la construction, et des coûts futurs d'infrastructures et d'inondations difficiles à chiffrer."
+  ]
+ },
+ "alimentation-cantines-ultra-transformes": {
+  "budget": "Repère : les cantines scolaires servent de l'ordre d'un milliard de repas par an, payés surtout par les communes, les départements, les régions et les familles. Rendre la cantine gratuite et 100 % bio et locale coûterait donc plusieurs milliards d'euros par an aux collectivités, ou à l'État s'il compense, soit de l'ordre de 0,3 à 0,8 % du budget de l'État. Une taxe sur les ultra-transformés pourrait rapporter de l'ordre de 0,5 à 2 Md€ selon les produits visés, mais elle pèserait aussi sur les ménages modestes. Imposer 80 % de produits français coûterait moins cher, surtout en surcoût d'achat et en organisation des marchés publics.",
+  "options": [
+   "Cantine gratuite ou sociale, 100 % bio et locale, taxer les ultra-transformés : surcoût estimé de 2 à 5 Md€ par an pour les collectivités ou l'État, partiellement compensé par une taxe rapportant peut-être 0,5 à 2 Md€.",
+   "Imposer 80 % de produits français dans les cantines : surcoût plausible de centaines de millions d'euros par an, selon les prix des produits français et la capacité des producteurs à fournir.",
+   "Souveraineté par les territoires et l'incitation, sans obligation ni taxe : coût faible, de l'ordre de dizaines à centaines de millions d'euros d'aides et d'animation locale, sans gratuité ni recette nouvelle."
+  ]
+ },
+ "chasse-corrida-bien-etre-animal": {
+  "budget": "Repère : interdire ou défendre la corrida, la chasse à courre et certaines pratiques ne change presque rien au budget de l'État d'environ 600 Md€. Les dépenses publiques liées sont les contrôles, les sanctions, les plans pour les abattoirs et les indemnisations d'éleveurs face aux prédateurs, qui se comptent en dizaines de millions d'euros par an. Les effets économiques locaux, dans les territoires de corrida ou de chasse, existent mais restent limités à l'échelle nationale et difficiles à chiffrer proprement. C'est donc un choix de société et de bien-être animal, pas un choix budgétaire.",
+  "options": [
+   "Interdire corrida, chasse à courre et pratiques cruelles : quasi neutre pour l'État, avec au plus quelques dizaines de millions d'euros de contrôles et d'accompagnement des filières concernées.",
+   "Bien-être ciblé sans abolition générale : coût estimé en dizaines de millions d'euros par an pour les contrôles en abattoirs, les sanctions et la coexistence avec les prédateurs.",
+   "Défendre chasse et traditions rurales : quasi neutre budgétairement, maintien des règles et indemnisations actuelles sans dépense nouvelle."
+  ]
+ },
+ "grand-age-dependance-ehpad": {
+  "budget": "Repère : l'autonomie des personnes âgées et handicapées représente déjà de l'ordre de 30 à 40 Md€ de dépenses publiques par an, partagées entre Sécurité sociale, départements et État, dans des dépenses publiques totales d'environ 1 700 Md€. Créer un service public de la dépendance, ouvrir des places publiques et démarchandiser les EHPAD coûterait plusieurs milliards par an, surtout en personnel soignant mieux payé et plus nombreux. Prioriser le domicile et les aidants coûte moins cher en bâtiments, mais demande aussi des milliards si l'aide à domicile est vraiment renforcée. Le vieillissement fera de toute façon monter la facture, quelle que soit l'option.",
+  "options": [
+   "Service public de la dépendance et EHPAD publics démarchandisés : surcoût estimé de 5 à 10 Md€ par an à terme, soit environ 0,8 à 1,7 % du budget de l'État, entre rachats, places et effectifs.",
+   "Priorité domicile, aidants et répit : effort supplémentaire plausible de 1 à 3 Md€ par an pour l'aide à domicile, le répit et les aidants, sans rachat d'EHPAD.",
+   "Grande loi grand âge et effectifs en EHPAD sans démarchandisation : surcoût de l'ordre de 2 à 5 Md€ par an, surtout en personnel, selon le nombre de soignants recrutés."
+  ]
+ },
+ "petite-enfance-creches-conge-parental": {
+  "budget": "Repère : une place en crèche coûte de l'ordre de 15 000 à 20 000 € par an en fonctionnement, surtout en personnel, payés par les communes, la CAF et les familles. Créer 500 000 places représenterait donc, à terme, plusieurs milliards d'euros par an de fonctionnement, plus l'investissement dans les locaux, et la gratuité ajouterait la part aujourd'hui payée par les parents. Un congé long et bien indemnisé pour chaque parent coûte aussi des milliards, selon le taux de remplacement du salaire et le nombre de parents qui le prennent vraiment. On est sur des choix de l'ordre de 0,5 à 1,5 % du budget de l'État, mais avec des effets possibles sur l'emploi des mères et la natalité, difficiles à garantir.",
+  "options": [
+   "500 000 places, crèches publiques gratuites et congé de 20 semaines par parent : coût à terme estimé de 5 à 10 Md€ par an ou plus, entre places, gratuité et indemnisation des congés.",
+   "Droit à une place de garde sans gratuité générale : effort plausible de 2 à 5 Md€ par an pour créer des places et recruter des professionnels, les familles continuant à payer une part.",
+   "Congé de naissance jusqu'aux 6 mois indemnisé à 70 % : coût estimé de 3 à 6 Md€ par an selon le nombre de naissances, les salaires et la prise réelle du congé par les deux parents."
+  ]
+ },
+ "handicap-aah-accessibilite": {
+  "budget": "Repère : l'allocation aux adultes handicapés (AAH) concerne de l'ordre de 1,3 million de bénéficiaires et coûte environ 13 à 14 Md€ par an à l'État. La porter au niveau du SMIC net, soit quelques centaines d'euros de plus par mois et par personne, coûterait donc de l'ordre de 4 à 7 Md€ supplémentaires par an, avant interactions avec les autres aides. Rendre 100 % des logements neufs accessibles coûte surtout aux constructeurs et acheteurs, avec un surcoût de construction répercuté dans les prix plutôt qu'une grosse dépense d'État. Simplifier les MDPH et garantir les délais coûte beaucoup moins cher, en dizaines de millions de personnel et d'organisation.",
+  "options": [
+   "AAH au niveau du SMIC, 100 % de logements neufs accessibles, droit opposable : surcoût AAH estimé de 4 à 7 Md€ par an, soit environ 0,7 à 1,2 % du budget de l'État, plus un surcoût de construction surtout privé.",
+   "Simplifier les MDPH et AAH au-dessus du seuil de pauvreté : hausse d'AAH plus modérée, de l'ordre de 1 à 3 Md€ par an, plus quelques dizaines de millions pour tenir les délais MDPH.",
+   "Priorité répit des aidants et accompagnement de proximité : effort plausible de quelques centaines de millions à 1 Md€ par an, sans hausse de l'AAH au niveau du SMIC."
+  ]
+ },
+ "justice-mineurs": {
+  "budget": "Repère : la protection judiciaire de la jeunesse coûte de l'ordre d'1 Md€ par an, et la justice dans son ensemble reste un petit poste face au budget de l'État d'environ 600 Md€. Renforcer l'éducatif coûte en éducateurs, placements et suivi, plutôt en centaines de millions d'euros. Durcir avec comparution immédiate, détention et majorité pénale à 15 ou 16 ans coûte aussi cher, en juges, greffiers, surveillants et places de prison, qui sont parmi les réponses les plus coûteuses par jeune. Les effets sur la récidive sont l'enjeu principal, mais ils sont incertains et ne se traduisent pas en économies rapides et prouvées.",
+  "options": [
+   "Primauté de l'éducatif et fin de l'alignement sur les adultes : surcoût estimé en centaines de millions d'euros par an si les mesures éducatives et les placements sont réellement renforcés.",
+   "Comparution immédiate des récidivistes et excuse de minorité restreinte : coût de l'ordre de centaines de millions d'euros par an en magistrats, audiences et places de détention supplémentaires.",
+   "Majorité pénale à 15 ou 16 ans : coût plausible de centaines de millions à plus d'1 Md€ par an selon le nombre de mineurs jugés et détenus comme des adultes, la prison étant très coûteuse par place."
+  ]
+ },
+ "reconnaissance-faciale-cameras": {
+  "budget": "Repère : la vidéoprotection est surtout payée par les communes, avec des aides de l'État ; généraliser les caméras et l'analyse par intelligence artificielle représenterait un investissement de centaines de millions à 1 ou 2 Md€ étalé sur plusieurs années, plus la maintenance et les opérateurs. Une reconnaissance faciale ciblée coûte beaucoup moins cher en matériel, l'essentiel étant le cadre légal, les contrôles et quelques équipements. Interdire la reconnaissance faciale de masse est quasi neutre budgétairement, voire évite des dépenses futures. L'efficacité réelle sur la délinquance reste discutée, donc le rapport coût-bénéfice est difficile à établir.",
+  "options": [
+   "Interdire la reconnaissance faciale de masse : quasi neutre budgétairement, avec seulement le coût des contrôles et de la mise en conformité.",
+   "Reconnaissance faciale ciblée et encadrée : coût estimé en dizaines de millions d'euros par an pour les équipements, les autorisations et les contrôles, si l'usage reste vraiment ciblé.",
+   "Généraliser vidéoprotection et analyse IA sans reconnaissance permanente : investissement plausible de centaines de millions à 1 ou 2 Md€ sur plusieurs années, plus le fonctionnement annuel des centres de supervision."
+  ]
+ },
+ "dissuasion-nucleaire-otan": {
+  "budget": "Repère : la dissuasion nucléaire coûte de l'ordre de 6 à 7 Md€ par an, dans un budget de défense d'environ 60 Md€, soit environ 1 % du budget de l'État pour la seule dissuasion. Sortir du commandement intégré de l'OTAN, ou même de l'OTAN, ne rapporte pas d'économie directe importante : la France paie surtout ses propres forces, et devrait éventuellement compenser seule certaines capacités. Étendre la dissuasion aux partenaires européens coûterait peu si ce sont les mêmes armes et avions, mais davantage si on ajoute des forces, des bases ou des garanties nouvelles. Les partenaires pourraient aussi contribuer financièrement, ce qui rend le solde très incertain.",
+  "options": [
+   "Sortir du commandement intégré puis de l'OTAN : quasi neutre en économie directe, avec un risque de surcoût de centaines de millions d'euros si la France doit remplacer seule des capacités alliées.",
+   "Dissuasion strictement nationale, retrait du seul commandement intégré au plus : quasi neutre budgétairement, maintien d'une dissuasion de l'ordre de 6 à 7 Md€ par an.",
+   "Étendre la dissuasion aux partenaires européens, décision française : coût marginal faible à quelques centaines de millions d'euros par an selon les forces ajoutées, possiblement compensé par des contributions des partenaires."
+  ]
+ },
+ "palestine-israel-reconnaissance": {
+  "budget": "Repère : reconnaître ou ne plus reconnaître un État, sanctionner ou non, n'a presque aucun coût direct pour le budget de l'État d'environ 600 Md€. Un embargo sur les armes vers Israël toucherait des licences d'exportation limitées, plutôt en dizaines de millions d'euros, sans commune mesure avec les exportations de défense françaises totales. Suspendre l'accord d'association entre l'Union européenne et Israël aurait surtout des effets commerciaux et diplomatiques, difficiles à chiffrer et partagés entre Européens. C'est donc un choix de politique étrangère, pas un choix budgétaire.",
+  "options": [
+   "Maintenir la reconnaissance et sanctionner, embargo sur les armes : quasi neutre pour le budget, avec un effet limité sur des exportations d'armes de l'ordre de dizaines de millions d'euros.",
+   "Maintenir la reconnaissance sans sanctions annoncées : quasi neutre budgétairement, sans dépense ni recette nouvelle.",
+   "Revenir sur la reconnaissance et soutenir fermement Israël : quasi neutre budgétairement aussi, l'impact étant diplomatique plutôt que financier."
+  ]
+ },
+ "schengen-frontieres": {
+  "budget": "Repère : l'agence européenne Frontex dispose d'un budget de l'ordre d'1 Md€ par an, financé par l'Union européenne, donc indirectement par les États membres dont la France. Renforcer les frontières extérieures coûterait à la France une part de quelques centaines de millions d'euros supplémentaires si l'effort européen augmente vraiment. Rétablir des contrôles permanents aux frontières nationales est beaucoup plus cher en personnel : des milliers d'agents en continu représenteraient de l'ordre de 0,5 à 2 Md€ par an, plus les infrastructures. S'y ajouteraient des effets sur le commerce, le tourisme et les travailleurs frontaliers, réels mais difficiles à chiffrer honnêtement.",
+  "options": [
+   "Garder Schengen et renforcer les frontières extérieures : contribution française supplémentaire plausible de quelques centaines de millions d'euros par an via le budget européen et les moyens nationaux déployés.",
+   "Double frontière nationale et européenne, contrôles nationaux stricts : surcoût estimé de 0,5 à 1,5 Md€ par an en agents et équipements, selon l'intensité réelle des contrôles.",
+   "Rétablir les frontières nationales : coût le plus élevé, de l'ordre de 1 à 2 Md€ par an ou plus en personnel permanent et infrastructures, sans compter les effets économiques sur les échanges."
+  ]
+ }
+}

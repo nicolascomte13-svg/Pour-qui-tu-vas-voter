@@ -302,6 +302,61 @@ for q in questions:
         q["positions"]["monsieur-x"]=position
     else:
         q["positions"]["monsieur-x"]=NPX
+# Options intermédiaires / nuances ajoutées le 20/12/2026 à la demande de
+# Nicolas : les réponses existantes ne couvraient pas certains cas (ex. SMIC
+# +100 € sans baisse de CSG). Ajoutées en fin de liste pour ne pas décaler
+# les index des réponses déjà enregistrées. Scores 1 / 0,5 / 0, absent = non
+# prononcé. Chaque option porte sa note budget.
+EXTRA={
+"smic":[("SMIC +100 € net environ (vers 1 530 €), sans baisse de CSG",S(**{"monsieur-x":1,"melenchon":.5,"glucksmann":.5,"roussel":.5,"lepen":0,"philippe":0,"attal":0,"retailleau":0,"zemmour":0,"lisnard":0}),"Coût estimé ~3 à 5 Md€/an pour l'État (compensation des allègements de charges), soit ~0,5 à 0,8 % du budget de l'État."),
+("Baisser les cotisations patronales sans toucher à la CSG ni au SMIC",S(attal=.5,retailleau=.5,philippe=.5,lepen=.5,lisnard=.5,melenchon=0,roussel=0,glucksmann=0,zemmour=0,**{"monsieur-x":0}),"Chaque point de cotisations patronales en moins coûte environ 4 à 6 Md€/an de recettes sociales à compenser, selon le périmètre.")],
+"retraite":[("43,5 annuités, régimes spéciaux et carrières longues conservés, départ anticipé dégressif",S(**{"monsieur-x":1,"attal":.5,"philippe":.5,"lisnard":.5,"retailleau":.5,"zemmour":.5,"lepen":0,"melenchon":0,"glucksmann":0,"roussel":0}),"Quasi neutre à terme si la décote du départ anticipé est bien calibrée ; coût des régimes spéciaux et de la pénibilité estimé ~2 Md€/an.")],
+"capitalisation":[("Socle par répartition + capitalisation facultative aidée, sans obligation",S(philippe=.5,attal=.5,retailleau=.5,lepen=.5,glucksmann=.5,melenchon=0,roussel=0,zemmour=0,lisnard=.5),"Coût public faible : avantages fiscaux de l'épargne retraite, de l'ordre de 1 à 2 Md€/an selon l'ampleur.")],
+"nucleaire":[("Maintenir le parc actuel sans sortie ni grand programme de nouveaux réacteurs",S(**{"monsieur-x":1,"glucksmann":.5,"roussel":.5,"philippe":.5,"attal":.5,"retailleau":.5,"lepen":.5,"zemmour":.5,"lisnard":.5,"melenchon":0}),"Prolongation des réacteurs : ~2 à 3 Md€/an d'investissement, surtout EDF/facture, ~1 Md€/an pour l'État par prudence.")],
+"eoliennes":[("Ni développement massif ni arrêt brutal : renouvelables au droit commun, choix local",S(lisnard=1,retailleau=.5,philippe=.5,attal=.5,glucksmann=.5,roussel=.5,melenchon=0,lepen=0,zemmour=0),"Soutien public ramené vers 0 à 1 Md€/an, contre 1 à 2 Md€/an de soutien actuel selon les prix de l'électricité.")],
+"immigration":[("Immigration de travail maintenue, naturalisation des cotisants, contrôle des autres flux",S(**{"monsieur-x":1,"glucksmann":.5,"roussel":.5,"attal":.5,"philippe":.5,"melenchon":.5,"lepen":0,"zemmour":0,"retailleau":0,"lisnard":0}),"À peu près neutre budgétairement : les travailleurs cotisent ; la politique d'immigration elle-même coûte ~6,6 Md€/an (Cour des comptes).")],
+"ame":[("AME recentrée sur les soins essentiels et la prévention, sans tout supprimer",S(melenchon=.5,lepen=.5,retailleau=.5,zemmour=.5,lisnard=.5),"AME actuelle ~1,2 Md€/an ; un recentrage économiserait quelques centaines de millions, avec un risque de soins urgents plus coûteux ensuite.")],
+"heritage":[("Augmenter seulement les très gros héritages, protéger petits héritages et résidence principale",S(**{"monsieur-x":1,"glucksmann":1,"melenchon":.5,"roussel":.5,"lepen":.5,"philippe":0,"attal":0,"retailleau":0,"zemmour":0,"lisnard":0}),"Recette estimée ~2 à 4 Md€/an selon le seuil, à comparer aux ~17 Md€/an actuels de droits de succession.")],
+"prix":[("Encadrer les marges et négocier les prix, sans blocage général",S(glucksmann=1,melenchon=.5,roussel=.5,lepen=0),"Quasi neutre pour l'État : coût de contrôle de quelques dizaines de millions, effet surtout sur les marges des distributeurs.")],
+"ecole-examen":[("Refonte avec l'IA : comprendre les questions, découvrir, noter la démarche intellectuelle",S(**{"monsieur-x":1,"glucksmann":.5,"attal":.5,"philippe":.5}),"~0,8 à 1 Md€/an (formation des enseignants, outils IA sécurisés, refonte des évaluations), ~1,5 % du budget de l'Éducation nationale.")],
+"enseignants":[("Former les enseignants à l'IA pédagogique et noter la démarche, pas seulement le résultat",S(**{"monsieur-x":1,"glucksmann":.5,"attal":.5,"philippe":.5,"roussel":.5}),"~0,8 à 1 Md€/an, dont ~200 M€/an de formation et 300 à 500 M€/an d'outils pour 12 millions d'élèves.")],
+"sante":[("Protéger malades et handicapés, participation modique des revenus décents, IA et médecins ruraux",S(**{"monsieur-x":1,"philippe":.5,"attal":.5,"retailleau":.5,"lisnard":.5,"glucksmann":.5,"melenchon":0,"roussel":0}),"Net estimé +2,5 Md€/an : participation modique +3 à 6 Md€, moins ~1,5 Md€ d'IA médicale et de lutte contre les déserts médicaux.")],
+"ric":[("Référendums proposés par l'État, coût de la mesure affiché, vote par Internet sécurisé",S(**{"monsieur-x":1,"attal":.5,"philippe":.5,"retailleau":.5,"lepen":.5,"zemmour":.5,"lisnard":.5,"glucksmann":.5,"melenchon":0,"roussel":0}),"Plateforme sécurisée et scrutins réguliers : ~100 à 200 M€/an, comparable à un scrutin papier national (~150 M€).")],
+"institutions":[("Garder la Ve, rendre les Français participants : référendums chiffrés et vote en ligne",S(**{"monsieur-x":1,"attal":.5,"philippe":.5,"lisnard":.5,"melenchon":0,"glucksmann":0,"roussel":0}),"~100 à 200 M€/an de plateforme et de scrutins, quasi neutre à l'échelle du budget de l'État.")],
+"securite":[("Police de proximité ET peines réellement exécutées, prisons construites, travaux d'intérêt collectif",S(**{"monsieur-x":1,"lepen":.5,"philippe":.5,"retailleau":.5,"zemmour":.5,"attal":.5,"glucksmann":.5,"roussel":.5,"melenchon":0,"lisnard":.5}),"~1,2 Md€/an : 15 000 places de prison, 10 000 policiers de proximité, encadrement des travaux d'intérêt collectif.")],
+"travail":[("Passer à 36 heures, RTT conservés mais réduits d'autant",S(**{"monsieur-x":1,"philippe":.5,"retailleau":.5,"attal":.5,"zemmour":.5,"lisnard":.5,"glucksmann":0,"melenchon":0,"roussel":0}),"Économie estimée ~4 Md€/an : moins de recrutements publics, plus d'activité et de cotisations.")],
+"logement-sru":[("Objectifs de logements sociaux négociés localement, sans quota uniforme ni abrogation",S(retailleau=1,lisnard=.5,attal=.5,glucksmann=.5,melenchon=0,roussel=0,lepen=0,zemmour=0),"Quasi neutre : c'est une règle d'urbanisme ; le coût vient des aides à la construction, pas du quota lui-même.")],
+"priorite-nationale":[("Ancienneté d'abord, petite priorité nationale seulement à situation égale",S(**{"monsieur-x":1,"glucksmann":.5,"roussel":.5,"retailleau":.5,"melenchon":.5,"philippe":.5,"attal":.5,"lisnard":.5,"lepen":0,"zemmour":0}),"Zéro coût direct : règle d'attribution des logements et aides existants.")],
+"dette":[("Mix : économies par l'IA et la simplification + recettes ciblées sur les plus riches",S(**{"monsieur-x":1,"attal":.5,"philippe":.5,"lisnard":.5,"glucksmann":.5,"melenchon":.5,"roussel":.5,"lepen":.5,"retailleau":.5,"zemmour":.5}),"Objectif d'équilibre progressif : les intérêts de la dette coûtent déjà ~60 Md€/an, plus que l'Éducation nationale.")],
+"fonctionnaires":[("Réduire les postes remplaçables par l'IA, simplifier les procédures, réaffecter au terrain",S(**{"monsieur-x":1,"lisnard":1,"philippe":.5,"attal":.5,"retailleau":.5,"zemmour":.5,"glucksmann":.5,"lepen":.5,"melenchon":0,"roussel":0}),"Économie nette estimée ~8 Md€/an à terme (300 000 postes non remplacés sur un quinquennat, moins l'investissement IA).")],
+"famille":[("Dès le premier enfant, mais supprimée au-dessus de 6 000 € nets par mois pour un couple",S(**{"monsieur-x":1,"philippe":.5,"retailleau":.5,"roussel":.5,"melenchon":.5,"lisnard":.5,"zemmour":0}),"Net ~-1 Md€/an : allocation dès le 1er enfant (~3 à 5 Md€) largement financée par la suppression au-dessus de 6 000 € (~2 à 3 Md€).")],
+"aides-plafond":[("Plafond d'aides avec exceptions handicap, dépendance, et incitation forte au travail",S(retailleau=.5,lepen=.5,zemmour=.5,lisnard=.5,melenchon=0,roussel=0),"Économie de 1 à 3 Md€/an selon le niveau du plafond et les exceptions, sur ~15 Md€ de RSA.")],
+"salaires-indexation":[("Hausse ciblée des bas salaires (+100 € au SMIC) sans indexation générale",S(**{"monsieur-x":1,"melenchon":.5,"glucksmann":.5,"roussel":.5,"lepen":.5,"attal":.5,"zemmour":0,"lisnard":0}),"~3 à 5 Md€/an pour l'État, contre des dizaines de milliards pour une indexation générale des salaires.")],
+"ia":[("L'IA partout dans les services publics : école, santé, administration, armée, investir",S(**{"monsieur-x":1,"philippe":1,"attal":1,"retailleau":.5,"lisnard":.5,"glucksmann":.5,"zemmour":.5,"lepen":.5,"melenchon":.5,"roussel":.5}),"Investissement public de quelques Md€/an, avec économies attendues sur l'administration (~8 Md€/an à terme).")],
+"vehicules-electriques":[("Priorité à la voiture autonome et à la neutralité technologique, État volontariste",S(**{"monsieur-x":1,"lisnard":.5,"lepen":.5,"zemmour":.5,"attal":.5,"philippe":.5,"melenchon":0,"glucksmann":0,"roussel":0}),"~1 Md€/an d'infrastructure, réglementation et soutien à la filière autonome.")],
+"zfe":[("Supprimer les ZFE, mais aider la transition : leasing social et voiture autonome",S(**{"monsieur-x":1,"lepen":.5,"retailleau":.5,"zemmour":.5,"glucksmann":.5,"attal":.5,"melenchon":0,"lisnard":.5}),"Suppression des ZFE quasi neutre ; aides à la transition 1 à 2 Md€/an selon l'ampleur.")],
+"loyers":[("Encadrer les loyers seulement en zone très tendue, garantie pour les jeunes",S(melenchon=.5,attal=.5,philippe=.5),"Quasi neutre pour l'État : régulation, plus garantie des loyers de quelques centaines de millions selon le périmètre.")],
+"defense":[("Armée robotisée, forteresse défensive, budget augmenté sans forcément plus de militaires",S(**{"monsieur-x":1,"retailleau":.5,"lisnard":.5,"philippe":.5,"attal":.5,"lepen":.5,"zemmour":.5,"glucksmann":.5,"melenchon":0,"roussel":0}),"Passer de ~50 à ~65 Md€/an : -15 Md€/an, le plus gros poste du programme du candidat providentiel.")],
+"immigration-legale":[("Immigration de travail maintenue et encadrée, naturalisation des cotisants",S(**{"monsieur-x":1,"glucksmann":.5,"roussel":.5,"attal":.5,"philippe":.5,"melenchon":.5,"lepen":0,"zemmour":0,"lisnard":0}),"À peu près neutre : cotisations des travailleurs contre coût de la politique d'immigration (~6,6 Md€/an).")],
+"semaine-4-jours":[("Semaine de 36 heures, RTT réduits, plutôt que 4 jours ou 32 heures",S(**{"monsieur-x":1,"philippe":.5,"retailleau":.5,"zemmour":.5,"lisnard":.5,"attal":0,"roussel":0,"melenchon":0,"glucksmann":0}),"Économie estimée ~4 Md€/an pour les finances publiques.")],
+"ext-a-cannabis":[("Dépénaliser l'usage sans légaliser la vente, sanctionner le trafic",S(glucksmann=.5,melenchon=.5,roussel=.5,lepen=0,zemmour=0,retailleau=0),"Quasi neutre à légèrement positif : moins de procédures pour usage, pas de recette de vente légale.")],
+"ext-a-audiovisuel-public":[("Réformer et recentrer l'audiovisuel public sans le privatiser",S(philippe=.5,attal=.5,retailleau=.5,lisnard=.5,melenchon=0,glucksmann=0),"Budget audiovisuel public ~4 Md€/an ; un recentrage pourrait économiser quelques centaines de millions.")],
+"chomage-rsa-activite":[("Cumuler presque chômage et salaire quelques mois pour inciter à reprendre un emploi",S(**{"monsieur-x":1,"attal":.5,"philippe":.5,"lisnard":.5,"glucksmann":.5,"melenchon":.5,"roussel":.5,"retailleau":0,"lepen":0,"zemmour":0}),"Coût ~2 Md€/an à court terme, récupéré ensuite en cotisations si les reprises sont durables : net estimé +1 Md€/an.")],
+"alimentation-cantines-ultra-transformes":[("Bons produits locaux dans toutes les cantines, +1 € par repas, sans gratuité générale",S(**{"monsieur-x":1,"glucksmann":.5,"melenchon":.5,"roussel":.5,"lepen":.5,"retailleau":.5,"lisnard":.5}),"~1 Md€/an : 1 milliard de repas de cantine par an, +1 € par repas pour la qualité et le local.")],
+}
+# Explications budget par question (budget.json, rédigé le 20/12/2026) :
+# panneau dépliable 💶 avant le choix, note par option. Ordres de grandeur
+# estimés, hypothèses et limites indiquées, budget de l'État ~600 Md€.
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"budget.json")) as f:
+    _budget=json.load(f)
+for q in questions:
+    b=_budget.get(q["id"]); assert b,q["id"]
+    assert len(b["options"])==len(q["options"]),q["id"]
+    q["budget"]=b["budget"]
+    for opt,note in zip(q["options"],b["options"]): opt["budgetNote"]=note
+for q in questions:
+    for label,scores,note in EXTRA.get(q["id"],[]):
+        q["options"].append({"label":label,"scores":scores,"budgetNote":note})
 data={"updated":"20 décembre 2026","disclaimer":"Aide ludique à la réflexion, pas une consigne de vote. Programmes évolutifs, vérifier les sources.",
 "candidates":[dict({"id":i,"name":n,"party":p,"photo":"photos/"+i+".jpg"},
   **({"mystery":True,"budget":"Programme chiffré mesure par mesure : solde estimé ~-2,9 Md€ par an, quasiment équilibré."} if i=="monsieur-x" else {})) for i,n,p in C],"questions":questions,
@@ -318,6 +373,17 @@ data={"updated":"20 décembre 2026","disclaimer":"Aide ludique à la réflexion,
  {"name":"Repère 2027, programme David Lisnard thème par thème, consulté 20/12/2026","url":"https://repere2027.fr/programmes/david-lisnard/"},
  {"name":"Monsieur X, le candidat providentiel : interview programme du 20/12/2026, mesures chiffrées, solde estimé ~-2,9 Md€","url":""}
 ]}
+
+# Fiches budget par candidat (candidat-budgets.json, chiffrages programmes/
+# presse relevés le 20/12/2026) : dépenses, recettes/économies annoncées
+# (reprendre l'argent sur quoi), solde estimé, trou non financé, sources.
+# Recette non annoncée = "non précisé", jamais inventée.
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"candidat-budgets.json")) as f:
+    _cb=json.load(f)
+_cb["monsieur-x"]={"depenses":"Mesures chiffrées une à une dans son interview : SMIC +100 € (~4 Md€), armée robotisée (~15 Md€), prisons et police de proximité (~1,2 Md€), école IA (~1 Md€), cantines locales (~1 Md€), allocation 1er enfant nette (~1 Md€), voiture autonome (~1 Md€).","recettes":"ISF rétabli (~+6 Md€), très gros héritages (~+3 Md€), fonctionnaires réduits par l'IA et simplification (~+8 Md€ à terme), semaine de 36 heures (~+4 Md€), participation santé modique nette (~+2,5 Md€), cumul chômage-salaire (~+1 Md€ à terme).","solde":"Solde estimé ~-2,9 Md€/an, soit ~0,5 % du budget de l'État (~600 Md€) : quasiment équilibré.","trou":"Trou résiduel ~2,9 Md€/an assumé dans le chiffrage ; hypothèses prudentes, économies IA progressives et non immédiates.","sources":"Interview programme du candidat providentiel, 20/12/2026, chiffrages mesure par mesure en ordres de grandeur."}
+for cand in data["candidates"]:
+    assert cand["id"] in _cb,cand["id"]
+    cand["budgetSheet"]=_cb[cand["id"]]
 _seen={(x["name"],x["url"]) for x in data["sources"]}
 for x in _ext["sources"]:
     if (x["name"],x["url"]) not in _seen:

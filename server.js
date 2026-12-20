@@ -54,15 +54,15 @@ function scoreAnswers(rawAnswers){ // answers: {questionId:{option,important,red
       const w=a.important?2:1, red=!!(a.redhibitory||a.red);
       const position=(q.positions&&q.positions[cand.id])||'Position publique non retrouvée';
       if(sc===null||sc===undefined){
-        details.push({qid:q.id,theme:q.theme,question:q.question,choice:opt.label,status:'non prononcé',points:null,position,redhibitory:red});
+        details.push({qid:q.id,theme:q.theme,question:q.question,choice:opt.label,budgetNote:opt.budgetNote||null,status:'non prononcé',points:null,position,redhibitory:red});
         if(red)redUnknown.push({qid:q.id,theme:q.theme,question:q.question,choice:opt.label,position});
         continue}
       pts+=sc*w; max+=w;
-      details.push({qid:q.id,theme:q.theme,question:q.question,choice:opt.label,status:sc===1?'accord':sc===0.5?'proche':'désaccord',points:sc*w,position,redhibitory:red});
+      details.push({qid:q.id,theme:q.theme,question:q.question,choice:opt.label,budgetNote:opt.budgetNote||null,status:sc===1?'accord':sc===0.5?'proche':'désaccord',points:sc*w,position,redhibitory:red});
       if(red&&sc===0)redLines.push({qid:q.id,theme:q.theme,question:q.question,choice:opt.label,position,
         reason:`${cand.name} a été éliminé parce que vous avez mis cette question en rédhibitoire : « ${q.question} », votre réponse : « ${opt.label} », sa position : ${position}`});
     }
-    out[cand.id]={candidate:cand.id,name:cand.name,party:cand.party,photo:cand.photo||null,mystery:!!cand.mystery,budget:cand.budget||null,bloc:BLOCS[cand.id]||'centre',
+    out[cand.id]={candidate:cand.id,name:cand.name,party:cand.party,photo:cand.photo||null,mystery:!!cand.mystery,budget:cand.budget||null,budgetSheet:cand.budgetSheet||null,bloc:BLOCS[cand.id]||'centre',
       points:Math.round(pts*10)/10,max,percent:max?Math.round(1000*pts/max)/10:0,
       eliminated:redLines.length>0,redLines,redUnknown,details};
   }
@@ -106,7 +106,7 @@ function publicGame(g,meId){
     results:(g.phase==='finished'||g.phase==='blockResult')?[...g.players.values()].map(bundle):null,
     myResult:((g.phase==='finished'||g.phase==='blockResult')&&me)?bundle(me):null};
 }
-function publicQuestion(q){return {id:q.id,theme:q.theme,question:q.question,block:blockOf(q),options:q.options.map(o=>o.label)}}
+function publicQuestion(q){return {id:q.id,theme:q.theme,question:q.question,block:blockOf(q),budget:q.budget||null,options:q.options.map(o=>({label:o.label,budgetNote:o.budgetNote||null}))}}
 const server=http.createServer(async(req,res)=>{
   const url=new URL(req.url,'http://x');
   try{
