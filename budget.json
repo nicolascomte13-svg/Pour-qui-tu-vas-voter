@@ -132,7 +132,7 @@
   ]
  },
  "ue": {
-  "budget": "La France verse environ 25 à 28 Md€ par an au budget européen et en récupère une bonne partie (agriculture, régions, recherche) : sa contribution nette est de l'ordre de 10 à 12 Md€ par an, soit environ 2 % du budget de l'État. Plafonner cette contribution nette à 5 Md€ économiserait donc 5 à 7 Md€, si les partenaires acceptaient, ce qui est loin d'être acquis. À l'inverse, financer ensemble défense, IA ou énergie demande de nouveaux fonds européens : un fonds de 500 Md€ à l'échelle de l'UE représenterait, pour la France, de l'ordre de 80 Md€ étalés sur plusieurs années.",
+  "budget": "La France verse environ 25 à 28 Md€ par an au budget européen et en récupère une bonne partie (agriculture, régions, recherche) : sa contribution nette est de l'ordre de 10 à 12 Md€ par an, soit environ 2 % du budget de l'État. Plafonner cette contribution nette à 5 Md€ économiserait donc 5 à 7 Md€, si les partenaires acceptaient, ce qui est loin d'être acquis. À l'inverse, financer ensemble défense, technologies ou énergie demande de nouveaux fonds européens : un fonds de 500 Md€ à l'échelle de l'UE représenterait, pour la France, de l'ordre de 80 Md€ étalés sur plusieurs années.",
   "options": [
    "Peut coûter plus cher si l'intégration s'accompagne de nouveaux fonds communs : la part française d'un grand fonds défense se compterait en dizaines de Md€ étalés sur des années.",
    "Économie visée de 5 à 7 Md€/an si la contribution nette était plafonnée à 5 Md€, mais cela suppose l'accord des autres pays et moins de retours pour la France.",
@@ -314,10 +314,10 @@
   ]
  },
  "ia": {
-  "budget": "Estimation : taxer l'IA et les robots rapporterait un montant très incertain, car on ne sait pas encore quelle assiette taxer (robots, logiciels, profits), avec des recettes possibles de quasi zéro à quelques Md€ par an au départ. Investir massivement dans une IA européenne souveraine supposerait un effort public de l'ordre de 2 à 10 Md€ par an pour la France, soit jusqu'à environ 1,5 % du budget de l'État (~600 Md€), en plus des investissements privés. Déréguler ne coûte presque rien directement, mais renonce à des recettes et à un contrôle public. Limite : les retombées en emplois, productivité et impôts futurs sont impossibles à prévoir finement.",
+  "budget": "Estimation : taxer l'automatisation rapporterait un montant très incertain, car on ne sait pas encore quelle assiette taxer (machines, logiciels, profits), avec des recettes possibles de quasi zéro à quelques Md€ par an au départ. Investir massivement dans les technologies européennes supposerait un effort public de l'ordre de 2 à 10 Md€ par an pour la France, soit jusqu'à environ 1,5 % du budget de l'État (~600 Md€), en plus des investissements privés. Déréguler ne coûte presque rien directement, mais renonce à des recettes et à un contrôle public. Limite : les retombées en emplois, productivité et impôts futurs sont impossibles à prévoir finement.",
   "options": [
-   "Taxer IA et robots : recettes estimées de quasi zéro à quelques Md€ par an au départ, très difficiles à chiffrer car l'assiette de la taxe reste à inventer.",
-   "Investir dans une IA européenne souveraine : coût estimé de 2 à 10 Md€ par an pour la France selon l'ambition, hors argent privé.",
+   "Taxer l'automatisation : recettes estimées de quasi zéro à quelques Md€ par an au départ, très difficiles à chiffrer car l'assiette de la taxe reste à inventer.",
+   "Investir dans les technologies européennes : coût estimé de 2 à 10 Md€ par an pour la France selon l'ambition, hors argent privé.",
    "Déréguler et compter sur le privé : quasi neutre directement pour le budget, mais sans recettes nouvelles ni investissement public."
   ]
  },
@@ -362,7 +362,7 @@
   ]
  },
  "vehicules-electriques": {
-  "budget": "Estimation : le leasing social a coûté de l'ordre de 650 millions d'euros pour environ 50 000 voitures, donc aider un million de petites voitures électriques représenterait environ 5 à 13 Md€ au total, étalés sur plusieurs années, soit 1 à 3 Md€ par an. Baisser la TVA des voitures électriques à 5,5 % coûterait de l'ordre de 1 à 3 Md€ par an de recettes perdues, selon le nombre de ventes. Revenir sur l'interdiction des thermiques neuves en 2035 ne coûterait presque rien directement et pourrait même réduire les aides, mais augmenterait les émissions. Limite : tout dépend du prix des voitures, du nombre d'acheteurs et des aides maintenues par ailleurs.",
+  "budget": "Estimation : le leasing social a coûté de l'ordre de 650 millions d'euros pour environ 50 000 voitures, donc aider un million de petites voitures électriques représenterait environ 5 à 13 Md€ au total, étalés sur plusieurs années, soit 1 à 3 Md€ par an. Baisser la TVA des voitures électriques à 5,5 % coûterait de l'ordre de 1 à 3 Md€ par an de recettes perdues, selon le nombre de ventes. Revenir sur l'interdiction des thermiques neuves en 2035 ne coûterait presque rien directement et pourrait même réduire les aides, mais augmenterait les émissions. Limite : tout dépend du prix des voitures, du nombre d'acheteurs et des aides maintenues par ailleurs. À terme, l'évolution des aides à la conduite et de l'autonomie des véhicules peut aussi réduire le nombre d'accidents, donc des coûts de santé, d'incapacité et d'assurance : ces économies possibles, difficiles à chiffrer, ne sont pas comptées dans les montants ci-dessus.",
   "options": [
    "Un million de voitures électriques aidées : coût estimé de 5 à 13 Md€ au total, soit environ 1 à 3 Md€ par an si c'est étalé sur un quinquennat.",
    "TVA à 5,5 % sur les véhicules électriques : perte de recettes estimée de 1 à 3 Md€ par an selon les ventes.",

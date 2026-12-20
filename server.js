@@ -33,7 +33,7 @@ const BLOCS={melenchon:'gauche',roussel:'gauche',glucksmann:'gauche',philippe:'c
 // ni à mi-parcours, ni au résultat des 36 premières si on continue l'extension).
 const REVEAL={candidate:'monsieur-x',name:'Nicolas Comte',photo:'photos/monsieur-x.jpg',
  text:'Le candidat providentiel, c’est Nicolas Comte !',
- budget:'Programme chiffré mesure par mesure (interview du 20/12/2026) : solde estimé ~-2,9 Md€ par an, quasiment équilibré. Signature : l’IA partout (école, santé, administration, armée, voiture autonome), 36 heures, ISF, immigration de travail et naturalisation des cotisants.'};
+ budget:'Programme chiffré mesure par mesure (interview du 20/12/2026) : solde estimé ~-2,9 Md€ par an, quasiment équilibré. Signature : modernisation grâce aux évolutions technologiques (IA à l’école, outils d’aide aux médecins, simplification administrative, systèmes défensifs modernes, voiture électrique), 36 heures, ISF, immigration de travail et naturalisation des cotisants.'};
 const id=()=>crypto.randomBytes(8).toString('hex');
 const code4=()=>{let c;do{c=Array.from({length:4},()=>'ABCDEFGHJKLMNPQRSTUVWXYZ'[Math.floor(Math.random()*24)]).join('')}while(games.has(c));return c};
 function json(res,code,obj){res.writeHead(code,{'Content-Type':'application/json; charset=utf-8'});res.end(JSON.stringify(obj))}

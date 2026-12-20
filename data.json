@@ -127,10 +127,10 @@
    "mystery": true,
    "budget": "Programme chiffré mesure par mesure : solde estimé ~-2,9 Md€ par an, quasiment équilibré.",
    "budgetSheet": {
-    "depenses": "Mesures chiffrées une à une dans son interview : SMIC +100 € (~4 Md€), armée robotisée (~15 Md€), prisons et police de proximité (~1,2 Md€), école IA (~1 Md€), cantines locales (~1 Md€), allocation 1er enfant nette (~1 Md€), voiture autonome (~1 Md€).",
-    "recettes": "ISF rétabli (~+6 Md€), très gros héritages (~+3 Md€), fonctionnaires réduits par l'IA et simplification (~+8 Md€ à terme), semaine de 36 heures (~+4 Md€), participation santé modique nette (~+2,5 Md€), cumul chômage-salaire (~+1 Md€ à terme).",
+    "depenses": "Mesures chiffrées une à une dans son interview : SMIC +100 € (~4 Md€), systèmes défensifs modernes (~15 Md€), prisons et police de proximité (~1,2 Md€), école IA (~1 Md€), cantines locales (~1 Md€), allocation 1er enfant nette (~1 Md€), voiture électrique (~1 Md€).",
+    "recettes": "ISF rétabli (~+6 Md€), très gros héritages (~+3 Md€), postes réduits grâce aux évolutions technologiques et simplification (~+8 Md€ à terme), semaine de 36 heures (~+4 Md€), participation santé modique nette (~+2,5 Md€), cumul chômage-salaire (~+1 Md€ à terme).",
     "solde": "Solde estimé ~-2,9 Md€/an, soit ~0,5 % du budget de l'État (~600 Md€) : quasiment équilibré.",
-    "trou": "Trou résiduel ~2,9 Md€/an assumé dans le chiffrage ; hypothèses prudentes, économies IA progressives et non immédiates.",
+    "trou": "Trou résiduel ~2,9 Md€/an assumé dans le chiffrage ; hypothèses prudentes, économies de modernisation progressives et non immédiates.",
     "sources": "Interview programme du candidat providentiel, 20/12/2026, chiffrages mesure par mesure en ordres de grandeur."
    }
   }
@@ -1167,7 +1167,7 @@
      "budgetNote": "Économie possible de 2 à 4 Md€/an pour la Sécu avec des jours de carence généralisés, mais une partie du coût serait simplement transférée aux employeurs et aux salariés."
     },
     {
-     "label": "Protéger malades et handicapés, participation modique des revenus décents, IA et médecins ruraux",
+     "label": "Protéger malades et handicapés, participation modique des revenus décents, outils technologiques et médecins ruraux",
      "scores": {
       "monsieur-x": 1,
       "philippe": 0.5,
@@ -1178,7 +1178,7 @@
       "melenchon": 0,
       "roussel": 0
      },
-     "budgetNote": "Net estimé +2,5 Md€/an : participation modique +3 à 6 Md€, moins ~1,5 Md€ d'IA médicale et de lutte contre les déserts médicaux."
+     "budgetNote": "Net estimé +2,5 Md€/an : participation modique +3 à 6 Md€, moins ~1,5 Md€ d'outils technologiques d'aide aux médecins et de lutte contre les déserts médicaux."
     }
    ],
    "positions": {
@@ -1191,7 +1191,7 @@
     "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "roussel": "100 % des soins prescrits, suppression franchises et dépassements.",
     "lisnard": "Pas de 100 % Sécu : assurance maladie mise en concurrence (panier de soins garanti, libre choix de l'assureur, couverture dès le premier euro possible), suppression des ARS, maisons de santé par canton, accès direct remboursé aux paramédicaux (2026).",
-    "monsieur-x": "Médecine modernisée avec l'IA, plus de médecins en milieu rural, protection maximale des malades reconnus et des personnes handicapées, participation modique des revenus décents aux rendez-vous, médicaments et hospitalisations pour renflouer la Sécu."
+    "monsieur-x": "Médecine modernisée grâce aux évolutions technologiques et à des outils d'aide aux médecins, plus de médecins en milieu rural, protection maximale des malades reconnus et des personnes handicapées, participation modique des revenus décents aux rendez-vous, médicaments et hospitalisations pour renflouer la Sécu."
    },
    "block": 1,
    "budget": "La santé coûte environ 330 Md€ par an au total, dont l'essentiel via l'assurance maladie. Rembourser 100 % des soins prescrits ne créerait pas de soins nouveaux : cela transférerait à la Sécu ce que paient aujourd'hui les mutuelles et les patients, soit plusieurs dizaines de milliards à financer par des cotisations ou des impôts. Réorganiser l'hôpital et les soins de proximité demande des investissements, avec des économies espérées mais incertaines. Les arrêts maladie, eux, coûtent de l'ordre de 15 à 17 Md€ d'indemnités par an : c'est là que les jours de carence cherchent des économies."
@@ -1378,7 +1378,7 @@
      "budgetNote": "Économie visée de 5 à 7 Md€/an si la contribution nette était plafonnée à 5 Md€, mais cela suppose l'accord des autres pays et moins de retours pour la France."
     },
     {
-     "label": "Souveraineté européenne : défense, IA, énergie, finance",
+     "label": "Souveraineté européenne : défense, technologies, énergie, finance",
      "scores": {
       "philippe": 1,
       "attal": 0.5,
@@ -1401,10 +1401,10 @@
     "zemmour": "Europe des nations, supprimer la Commission (2024).",
     "roussel": "Refus d'une Europe fédérale.",
     "lisnard": "Réformer l'UE sans la quitter : compétences recentrées, primauté du droit national en matière migratoire, dérogation asile à la danoise, référendum d'arbitrage ; « souveraineté européenne » qualifiée d'oxymore (2026).",
-    "monsieur-x": "Europe active, notamment pour défendre l'Ukraine ; souveraineté européenne sur la défense et l'IA."
+    "monsieur-x": "Europe active, notamment pour défendre l'Ukraine ; souveraineté européenne sur la défense et les technologies."
    },
    "block": 1,
-   "budget": "La France verse environ 25 à 28 Md€ par an au budget européen et en récupère une bonne partie (agriculture, régions, recherche) : sa contribution nette est de l'ordre de 10 à 12 Md€ par an, soit environ 2 % du budget de l'État. Plafonner cette contribution nette à 5 Md€ économiserait donc 5 à 7 Md€, si les partenaires acceptaient, ce qui est loin d'être acquis. À l'inverse, financer ensemble défense, IA ou énergie demande de nouveaux fonds européens : un fonds de 500 Md€ à l'échelle de l'UE représenterait, pour la France, de l'ordre de 80 Md€ étalés sur plusieurs années."
+   "budget": "La France verse environ 25 à 28 Md€ par an au budget européen et en récupère une bonne partie (agriculture, régions, recherche) : sa contribution nette est de l'ordre de 10 à 12 Md€ par an, soit environ 2 % du budget de l'État. Plafonner cette contribution nette à 5 Md€ économiserait donc 5 à 7 Md€, si les partenaires acceptaient, ce qui est loin d'être acquis. À l'inverse, financer ensemble défense, technologies ou énergie demande de nouveaux fonds européens : un fonds de 500 Md€ à l'échelle de l'UE représenterait, pour la France, de l'ordre de 80 Md€ étalés sur plusieurs années."
   },
   {
    "id": "ukraine",
@@ -1815,7 +1815,7 @@
      "budgetNote": "Recettes nouvelles annoncées de 80 à 106 Md€/an et investissements de dizaines de Md€ : tout repose sur le rendement réel des impôts créés et sur la croissance espérée."
     },
     {
-     "label": "Mix : économies par l'IA et la simplification + recettes ciblées sur les plus riches",
+     "label": "Mix : économies grâce aux évolutions technologiques et à la simplification + recettes ciblées sur les plus riches",
      "scores": {
       "monsieur-x": 1,
       "attal": 0.5,
@@ -1841,7 +1841,7 @@
     "zemmour": "280 Md€ d'économies/an dès 2032, 800 000 emplois publics non renouvelés.",
     "roussel": "80 Md€ de recettes supplémentaires par an.",
     "lisnard": "200 Md€ d'économies, dont 80 Md€ la première année, dépense publique sous 50 % du PIB en dix ans (2026).",
-    "monsieur-x": "Programme chiffré mesure par mesure, solde estimé ~-2,9 Md€ : grosses économies par l'IA et la simplification, recettes ISF et très gros héritages."
+    "monsieur-x": "Programme chiffré mesure par mesure, solde estimé ~-2,9 Md€ : grosses économies grâce aux évolutions technologiques et à la simplification, recettes ISF et très gros héritages."
    },
    "block": 1,
    "budget": "L'État dépense environ 600 Md€ par an, l'ensemble des dépenses publiques environ 1 700 Md€, et les seuls intérêts de la dette coûtent de l'ordre de 60 Md€ par an. Les économies annoncées, 140 à 280 Md€, représentent donc un quart à près de la moitié du budget de l'État : ce sont des objectifs à horizon 2032, qui supposent de toucher aux retraites (~380 Md€), à la santé (~330 Md€) ou aux effectifs publics. À l'inverse, lever 80 à 106 Md€ de recettes nouvelles et investir massivement suppose que ces impôts rapportent vraiment ce qui est annoncé. Dans les deux cas, les hypothèses de croissance font une grande partie du résultat promis."
@@ -1880,7 +1880,7 @@
      "budgetNote": "Recruter dans la santé, l'école et la police : coût estimé d'environ 5 Md€ par an pour 100 000 recrutements, hors équipements et locaux."
     },
     {
-     "label": "Réduire les postes remplaçables par l'IA, simplifier les procédures, réaffecter au terrain",
+     "label": "Réduire les postes rendus inutiles grâce aux évolutions technologiques, simplifier les procédures, réaffecter au terrain",
      "scores": {
       "monsieur-x": 1,
       "lisnard": 1,
@@ -1893,7 +1893,7 @@
       "melenchon": 0,
       "roussel": 0
      },
-     "budgetNote": "Économie nette estimée ~8 Md€/an à terme (300 000 postes non remplacés sur un quinquennat, moins l'investissement IA)."
+     "budgetNote": "Économie nette estimée ~8 Md€/an à terme (300 000 postes non remplacés sur un quinquennat, moins l'investissement dans la modernisation)."
     }
    ],
    "positions": {
@@ -1906,7 +1906,7 @@
     "zemmour": "800 000 emplois publics non renouvelés.",
     "roussel": "100 000 personnels de santé, 90 000 enseignants, 60 000 policiers/gendarmes/douaniers.",
     "lisnard": "400 000 à 450 000 postes publics en moins en net, non-remplacements surtout administratifs, agents réaffectés au terrain (10/12/2026).",
-    "monsieur-x": "Grosse réduction des fonctionnaires remplaçables par l'IA, simplification de toutes les procédures administratives, économies progressives (~+8 Md€/an à terme)."
+    "monsieur-x": "Grosse réduction des postes rendus inutiles grâce aux évolutions technologiques, simplification de toutes les procédures administratives, économies progressives (~+8 Md€/an à terme)."
    },
    "block": 1,
    "budget": "Estimation : un poste public coûte en moyenne de l'ordre de 45 000 à 60 000 € par an charges comprises, donc 100 000 postes en moins représentent environ 5 Md€ d'économies par an une fois l'objectif atteint, soit un peu moins de 1 % du budget de l'État (~600 Md€). Les programmes annonçant 250 000 à 800 000 suppressions viseraient donc, à terme, de l'ordre de 10 à plus de 30 Md€ par an, mais très progressivement, au rythme des départs à la retraite. À l'inverse, recruter 100 000 agents de terrain coûterait aussi environ 5 Md€ par an, hors bâtiments et matériel. Limite : tout dépend des métiers touchés, des primes, et du fait qu'on remplace ou non par des prestataires privés."
@@ -2165,11 +2165,11 @@
   },
   {
    "id": "ia",
-   "theme": "Intelligence artificielle",
-   "question": "Que faire face à l'IA et aux robots ?",
+   "theme": "Évolutions technologiques",
+   "question": "Que faire face aux évolutions technologiques et à l'automatisation ?",
    "options": [
     {
-     "label": "Taxer IA / robots pour financer la protection sociale",
+     "label": "Taxer l'automatisation pour financer la protection sociale",
      "scores": {
       "glucksmann": 1,
       "melenchon": 0,
@@ -2178,10 +2178,10 @@
       "lisnard": 0,
       "monsieur-x": 0
      },
-     "budgetNote": "Taxer IA et robots : recettes estimées de quasi zéro à quelques Md€ par an au départ, très difficiles à chiffrer car l'assiette de la taxe reste à inventer."
+     "budgetNote": "Taxer l'automatisation : recettes estimées de quasi zéro à quelques Md€ par an au départ, très difficiles à chiffrer car l'assiette de la taxe reste à inventer."
     },
     {
-     "label": "Investir massivement, IA européenne souveraine",
+     "label": "Investir massivement dans les technologies européennes",
      "scores": {
       "philippe": 1,
       "attal": 1,
@@ -2191,7 +2191,7 @@
       "lisnard": 1,
       "monsieur-x": 1
      },
-     "budgetNote": "Investir dans une IA européenne souveraine : coût estimé de 2 à 10 Md€ par an pour la France selon l'ambition, hors argent privé."
+     "budgetNote": "Investir dans les technologies européennes : coût estimé de 2 à 10 Md€ par an pour la France selon l'ambition, hors argent privé."
     },
     {
      "label": "Déréguler, compter d'abord sur le privé",
@@ -2207,7 +2207,7 @@
      "budgetNote": "Déréguler et compter sur le privé : quasi neutre directement pour le budget, mais sans recettes nouvelles ni investissement public."
     },
     {
-     "label": "L'IA partout dans les services publics : école, santé, administration, armée, investir",
+     "label": "Moderniser les services publics grâce aux évolutions technologiques, investir sans taxer l'automatisation",
      "scores": {
       "monsieur-x": 1,
       "philippe": 1,
@@ -2220,7 +2220,7 @@
       "melenchon": 0.5,
       "roussel": 0.5
      },
-     "budgetNote": "Investissement public de quelques Md€/an, avec économies attendues sur l'administration (~8 Md€/an à terme)."
+     "budgetNote": "Investissement public de quelques Md€/an dans la modernisation, avec économies attendues sur l'administration (~8 Md€/an à terme) ; à l'école, usage pédagogique de l'IA."
     }
    ],
    "positions": {
@@ -2233,10 +2233,10 @@
     "zemmour": "Déréguler massivement, robotique contre main-d'œuvre immigrée.",
     "roussel": "Numérique sous contrôle public, taxe IA spécifique non prononcée.",
     "lisnard": "Capacité française et européenne de production d'IA et de robots, amortissement accéléré de la robotique, simplification de la réglementation IA (nov.-déc. 2026) ; pas de taxe IA/robots.",
-    "monsieur-x": "L'IA partout : école, santé, administration, armée, voiture autonome. Investir, pas taxer les robots."
+    "monsieur-x": "Moderniser grâce aux évolutions technologiques, investir dans les filières d'avenir sans taxer l'automatisation ; à l'école, apprendre à utiliser l'IA intelligemment."
    },
    "block": 1,
-   "budget": "Estimation : taxer l'IA et les robots rapporterait un montant très incertain, car on ne sait pas encore quelle assiette taxer (robots, logiciels, profits), avec des recettes possibles de quasi zéro à quelques Md€ par an au départ. Investir massivement dans une IA européenne souveraine supposerait un effort public de l'ordre de 2 à 10 Md€ par an pour la France, soit jusqu'à environ 1,5 % du budget de l'État (~600 Md€), en plus des investissements privés. Déréguler ne coûte presque rien directement, mais renonce à des recettes et à un contrôle public. Limite : les retombées en emplois, productivité et impôts futurs sont impossibles à prévoir finement."
+   "budget": "Estimation : taxer l'automatisation rapporterait un montant très incertain, car on ne sait pas encore quelle assiette taxer (machines, logiciels, profits), avec des recettes possibles de quasi zéro à quelques Md€ par an au départ. Investir massivement dans les technologies européennes supposerait un effort public de l'ordre de 2 à 10 Md€ par an pour la France, soit jusqu'à environ 1,5 % du budget de l'État (~600 Md€), en plus des investissements privés. Déréguler ne coûte presque rien directement, mais renonce à des recettes et à un contrôle public. Limite : les retombées en emplois, productivité et impôts futurs sont impossibles à prévoir finement."
   },
   {
    "id": "vehicules-electriques",
@@ -2276,7 +2276,7 @@
      "budgetNote": "Revenir sur l'interdiction des thermiques en 2035 : quasi neutre à court terme pour le budget, avec des économies possibles sur les aides mais un coût climatique non chiffré ici."
     },
     {
-     "label": "Priorité à la voiture autonome et à la neutralité technologique, État volontariste",
+     "label": "Très gros effort sur la voiture électrique : aides, bornes, production française, État volontariste",
      "scores": {
       "monsieur-x": 1,
       "lisnard": 0.5,
@@ -2288,7 +2288,7 @@
       "glucksmann": 0,
       "roussel": 0
      },
-     "budgetNote": "~1 Md€/an d'infrastructure, réglementation et soutien à la filière autonome."
+     "budgetNote": "~1 Md€/an d'aides, bornes et soutien à la filière électrique. À terme, l'évolution des aides à la conduite et de l'autonomie des véhicules peut aussi réduire les accidents, donc des coûts de santé et d'assurance, économies possibles non comptées ici."
     }
    ],
    "positions": {
@@ -2304,7 +2304,7 @@
     "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    },
    "block": 1,
-   "budget": "Estimation : le leasing social a coûté de l'ordre de 650 millions d'euros pour environ 50 000 voitures, donc aider un million de petites voitures électriques représenterait environ 5 à 13 Md€ au total, étalés sur plusieurs années, soit 1 à 3 Md€ par an. Baisser la TVA des voitures électriques à 5,5 % coûterait de l'ordre de 1 à 3 Md€ par an de recettes perdues, selon le nombre de ventes. Revenir sur l'interdiction des thermiques neuves en 2035 ne coûterait presque rien directement et pourrait même réduire les aides, mais augmenterait les émissions. Limite : tout dépend du prix des voitures, du nombre d'acheteurs et des aides maintenues par ailleurs."
+   "budget": "Estimation : le leasing social a coûté de l'ordre de 650 millions d'euros pour environ 50 000 voitures, donc aider un million de petites voitures électriques représenterait environ 5 à 13 Md€ au total, étalés sur plusieurs années, soit 1 à 3 Md€ par an. Baisser la TVA des voitures électriques à 5,5 % coûterait de l'ordre de 1 à 3 Md€ par an de recettes perdues, selon le nombre de ventes. Revenir sur l'interdiction des thermiques neuves en 2035 ne coûterait presque rien directement et pourrait même réduire les aides, mais augmenterait les émissions. Limite : tout dépend du prix des voitures, du nombre d'acheteurs et des aides maintenues par ailleurs. À terme, l'évolution des aides à la conduite et de l'autonomie des véhicules peut aussi réduire le nombre d'accidents, donc des coûts de santé, d'incapacité et d'assurance : ces économies possibles, difficiles à chiffrer, ne sont pas comptées dans les montants ci-dessus."
   },
   {
    "id": "zfe",
@@ -2337,7 +2337,7 @@
      "budgetNote": "Maintenir les ZFE avec des aides : coût estimé de 0,5 à 2 Md€ par an pour aider les ménages à changer de véhicule."
     },
     {
-     "label": "Supprimer les ZFE, mais aider la transition : leasing social et voiture autonome",
+     "label": "Supprimer les ZFE, mais aider la transition : leasing social et voiture électrique",
      "scores": {
       "monsieur-x": 1,
       "lepen": 0.5,
@@ -2361,7 +2361,7 @@
     "zemmour": "Supprimer ZFE et restrictions de circulation.",
     "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "lisnard": "Supprimer les zones à faibles émissions par une loi dès l'arrivée au pouvoir (2026).",
-    "monsieur-x": "Pas de ZFE ; État très volontariste pour mettre en place les voitures autonomes."
+    "monsieur-x": "Pas de ZFE ; très gros effort de l'État sur la voiture électrique, aides et bornes de recharge."
    },
    "block": 1,
    "budget": "Estimation : les zones à faibles émissions (ZFE) elles-mêmes coûtent peu à l'État, surtout de la signalisation et des contrôles pour les collectivités, très loin de 1 % du budget de l'État (~600 Md€). Le vrai enjeu budgétaire, ce sont les aides pour changer de véhicule : les maintenir ou les renforcer coûterait de l'ordre de 0,5 à 2 Md€ par an. Supprimer les ZFE serait donc quasi neutre pour les finances publiques, mais renoncerait à des bénéfices de santé liés à un air plus propre, difficiles à convertir en euros. Limite : les effets sanitaires et sur la valeur des voitures concernées restent débattus."
@@ -2465,7 +2465,7 @@
      "budgetNote": "Souveraineté nationale d'abord : coût estimé jusqu'à environ 15 Md€ de plus par an si la défense passe de 2 % à 2,5 % du PIB."
     },
     {
-     "label": "Armée robotisée, forteresse défensive, budget augmenté sans forcément plus de militaires",
+     "label": "Systèmes défensifs modernes, forteresse défensive, budget augmenté sans forcément plus de militaires",
      "scores": {
       "monsieur-x": 1,
       "retailleau": 0.5,
@@ -2491,7 +2491,7 @@
     "zemmour": "Europe des nations, cessez-le-feu négocié.",
     "roussel": "Refus de l'économie de guerre et de l'alignement OTAN.",
     "lisnard": "Défense portée au-delà de 3 % du PIB, rester dans l'OTAN, refuser une armée européenne commune, moderniser la dissuasion nucléaire nationale (2025-2026).",
-    "monsieur-x": "Budget de l'armée augmenté, priorité aux robots et systèmes autonomes, forteresse défensive sans forcément plus de militaires (~-15 Md€/an)."
+    "monsieur-x": "Budget de l'armée augmenté, priorité aux systèmes défensifs modernes et aux technologies de défense, forteresse défensive sans forcément plus de militaires (~-15 Md€/an)."
    },
    "block": 1,
    "budget": "Estimation : le budget de la défense est de l'ordre de 50 à 60 Md€ par an, soit environ 2 % du PIB et près de 10 % du budget de l'État (~600 Md€). Un fonds européen commun de 500 Md€ au total représenterait, pour la France qui finance environ un sixième du budget européen, de l'ordre de 80 Md€ étalés sur plusieurs années, soit environ 8 Md€ par an sur dix ans. Porter l'effort national à 2,5 % du PIB coûterait environ 15 Md€ de plus par an. Limite : ces montants dépendent de la durée, des achats communs et de ce que les autres pays acceptent de financer."
@@ -3018,7 +3018,7 @@
     "zemmour": "Programme 2022 (position ancienne) : 1 000 médecins salariés par l'État pour les déserts médicaux ; opposé à la restriction de la liberté d'installation.",
     "roussel": "Conventionnement sélectif : en zone dense, un médecin ne s'installe que si un autre part à la retraite (programme 2022 repris en 2026) ; centres de santé publics avec médecins salariés.",
     "lisnard": "Liberté d'installation des médecins, incitation fiscale à s'installer en zones sous-dotées, conventionnement différencié selon les besoins locaux (programme 2026).",
-    "monsieur-x": "Promouvoir plus de médecins dans les milieux ruraux, incitations et modernisation IA de la médecine."
+    "monsieur-x": "Promouvoir plus de médecins dans les milieux ruraux, incitations et modernisation de la médecine grâce aux outils technologiques d'aide aux médecins."
    },
    "budget": "Estimation : réguler l'installation des médecins ne coûte presque rien à l'État, seulement de l'administration, très loin de 1 % du budget de l'État (~600 Md€), l'enjeu étant la répartition des médecins plutôt que l'argent. Des incitations renforcées, des médecins salariés dans les zones sous-dotées et des maisons de santé coûteraient de l'ordre de 0,5 à 2 Md€ par an. Former davantage de médecins coûte aussi, mais progressivement, de l'ordre de quelques centaines de millions d'euros par an, avec des effets seulement après une dizaine d'années d'études. Limite : aucune mesure ne crée de médecins du jour au lendemain, donc le coût par médecin réellement installé reste incertain."
   },
@@ -3769,7 +3769,7 @@
     "zemmour": "Rétablir des protections douanières, moratoire sur le libre-échange, remboursement intégral des aides si délocalisation (2022-2024).",
     "roussel": "Planifier la réindustrialisation, aides conditionnées à la relocalisation et à l'emploi en France (débat Medef, 27 août 2026).",
     "lisnard": "Contre les aides publiques aux entreprises et contre la planification ; baisser les impôts de production de 40 Md€ (2026).",
-    "monsieur-x": "État volontariste sur les filières d'avenir : voiture autonome, IA, robots."
+    "monsieur-x": "État volontariste sur les filières d'avenir : voiture électrique, technologies et industrie française."
    },
    "budget": "Repère : les aides aux entreprises et les impôts de production se comptent chacun en dizaines de milliards d'euros par an, donc de petits pourcentages font vite de grosses sommes face au budget de l'État d'environ 600 Md€. Un fonds d'investissement industriel annoncé à plusieurs dizaines de milliards sur un quinquennat représente en général quelques milliards par an, pas des dizaines chaque année. Baisser fortement les impôts de production coûterait aussi des dizaines de milliards si la baisse est large, même en supprimant des aides en échange. Les retombées en emploi, impôts et cotisations existent mais sont lentes et très incertaines : il ne faut pas les compter comme un remboursement garanti."
   },
@@ -4611,7 +4611,7 @@
     "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "roussel": "Remplacer l'AAH par un revenu « digne » au niveau du SMIC revalorisé, statut de salarié plein et entier en ESAT, sanctions renforcées sous le quota d'emploi de 6 % (cahier Handicap du PCF, lu 12 nov. 2026).",
     "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
-    "monsieur-x": "Protection maximale des personnes handicapées et en difficulté, simplification administrative par l'IA."
+    "monsieur-x": "Protection maximale des personnes handicapées et en difficulté, simplification administrative grâce aux évolutions technologiques."
    },
    "budget": "Repère : l'allocation aux adultes handicapés (AAH) concerne de l'ordre de 1,3 million de bénéficiaires et coûte environ 13 à 14 Md€ par an à l'État. La porter au niveau du SMIC net, soit quelques centaines d'euros de plus par mois et par personne, coûterait donc de l'ordre de 4 à 7 Md€ supplémentaires par an, avant interactions avec les autres aides. Rendre 100 % des logements neufs accessibles coûte surtout aux constructeurs et acheteurs, avec un surcoût de construction répercuté dans les prix plutôt qu'une grosse dépense d'État. Simplifier les MDPH et garantir les délais coûte beaucoup moins cher, en dizaines de millions de personnel et d'organisation."
   },
@@ -4742,7 +4742,7 @@
     "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "roussel": "Expérimentation de vidéosurveillance algorithmique strictement limitée dans le temps, en aucun cas pérennisée (amendement cosigné, 16 mars 2023).",
     "lisnard": "Moderniser vidéoprotection et IA de prévention ; déploiement expérimental à Cannes de caméras IA identifiant des situations à risque, sans mention de reconnaissance faciale (programme 2026 ; mairie de Cannes, avr. 2024).",
-    "monsieur-x": "IA et sécurité au service de l'État, y compris vote par Internet sécurisé."
+    "monsieur-x": "Outils technologiques et sécurité au service de l'État, y compris vote par Internet sécurisé."
    },
    "budget": "Repère : la vidéoprotection est surtout payée par les communes, avec des aides de l'État ; généraliser les caméras et l'analyse par intelligence artificielle représenterait un investissement de centaines de millions à 1 ou 2 Md€ étalé sur plusieurs années, plus la maintenance et les opérateurs. Une reconnaissance faciale ciblée coûte beaucoup moins cher en matériel, l'essentiel étant le cadre légal, les contrôles et quelques équipements. Interdire la reconnaissance faciale de masse est quasi neutre budgétairement, voire évite des dépenses futures. L'efficacité réelle sur la délinquance reste discutée, donc le rapport coût-bénéfice est difficile à établir."
   },
@@ -4808,7 +4808,7 @@
     "zemmour": "Quitter le commandement intégré de l'OTAN, refuser armée européenne et tout partage de la dissuasion (programme 2022 ; européennes 2024).",
     "roussel": "Sortir du commandement intégré de l'OTAN, première étape vers la dissolution de l'alliance ; ratifier le Traité d'interdiction des armes nucléaires (PCF, 2025).",
     "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
-    "monsieur-x": "Défense renforcée et robotisée, Ukraine défendue au niveau européen."
+    "monsieur-x": "Défense renforcée, systèmes défensifs modernes, Ukraine défendue au niveau européen."
    },
    "budget": "Repère : la dissuasion nucléaire coûte de l'ordre de 6 à 7 Md€ par an, dans un budget de défense d'environ 60 Md€, soit environ 1 % du budget de l'État pour la seule dissuasion. Sortir du commandement intégré de l'OTAN, ou même de l'OTAN, ne rapporte pas d'économie directe importante : la France paie surtout ses propres forces, et devrait éventuellement compenser seule certaines capacités. Étendre la dissuasion aux partenaires européens coûterait peu si ce sont les mêmes armes et avions, mais davantage si on ajoute des forces, des bases ou des garanties nouvelles. Les partenaires pourraient aussi contribuer financièrement, ce qui rend le solde très incertain."
   },
