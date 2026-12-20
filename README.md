@@ -53,3 +53,8 @@ Portraits téléchargés depuis **Wikimedia Commons** (pas de hotlink, pas de ph
 
 - Mélenchon : Thomas Bresson, CC BY 4.0 · Le Pen : Vox España, CC0 1.0 · Glucksmann : Harald Krichel, CC BY-SA 4.0 · Philippe : Ksiamon, CC BY-SA 4.0 · Attal : Ismail Aissoub, CC BY 4.0 · Retailleau : Anthony Montardy, CC BY 4.0 · Zemmour : Anh De France, CC0 1.0 · Roussel : Zouhaïr NAKARA, CC BY-SA 4.0 · Lisnard : Grégor Sauvagère, CC BY-SA 4.0.
 - Monsieur X / Nicolas Comte : portrait 527×800 en costume et lunettes, généré à partir d'une photo fournie par lui-même, utilisée avec son accord.
+
+
+## Ordre des réponses
+
+L’ordre d’affichage des réponses est mélangé aléatoirement à chaque partie solo et à chaque partie famille. En famille, tous les joueurs voient le même ordre, stable pendant la question. Le scoring, le rédhibitoire et les notes budget restent attachés à la réponse choisie.

@@ -91,6 +91,8 @@ function resultBundle(answers,final){
   if(final)out.reveal={...REVEAL,winnerIsX:!!winner&&winner.candidate===REVEAL.candidate};
   return out;
 }
+function shuffledIndexes(n){const a=Array.from({length:n},(_,i)=>i);for(let i=a.length-1;i>0;i--){const j=crypto.randomInt(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
+function makeOptionOrders(){return ORDER.map(q=>shuffledIndexes(q.options.length))}
 function publicGame(g,meId){
   const me=g.players.get(meId);
   const bundle=p=>{const fin=g.phase==='finished';const b=resultBundle(p.answers,fin);return {name:p.name,orientation:b.orientation,redLines:b.redLines,allEliminated:b.allEliminated,winner:b.winner,reveal:b.reveal||null,
@@ -98,7 +100,7 @@ function publicGame(g,meId){
   const stagePhases=['midpoint','blockResult','midpoint2'];
   return {code:g.code,phase:g.phase,index:g.index,total:ORDER.length,baseTotal:BASE_SIZE,sessionSize:SESSION_SIZE,
     session:sessionOfIndex(Math.min(g.index,ORDER.length-1)),block:g.index<BASE_SIZE?1:2,
-    question:g.phase==='question'?publicQuestion(ORDER[g.index]):null,
+    question:g.phase==='question'?publicQuestion(ORDER[g.index],g.optionOrders&&g.optionOrders[g.index]):null,
     players:[...g.players.values()].map(p=>({id:p.id,name:p.name,isHost:p.id===g.hostId,answered:Object.keys(p.answers).length,done:p.done})),
     me:me?{id:me.id,name:me.name,isHost:me.id===g.hostId,answers:me.answers,done:me.done}:null,
     midpoint:stagePhases.includes(g.phase)?[...g.players.values()].map(bundle):null,
@@ -106,7 +108,7 @@ function publicGame(g,meId){
     results:(g.phase==='finished'||g.phase==='blockResult')?[...g.players.values()].map(bundle):null,
     myResult:((g.phase==='finished'||g.phase==='blockResult')&&me)?bundle(me):null};
 }
-function publicQuestion(q){return {id:q.id,theme:q.theme,question:q.question,block:blockOf(q),budget:q.budget||null,options:q.options.map(o=>({label:o.label,budgetNote:o.budgetNote||null}))}}
+function publicQuestion(q,order){const indexes=order||shuffledIndexes(q.options.length);return {id:q.id,theme:q.theme,question:q.question,block:blockOf(q),budget:q.budget||null,options:indexes.map(i=>({value:i,label:q.options[i].label,budgetNote:q.options[i].budgetNote||null}))}}
 const server=http.createServer(async(req,res)=>{
   const url=new URL(req.url,'http://x');
   try{
@@ -120,7 +122,7 @@ const server=http.createServer(async(req,res)=>{
     if(url.pathname==='/api/data')return json(res,200,{candidates:DATA.candidates,questions:ORDER.map((q,i)=>({...publicQuestion(q),session:sessionOfIndex(i)})),sessionSize:SESSION_SIZE,baseTotal:BASE_SIZE,total:ORDER.length,disclaimer:DATA.disclaimer,updated:DATA.updated});
     if(url.pathname==='/api/score'&&req.method==='POST'){const b=await body(req);return json(res,200,resultBundle(b.answers||{},!!b.final))}
     if(url.pathname==='/api/create'&&req.method==='POST'){const b=await body(req);const code=code4();const pid=id(),token=id();
-      const g={code,hostId:pid,phase:'lobby',index:0,players:new Map([[pid,{id:pid,token,name:cleanName(b.name),answers:{},done:false}]])};games.set(code,g);
+      const g={code,hostId:pid,phase:'lobby',index:0,optionOrders:makeOptionOrders(),players:new Map([[pid,{id:pid,token,name:cleanName(b.name),answers:{},done:false}]])};games.set(code,g);
       return json(res,200,{code,playerId:pid,token,state:publicGame(g,pid)})}
     if(url.pathname==='/api/join'&&req.method==='POST'){const b=await body(req);const g=games.get(String(b.code||'').toUpperCase());
       if(!g)return json(res,404,{error:'Partie introuvable, demande un nouveau lien à l’hôte'});
@@ -163,7 +165,7 @@ const server=http.createServer(async(req,res)=>{
         g.phase='finished';for(const pl of g.players.values())pl.done=true;
         return json(res,200,{state:publicGame(g,pid)})}
       if(url.pathname==='/api/game/reset'){if(pid!==g.hostId)return json(res,403,{error:'Seul l’hôte peut relancer'});
-        g.phase='lobby';g.index=0;for(const pl of g.players.values()){pl.answers={};pl.done=false}
+        g.phase='lobby';g.index=0;g.optionOrders=makeOptionOrders();for(const pl of g.players.values()){pl.answers={};pl.done=false}
         return json(res,200,{state:publicGame(g,pid)})}
       if(url.pathname==='/api/game/detail'){return json(res,200,resultBundle(p.answers,g.phase==='finished'))}
     }
@@ -171,4 +173,4 @@ const server=http.createServer(async(req,res)=>{
   }catch(e){console.error(e);json(res,500,{error:'Erreur serveur'})}
 });
 if(require.main===module)server.listen(PORT,()=>console.log('Pour qui tu vas voter ? sur le port',PORT));
-module.exports={server,scoreAnswers,resultBundle,orientation,sanitizeAnswers,blockOf,DATA,ORDER,SESSION_SIZE,BASE_SIZE,EXTENSION_SIZE};
+module.exports={server,scoreAnswers,resultBundle,orientation,sanitizeAnswers,blockOf,shuffledIndexes,publicQuestion,DATA,ORDER,SESSION_SIZE,BASE_SIZE,EXTENSION_SIZE};
