@@ -41,6 +41,7 @@ button.validate:disabled{background:#9aa3b8;cursor:not-allowed}
 <script>
 let DATA=null,mode=null,answers={},idx=0,session=JSON.parse(localStorage.getItem('pqv')||'null'),poll=null,selectedOption=null,choiceMode='normal',lastQid=null,currentState=null,draftQid=null;
 const app=document.getElementById('app');
+function scrollTop(){requestAnimationFrame(()=>{window.scrollTo({top:0,left:0,behavior:'auto'});document.documentElement.scrollTop=0;document.body.scrollTop=0})}
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function avatarHtml(r,revealed){if(r.mystery&&!revealed)return '<span class="avatar-x" title="Candidat mystère">?</span>';
  return r.photo?`<img class="avatar" src="/${esc(r.photo)}" alt="${esc(r.name)}" loading="lazy">`:''}
@@ -62,7 +63,7 @@ async function init(){DATA=await api('/api/data');const code=new URLSearchParams
  if(code){invite(code.toUpperCase())}else home()}
 function soloSaved(){try{return JSON.parse(localStorage.getItem('pqv-solo')||'null')}catch{return null}}
 function saveSolo(){localStorage.setItem('pqv-solo',JSON.stringify({answers,idx,draft:{qid:draftQid,selectedOption,choiceMode}}))}
-function home(){clearInterval(poll);const sv=soloSaved();
+function home(){clearInterval(poll);const sv=soloSaved();scrollTop();
  app.innerHTML=`<h2>À toi de jouer</h2>
  <p>Parcours en <b>36 questions</b> (2 sessions de 18, orientation provisoire à mi-parcours), <b>interruption et résultat au bout des 36, avec révélation de Monsieur X</b>, puis si tu veux affiner : <b>36 questions supplémentaires</b> (72 au total). Chaque question a un panneau dépliable <b>💶 Budget</b> : coût estimé de chaque réponse, qui paie, hypothèses. Chaque réponse donne 1 point aux candidats dont la position publique correspond, 0,5 si elle est proche, 0 si elle est contraire.</p>
  <p>À chaque question, choisis ta réponse, puis <b>un seul des trois boutons</b> : <b>Normal</b>, <b>⭐ Très important</b> (points doublés) ou <b>🚫 Rédhibitoire</b> (<b>un seul sujet par bloc de 36 questions</b> ; un candidat contraire à ta réponse est <b>éliminé</b>). Rien n'est envoyé avant de toucher <b>✅ Valider ma réponse</b>. Choisir 🚫 sur une autre question du même bloc transfère ton unique rédhibitoire.</p>
@@ -76,13 +77,13 @@ function home(){clearInterval(poll);const sv=soloSaved();
  <p class="small">Candidats :<br>${DATA.candidates.map(c=>`<span class="cand">${avatarHtml(c,false)}${esc(c.name)}${c.mystery?' — '+esc(c.party):''}</span>`).join('')}<br>Positions relevées : ${esc(DATA.updated)}. Monsieur X, le candidat providentiel, sera révélé dès le résultat des 36 premières questions…</p>`}
 function invite(code){app.innerHTML=`<h2>🎉 Tu es invité à jouer !</h2><p>Partie <b>${esc(code)}</b> — rejoindre seulement, pas de création depuis ce lien. 36 questions (2 sessions de 18), interruption et résultat avec révélation de Monsieur X, puis 36 questions supplémentaires si l'hôte lance l'extension.</p>
  <input id="name" placeholder="Ton prénom"><button onclick="join('${code}')">▶️ Rejoindre la partie</button>`}
-function solo(){mode='solo';answers={};idx=0;draftQid=null;saveSolo();question()}
+function solo(){mode='solo';answers={};idx=0;draftQid=null;saveSolo();question(true)}
 function resumeSolo(){const sv=soloSaved();mode='solo';answers=sv.answers||{};idx=Math.min(sv.idx||0,DATA.total-1);draftQid=null;if(sv.draft&&DATA.questions[idx]&&sv.draft.qid===DATA.questions[idx].id){draftQid=sv.draft.qid;selectedOption=sv.draft.selectedOption;choiceMode=sv.draft.choiceMode||'normal'}
  const n=Object.keys(answers).length;
  if(idx===18&&n>=18&&!answers[DATA.questions[18].id])midpointSolo(1);
  else if(idx===36&&n>=36&&!answers[DATA.questions[36].id])showResults(answers,36);
  else if(idx===54&&n>=54&&!answers[DATA.questions[54].id])midpointSolo(2);
- else question()}
+ else question(true)}
 function redUsedElsewhere(q,ans){return DATA.questions.find(x=>x.block===q.block&&x.id!==q.id&&ans[x.id]&&ans[x.id].redhibitory)}
 function modeControls(q,ans,rerender){
  const used=redUsedElsewhere(q,ans);
@@ -106,15 +107,15 @@ function initDraft(q,mine){
 }
 function budgetHtml(q){if(!q.budget)return '';return `<details class="budgetbox"><summary>💶 Budget : combien ça coûte, qui paie ?</summary><p>${esc(q.budget)}</p>${q.options.map(o=>o.budgetNote?`<p><b>${esc(o.label)}</b><br><span class="small">${esc(o.budgetNote)}</span></p>`:'').join('')}<p class="small">Ordres de grandeur estimés, fourchettes et hypothèses indiquées ; budget de l'État ~600 Md€/an. Les chiffrages divergent selon les sources : ce panneau aide à décider, il ne tranche pas.</p></details>`}
 function budgetSheetHtml(r){const b=r.budgetSheet;if(!b)return '';return `<details class="budgetbox"><summary>💶 Fiche budget de ${esc(r.name)} : dépenses, recettes, solde</summary><p><b>Dépenses des mesures :</b> ${esc(b.depenses)}</p><p><b>Recettes / économies annoncées (reprendre l'argent sur quoi) :</b> ${esc(b.recettes)}</p><p><b>Solde estimé :</b> ${esc(b.solde)}</p><p><b>Trou non financé :</b> ${esc(b.trou)}</p><p class="small">Sources : ${esc(b.sources)} À comparer : Monsieur X, le candidat providentiel, solde estimé ~-2,9 Md€/an, quasiment équilibré.</p></details>`}
-function question(){const q=DATA.questions[idx];const mine=answers[q.id];initDraft(q,mine);
+function question(scroll){const q=DATA.questions[idx];const mine=answers[q.id];initDraft(q,mine);
  app.innerHTML=`<div class="theme">${q.block===1?'Bloc de base':'Extension'} · session ${q.session}/4 · ${esc(q.theme)} · question ${idx+1}/${DATA.total}</div><h2>${esc(q.question)}</h2>
  ${budgetHtml(q)}
  <h3>1. Choisis ta réponse</h3>
  ${q.options.map(o=>`<button type="button" class="${selectedOption===o.value?'sel':'alt'}" aria-pressed="${selectedOption===o.value}" onclick="selectedOption=${o.value};saveSolo();question()">${esc(o.label)}</button>`).join('')}
  ${modeControls(q,answers,'saveSolo();question()')}
  ${validateButton('answerSolo()')}
- ${idx>0?'<button class="alt" onclick="idx--;draftQid=null;saveSolo();question()">⬅️ Question précédente (modifiable avant la fin du bloc)</button>':''}
- <button class="alt" onclick="saveSolo();home()">⏸️ Pause, reprendre plus tard sur cet appareil</button>`}
+ ${idx>0?'<button class="alt" onclick="idx--;draftQid=null;saveSolo();question(true)">⬅️ Question précédente (modifiable avant la fin du bloc)</button>':''}
+ <button class="alt" onclick="saveSolo();home()">⏸️ Pause, reprendre plus tard sur cet appareil</button>`;if(scroll)scrollTop()}
 function answerSolo(){if(selectedOption===null)return;const q=DATA.questions[idx];const red=choiceMode==='redhibitory';
  if(red)DATA.questions.forEach(x=>{if(x.block===q.block&&x.id!==q.id&&answers[x.id])answers[x.id].redhibitory=false}); // transfert de l'unique rédhibitoire du bloc
  answers[q.id]={option:selectedOption,important:choiceMode==='important',redhibitory:red};
@@ -122,7 +123,7 @@ function answerSolo(){if(selectedOption===null)return;const q=DATA.questions[idx
  if(idx===17){idx=18;saveSolo();midpointSolo(1)}
  else if(idx===35){idx=36;saveSolo();showResults(answers,36)}
  else if(idx===53){idx=54;saveSolo();midpointSolo(2)}
- else if(idx<DATA.total-1){idx++;saveSolo();question()}
+ else if(idx<DATA.total-1){idx++;saveSolo();question(true)}
  else{localStorage.removeItem('pqv-solo');showResults(answers,72)}}
 function redSummaryHtml(list){return list&&list.length?`<div class="redbox"><h3>🚫 Vos lignes rouges (${list.length})</h3>${list.map(r=>`<p><b>${esc(r.theme)}</b> — ${esc(r.question)}<br>Votre réponse : « ${esc(r.choice)} »</p>`).join('')}</div>`:'<p class="small">Aucune ligne rouge 🚫 dans vos réponses.</p>'}
 function rankingHtml(b,full){const alive=b.ranking.filter(r=>!r.eliminated),elim=b.ranking.filter(r=>r.eliminated);
@@ -143,29 +144,29 @@ async function midpointSolo(block){const end=block===1?18:54;const first={};DATA
  <h3>Top 3 provisoire</h3>${b.ranking.filter(r=>!r.eliminated).slice(0,3).map((r,i)=>`<div class="row"><span>${avatarHtml(r,!!b.reveal)}${i+1}. ${esc(r.name)}</span><b>${r.percent} %</b></div><div class="bar"><i style="width:${r.percent}%"></i></div>`).join('')||'<p>Tous éliminés pour le moment.</p>'}
  ${redSummaryHtml(b.redLines)}
  ${b.eliminated.length?`<h3>🚫 Déjà éliminés</h3>${b.eliminated.map(e=>`<div class="elim"><b>${esc(e.name)}</b>${e.reasons.map(x=>`<p>🚫 ${esc(x)}</p>`).join('')}</div>`).join('')}`:''}
- <button onclick="idx=${end};question()">▶️ Continuer, session ${block===1?2:4} (18 questions)</button>
- <button class="alt" onclick="saveSolo();home()">⏸️ Pause, reprendre plus tard sur cet appareil</button>`}
+ <button onclick="idx=${end};question(true)">▶️ Continuer, session ${block===1?2:4} (18 questions)</button>
+ <button class="alt" onclick="saveSolo();home()">⏸️ Pause, reprendre plus tard sur cet appareil</button>`;scrollTop()}
 async function showResults(ans,stage,final){const fin=final||stage===72;const b=await api('/api/score',{answers:ans,final:true});
  app.innerHTML=winnerOverlay(b)+`<h2>${fin?'🏆 Ton classement final':stage===36?'🏆 Ton résultat au bout des 36 premières questions':'🏆 Ton classement final, 72 questions'}</h2>
  <p>Orientation : <b>${esc(b.orientation.label)}</b></p>${revealHtml(b)}${redSummaryHtml(b.redLines)}${rankingHtml(b,true)}
  ${stage===36&&!fin?`<p>⏸️ Interruption au bout des 36 questions : Monsieur X est révélé. Tu peux t’arrêter là, ou continuer pour affiner avec 36 questions supplémentaires. Le bouton 🚫 rédhibitoire réapparaît : tu auras droit à un nouveau sujet rédhibitoire sur l’extension, en plus de celui du premier bloc.</p>
- <button onclick="idx=36;saveSolo();question()">▶️ Continuer, affiner avec 36 questions supplémentaires</button>
+ <button onclick="idx=36;saveSolo();question(true)">▶️ Continuer, affiner avec 36 questions supplémentaires</button>
  <button class="alt" onclick="localStorage.removeItem('pqv-solo');showResults(answers,36,true)">🏁 Terminer ici, garder ce résultat</button>`
- :'<button onclick="home()">🔄 Rejouer</button>'}`}
+ :'<button onclick="home()">🔄 Rejouer</button>'}`;scrollTop()}
 async function create(){try{const name=document.getElementById('name').value;const r=await api('/api/create',{name});
  session={code:r.code,playerId:r.playerId,token:r.token};localStorage.setItem('pqv',JSON.stringify(session));mode='multi';renderState(r.state);startPoll()}catch(e){alert(e.message)}}
 async function join(code){try{code=code||document.getElementById('code').value.toUpperCase();const name=document.getElementById('name').value;
  const r=await api('/api/join',{code,name});session={code:r.code,playerId:r.playerId,token:r.token};localStorage.setItem('pqv',JSON.stringify(session));mode='multi';renderState(r.state);startPoll()}catch(e){alert(e.message)}}
 function startPoll(){clearInterval(poll);poll=setInterval(async()=>{try{const r=await api(`/api/game/state?code=${session.code}&playerId=${session.playerId}&token=${session.token}`);renderState(r.state)}catch{}},2000)}
 async function act(path,extra){try{const r=await api(path,Object.assign({},session,extra||{}));renderState(r.state)}catch(e){alert(e.message)}}
-let lastRender='';
+let lastRender='',lastView='';
 function familyBundleHtml(r,topOnly){const alive=r.ranking.filter(x=>!x.eliminated),elim=r.ranking.filter(x=>x.eliminated);
  return `<h3>${esc(r.name)} — orientation ${esc(r.orientation.label)}</h3>${redSummaryHtml(r.redLines)}
  ${(topOnly?alive.slice(0,3):alive).map((x,i)=>`<div class="row"><span>${avatarHtml(x,!!r.reveal)}${i+1}. ${esc(x.name)}</span><b>${x.percent} %</b></div><div class="bar"><i style="width:${x.percent}%"></i></div>`).join('')}
  ${elim.length?`<h4>🚫 Éliminés par ses lignes rouges</h4>${elim.map(x=>`<div class="elim"><b>${avatarHtml(x,!!r.reveal)}${esc(x.name)}</b> (${x.percent} %)${(x.reasons||[]).map(t=>`<p>🚫 ${esc(t)}</p>`).join('')}</div>`).join('')}`:''}
  ${r.allEliminated?'<p class="warn">⚠️ Tous ses candidats sont éliminés par ses lignes rouges.</p>':''}`}
 function renderState(s,force){currentState=s;if(s.phase!=='question')draftQid=null;const key=JSON.stringify([s.phase,s.index,s.players,s.me&&s.me.answers]);
- if(!force&&key===lastRender)return;lastRender=key;
+ if(!force&&key===lastRender)return;lastRender=key;const view=s.phase+':'+s.index;const viewChanged=view!==lastView;lastView=view;
  const link=location.origin+'/?code='+s.code;
  if(s.phase==='lobby'){app.innerHTML=`<h2>👨‍👩‍👧 Partie famille ${s.code}</h2>
   <p>36 questions (2 sessions de 18), interruption et résultat avec révélation de Monsieur X, puis extension facultative de 36 questions lancée par l’hôte. Un seul 🚫 rédhibitoire par bloc de 36, pour chacun.</p>
@@ -194,9 +195,9 @@ function renderState(s,force){currentState=s;if(s.phase!=='question')draftQid=nu
  else{app.innerHTML=winnerOverlay(s.myResult)+`<h2>🏆 Résultats de la famille</h2>`+revealHtml(s.myResult)+s.results.map(r=>familyBundleHtml(r,true)).join('')
   +`<button onclick="myDetail()">📖 Mon détail complet</button>`
   +(s.players.find(p=>p.isHost&&p.id===session.playerId)?'<button class="alt" onclick="act(\'/api/game/reset\')">🔄 Rejouer, même lien</button>':'')
-  +'<button class="alt" onclick="home()">Accueil</button>'}}
+  +'<button class="alt" onclick="home()">Accueil</button>'}if(viewChanged)scrollTop()}
 async function myDetail(){const b=await api('/api/game/detail',session);clearInterval(poll);
  app.innerHTML=`<h2>📖 Mon détail</h2><p>Orientation : <b>${esc(b.orientation.label)}</b></p>${revealHtml(b)}${redSummaryHtml(b.redLines)}${rankingHtml(b,true)}
- <button onclick="home()">Accueil</button>`}
+ <button onclick="home()">Accueil</button>`;scrollTop()}
 init().catch(e=>app.textContent='Erreur : '+e.message);
 </script></body></html>
