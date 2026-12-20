@@ -28,7 +28,12 @@ function sanitizeAnswers(answers){
   }
   return out;
 }
-const BLOCS={melenchon:'gauche',roussel:'gauche',glucksmann:'gauche',philippe:'centre',attal:'centre',retailleau:'droite',lisnard:'droite',lepen:'droite',zemmour:'droite'};
+const BLOCS={melenchon:'gauche',roussel:'gauche',glucksmann:'gauche',philippe:'centre',attal:'centre',retailleau:'droite',lisnard:'droite',lepen:'droite',zemmour:'droite','monsieur-x':'centre'};
+// Monsieur X : identité révélée seulement au résultat final (jamais dans /api/data,
+// ni à mi-parcours, ni au résultat des 36 premières si on continue l'extension).
+const REVEAL={candidate:'monsieur-x',name:'Nicolas Comte',photo:'photos/monsieur-x.jpg',
+ text:'Le candidat providentiel, c’est Nicolas Comte !',
+ budget:'Programme chiffré mesure par mesure (interview du 20/12/2026) : solde estimé ~-2,9 Md€ par an, quasiment équilibré. Signature : l’IA partout (école, santé, administration, armée, voiture autonome), 36 heures, ISF, immigration de travail et naturalisation des cotisants.'};
 const id=()=>crypto.randomBytes(8).toString('hex');
 const code4=()=>{let c;do{c=Array.from({length:4},()=>'ABCDEFGHJKLMNPQRSTUVWXYZ'[Math.floor(Math.random()*24)]).join('')}while(games.has(c));return c};
 function json(res,code,obj){res.writeHead(code,{'Content-Type':'application/json; charset=utf-8'});res.end(JSON.stringify(obj))}
@@ -57,7 +62,7 @@ function scoreAnswers(rawAnswers){ // answers: {questionId:{option,important,red
       if(red&&sc===0)redLines.push({qid:q.id,theme:q.theme,question:q.question,choice:opt.label,position,
         reason:`${cand.name} a été éliminé parce que vous avez mis cette question en rédhibitoire : « ${q.question} », votre réponse : « ${opt.label} », sa position : ${position}`});
     }
-    out[cand.id]={candidate:cand.id,name:cand.name,party:cand.party,bloc:BLOCS[cand.id]||'centre',
+    out[cand.id]={candidate:cand.id,name:cand.name,party:cand.party,photo:cand.photo||null,mystery:!!cand.mystery,budget:cand.budget||null,bloc:BLOCS[cand.id]||'centre',
       points:Math.round(pts*10)/10,max,percent:max?Math.round(1000*pts/max)/10:0,
       eliminated:redLines.length>0,redLines,redUnknown,details};
   }
@@ -75,16 +80,21 @@ function redSummary(rawAnswers){
   return ORDER.filter(q=>answers[q.id]&&answers[q.id].redhibitory)
     .map(q=>({qid:q.id,block:blockOf(q),theme:q.theme,question:q.question,choice:q.options[answers[q.id].option].label}));
 }
-function resultBundle(answers){
+function resultBundle(answers,final){
   const ranking=scoreAnswers(answers);
-  return {ranking,orientation:orientation(ranking),redLines:redSummary(answers),
+  const winner=ranking.find(r=>!r.eliminated)||ranking[0];
+  const out={ranking,orientation:orientation(ranking),redLines:redSummary(answers),
     eliminated:ranking.filter(r=>r.eliminated).map(r=>({name:r.name,percent:r.percent,reasons:r.redLines.map(x=>x.reason)})),
-    allEliminated:ranking.every(r=>r.eliminated)};
+    allEliminated:ranking.every(r=>r.eliminated),
+    winner:final&&winner?{candidate:winner.candidate,name:winner.candidate===REVEAL.candidate?REVEAL.name:winner.name,
+      displayName:winner.name,party:winner.party,photo:winner.photo,percent:winner.percent,eliminated:winner.eliminated}:null};
+  if(final)out.reveal={...REVEAL,winnerIsX:!!winner&&winner.candidate===REVEAL.candidate};
+  return out;
 }
 function publicGame(g,meId){
   const me=g.players.get(meId);
-  const bundle=p=>{const b=resultBundle(p.answers);return {name:p.name,orientation:b.orientation,redLines:b.redLines,allEliminated:b.allEliminated,
-    ranking:b.ranking.map(r=>({name:r.name,percent:r.percent,points:r.points,max:r.max,eliminated:r.eliminated,reasons:r.redLines.map(x=>x.reason)}))}};
+  const bundle=p=>{const fin=g.phase==='finished';const b=resultBundle(p.answers,fin);return {name:p.name,orientation:b.orientation,redLines:b.redLines,allEliminated:b.allEliminated,winner:b.winner,reveal:b.reveal||null,
+    ranking:b.ranking.map(r=>({candidate:r.candidate,name:r.name,party:r.party,photo:r.photo,mystery:r.mystery,percent:r.percent,points:r.points,max:r.max,eliminated:r.eliminated,reasons:r.redLines.map(x=>x.reason)}))}};
   const stagePhases=['midpoint','blockResult','midpoint2'];
   return {code:g.code,phase:g.phase,index:g.index,total:ORDER.length,baseTotal:BASE_SIZE,sessionSize:SESSION_SIZE,
     session:sessionOfIndex(Math.min(g.index,ORDER.length-1)),block:g.index<BASE_SIZE?1:2,
@@ -93,16 +103,22 @@ function publicGame(g,meId){
     me:me?{id:me.id,name:me.name,isHost:me.id===g.hostId,answers:me.answers,done:me.done}:null,
     midpoint:stagePhases.includes(g.phase)?[...g.players.values()].map(bundle):null,
     myMidpoint:(stagePhases.includes(g.phase)&&me)?bundle(me):null,
-    results:(g.phase==='finished'||g.phase==='blockResult')?[...g.players.values()].map(bundle):null};
+    results:(g.phase==='finished'||g.phase==='blockResult')?[...g.players.values()].map(bundle):null,
+    myResult:((g.phase==='finished'||g.phase==='blockResult')&&me)?bundle(me):null};
 }
 function publicQuestion(q){return {id:q.id,theme:q.theme,question:q.question,block:blockOf(q),options:q.options.map(o=>o.label)}}
 const server=http.createServer(async(req,res)=>{
   const url=new URL(req.url,'http://x');
   try{
     if(url.pathname==='/'||url.pathname==='/index.html'){res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});return res.end(fs.readFileSync(path.join(__dirname,'public','index.html')))}
+    if(url.pathname.startsWith('/photos/')){const f=path.basename(url.pathname);
+      if(!/^[a-z-]+\.jpg$/.test(f))return json(res,404,{error:'Introuvable'});
+      const fp=path.join(__dirname,'public','photos',f);
+      if(!fs.existsSync(fp))return json(res,404,{error:'Photo introuvable'});
+      res.writeHead(200,{'Content-Type':'image/jpeg','Cache-Control':'public, max-age=86400'});return res.end(fs.readFileSync(fp))}
     if(url.pathname==='/health')return json(res,200,{ok:true,candidates:DATA.candidates.length,questions:DATA.questions.length,games:games.size});
     if(url.pathname==='/api/data')return json(res,200,{candidates:DATA.candidates,questions:ORDER.map((q,i)=>({...publicQuestion(q),session:sessionOfIndex(i)})),sessionSize:SESSION_SIZE,baseTotal:BASE_SIZE,total:ORDER.length,disclaimer:DATA.disclaimer,updated:DATA.updated});
-    if(url.pathname==='/api/score'&&req.method==='POST'){const b=await body(req);return json(res,200,resultBundle(b.answers||{}))}
+    if(url.pathname==='/api/score'&&req.method==='POST'){const b=await body(req);return json(res,200,resultBundle(b.answers||{},!!b.final))}
     if(url.pathname==='/api/create'&&req.method==='POST'){const b=await body(req);const code=code4();const pid=id(),token=id();
       const g={code,hostId:pid,phase:'lobby',index:0,players:new Map([[pid,{id:pid,token,name:cleanName(b.name),answers:{},done:false}]])};games.set(code,g);
       return json(res,200,{code,playerId:pid,token,state:publicGame(g,pid)})}
@@ -149,7 +165,7 @@ const server=http.createServer(async(req,res)=>{
       if(url.pathname==='/api/game/reset'){if(pid!==g.hostId)return json(res,403,{error:'Seul l’hôte peut relancer'});
         g.phase='lobby';g.index=0;for(const pl of g.players.values()){pl.answers={};pl.done=false}
         return json(res,200,{state:publicGame(g,pid)})}
-      if(url.pathname==='/api/game/detail'){return json(res,200,resultBundle(p.answers))}
+      if(url.pathname==='/api/game/detail'){return json(res,200,resultBundle(p.answers,g.phase==='finished'))}
     }
     json(res,404,{error:'Introuvable'});
   }catch(e){console.error(e);json(res,500,{error:'Erreur serveur'})}

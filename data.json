@@ -5,47 +5,64 @@
   {
    "id": "melenchon",
    "name": "Jean-Luc Mélenchon",
-   "party": "La France insoumise"
+   "party": "La France insoumise",
+   "photo": "photos/melenchon.jpg"
   },
   {
    "id": "lepen",
    "name": "Marine Le Pen",
-   "party": "Rassemblement national"
+   "party": "Rassemblement national",
+   "photo": "photos/lepen.jpg"
   },
   {
    "id": "glucksmann",
    "name": "Raphaël Glucksmann",
-   "party": "Place publique"
+   "party": "Place publique",
+   "photo": "photos/glucksmann.jpg"
   },
   {
    "id": "philippe",
    "name": "Édouard Philippe",
-   "party": "Horizons"
+   "party": "Horizons",
+   "photo": "photos/philippe.jpg"
   },
   {
    "id": "attal",
    "name": "Gabriel Attal",
-   "party": "Renaissance"
+   "party": "Renaissance",
+   "photo": "photos/attal.jpg"
   },
   {
    "id": "retailleau",
    "name": "Bruno Retailleau",
-   "party": "Les Républicains"
+   "party": "Les Républicains",
+   "photo": "photos/retailleau.jpg"
   },
   {
    "id": "zemmour",
    "name": "Éric Zemmour",
-   "party": "Reconquête"
+   "party": "Reconquête",
+   "photo": "photos/zemmour.jpg"
   },
   {
    "id": "roussel",
    "name": "Fabien Roussel",
-   "party": "Parti communiste français"
+   "party": "Parti communiste français",
+   "photo": "photos/roussel.jpg"
   },
   {
    "id": "lisnard",
    "name": "David Lisnard",
-   "party": "Nouvelle Énergie"
+   "party": "Nouvelle Énergie",
+   "photo": "photos/lisnard.jpg"
+  },
+  {
+   "id": "monsieur-x",
+   "name": "Monsieur X",
+   "party": "Le candidat providentiel",
+   "photo": "photos/monsieur-x.jpg",
+   "mystery": true,
+   "budget": "Programme chiffré mesure par mesure : solde estimé ~-2,9 Md€ par an, quasiment équilibré."
   }
  ],
  "questions": [
@@ -65,7 +82,8 @@
       "philippe": 0,
       "attal": 0,
       "retailleau": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -79,7 +97,8 @@
       "glucksmann": 0.5,
       "melenchon": 0,
       "roussel": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 0
      }
     },
     {
@@ -93,7 +112,8 @@
       "melenchon": 0,
       "glucksmann": 0,
       "roussel": 0,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 0
      }
     }
    ],
@@ -106,7 +126,8 @@
     "retailleau": "Refuse la revalorisation du SMIC ; baisse de cotisations.",
     "zemmour": "Supprimer la CSG d'activité, SMIC net porté vers 1 700 € selon lui.",
     "roussel": "SMIC 1 700 € net / 2 200 € brut (2026).",
-    "lisnard": "Pas de hausse du SMIC imposée : augmenter le net en baissant cotisations et CSG des actifs (9,2 % → 6,2/6,6 % selon les annonces), 120 Md€ rendus en salaire net (oct.-déc. 2026)."
+    "lisnard": "Pas de hausse du SMIC imposée : augmenter le net en baissant cotisations et CSG des actifs (9,2 % → 6,2/6,6 % selon les annonces), 120 Md€ rendus en salaire net (oct.-déc. 2026).",
+    "monsieur-x": "SMIC augmenté de 100 € net, autour de 1 530 € net (coût estimé ~4 Md€/an)."
    },
    "block": 1
   },
@@ -126,7 +147,8 @@
       "attal": 0,
       "retailleau": 0,
       "zemmour": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0
      }
     },
     {
@@ -140,7 +162,8 @@
       "attal": 0,
       "retailleau": 0,
       "zemmour": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -154,7 +177,8 @@
       "lepen": 0,
       "glucksmann": 0,
       "roussel": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -168,7 +192,8 @@
       "retailleau": 0,
       "zemmour": 0,
       "roussel": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 1
      }
     }
    ],
@@ -181,7 +206,8 @@
     "retailleau": "63 ans avec décote, taux plein à 65 ans indexé.",
     "zemmour": "64 ans en 2032, 65 ans en 2036, puis indexation.",
     "roussel": "60 ans à taux plein.",
-    "lisnard": "Âge légal à 65 ans, « impératif national urgent », 43,5 annuités citées (programme maj 27/11/2026, entretiens 22 et 26/11/2026)."
+    "lisnard": "Âge légal à 65 ans, « impératif national urgent », 43,5 annuités citées (programme maj 27/11/2026, entretiens 22 et 26/11/2026).",
+    "monsieur-x": "Pas d'âge couperet : 43,5 annuités pour le taux plein, régimes spéciaux et carrières longues conservés, métiers pénibles pouvant partir plus tôt, départ anticipé possible avec pension dégressive."
    },
    "block": 1
   },
@@ -227,7 +253,8 @@
     "retailleau": "Capitalisation 25-30 % pour les jeunes.",
     "zemmour": "Transition vers 100 % capitalisation sur 20-30 ans.",
     "roussel": "Répartition, 60 ans, pension au moins au SMIC.",
-    "lisnard": "Étage de capitalisation collective obligatoire en complément d'un socle par répartition dès 65 ans (2026)."
+    "lisnard": "Étage de capitalisation collective obligatoire en complément d'un socle par répartition dès 65 ans (2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    },
    "block": 1
   },
@@ -247,7 +274,8 @@
       "retailleau": 0,
       "zemmour": 0,
       "roussel": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0
      }
     },
     {
@@ -261,7 +289,8 @@
       "zemmour": 1,
       "roussel": 1,
       "melenchon": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 0.5
      }
     }
    ],
@@ -274,7 +303,8 @@
     "retailleau": "Prolonger jusqu'à 80 ans, 8 EPR2 de plus, Astrid.",
     "zemmour": "Au moins 14 EPR2 d'ici 2050 (position 2022).",
     "roussel": "Accroître la capacité nucléaire, EPR nouvelle génération.",
-    "lisnard": "Prolonger les réacteurs jusqu'à 60 ans, construire des EPR de nouvelle génération et des mini-réacteurs (2026)."
+    "lisnard": "Prolonger les réacteurs jusqu'à 60 ans, construire des EPR de nouvelle génération et des mini-réacteurs (2026).",
+    "monsieur-x": "Maintien du nucléaire : prolonger le parc actuel, sans sortie ni grand programme de relance."
    },
    "block": 1
   },
@@ -320,7 +350,8 @@
     "retailleau": "Fin du soutien public aux nouvelles éoliennes et solaires.",
     "zemmour": "Supprimer les financements de l'éolien (2024).",
     "roussel": "Poursuivre l'éolien dans un mix nucléaire + renouvelables.",
-    "lisnard": "Fin des régimes de soutien spécifiques : renouvelables ramenés au droit commun, éolien/solaire choisis localement en autoconsommation, pas de financement du dernier appel d'offres éolien en mer (26/10/2026)."
+    "lisnard": "Fin des régimes de soutien spécifiques : renouvelables ramenés au droit commun, éolien/solaire choisis localement en autoconsommation, pas de financement du dernier appel d'offres éolien en mer (26/10/2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    },
    "block": 1
   },
@@ -340,7 +371,8 @@
       "attal": 0,
       "retailleau": 0,
       "zemmour": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -354,7 +386,8 @@
       "melenchon": 0,
       "glucksmann": 0,
       "roussel": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 0
      }
     },
     {
@@ -368,7 +401,8 @@
       "glucksmann": 0,
       "attal": 0,
       "roussel": 0,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 0
      }
     }
    ],
@@ -381,7 +415,8 @@
     "retailleau": "Supprimer le droit du sol par référendum, supprimer l'AME.",
     "zemmour": "−2 millions d'immigrés en 5 ans, fin droit du sol et regroupement familial.",
     "roussel": "Régulariser les travailleurs sans papiers, voies légales.",
-    "lisnard": "Titres de séjour divisés par huit, quotas de main-d'œuvre qualifiée, fin du droit du sol automatique, regroupement familial conditionné (ressources, intégration), référendum sur l'immigration (2026)."
+    "lisnard": "Titres de séjour divisés par huit, quotas de main-d'œuvre qualifiée, fin du droit du sol automatique, regroupement familial conditionné (ressources, intégration), référendum sur l'immigration (2026).",
+    "monsieur-x": "Immigration de travail maintenue, avec possibilité de naturalisation pour ceux qui travaillent et cotisent en France."
    },
    "block": 1
   },
@@ -420,7 +455,8 @@
     "retailleau": "Supprimer l'AME, aide d'urgence (livret immigration, nov. 2026).",
     "zemmour": "Suppression de l'AME.",
     "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
-    "lisnard": "Supprimer l'AME, remplacée par une aide d'urgence limitée aux soins vitaux (2026)."
+    "lisnard": "Supprimer l'AME, remplacée par une aide d'urgence limitée aux soins vitaux (2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    },
    "block": 1
   },
@@ -440,7 +476,8 @@
       "attal": 0,
       "retailleau": 0,
       "zemmour": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 1
      }
     },
     {
@@ -453,7 +490,8 @@
       "philippe": 0,
       "attal": 0,
       "zemmour": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -467,7 +505,8 @@
       "melenchon": 0,
       "glucksmann": 0,
       "roussel": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 0
      }
     }
    ],
@@ -480,7 +519,8 @@
     "retailleau": "Zucman « confiscatoire », baisser les successions.",
     "zemmour": "Supprimer IFI et droits de succession en ligne directe.",
     "roussel": "Rétablir l'ISF, taxer les gros héritages, exonérer sous 200 000 €.",
-    "lisnard": "Opposé à la taxe Zucman et à toute hausse d'impôt sur les très grandes fortunes ; supprimer l'IFI et les droits de succession en ligne directe (10/11/2026)."
+    "lisnard": "Opposé à la taxe Zucman et à toute hausse d'impôt sur les très grandes fortunes ; supprimer l'IFI et les droits de succession en ligne directe (10/11/2026).",
+    "monsieur-x": "Taxe sur les riches : rétablissement de l'ISF (rendement estimé ~+6 Md€/an)."
    },
    "block": 1
   },
@@ -500,7 +540,8 @@
       "attal": 0,
       "retailleau": 0,
       "zemmour": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 1
      }
     },
     {
@@ -514,7 +555,8 @@
       "melenchon": 0,
       "glucksmann": 0,
       "roussel": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 0
      }
     }
    ],
@@ -527,7 +569,8 @@
     "retailleau": "Baisse des droits, don 150 000 € par enfant de moins de 30 ans.",
     "zemmour": "Suppression en ligne directe.",
     "roussel": "Gros héritages taxés, exonération sous 200 000 €.",
-    "lisnard": "Supprimer les droits de succession en ligne directe, donations libéralisées (10/11/2026)."
+    "lisnard": "Supprimer les droits de succession en ligne directe, donations libéralisées (10/11/2026).",
+    "monsieur-x": "Augmentation des droits sur les très gros héritages (~+3 Md€/an)."
    },
    "block": 1
   },
@@ -581,7 +624,8 @@
     "retailleau": "−15 à −17 centimes/litre via suppression des CEE.",
     "zemmour": "−40 centimes/litre de taxes carburant.",
     "roussel": "TVA gaz/électricité à 5,5 %.",
-    "lisnard": "Pas de TVA énergie à 5,5 % (position relevée 18/09/2026) : suspendre les CEE carburant (−17 centimes/litre selon lui) et supprimer la part État de l'accise électricité (13/12/2026)."
+    "lisnard": "Pas de TVA énergie à 5,5 % (position relevée 18/09/2026) : suspendre les CEE carburant (−17 centimes/litre selon lui) et supprimer la part État de l'accise électricité (13/12/2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    },
    "block": 1
   },
@@ -624,7 +668,8 @@
     "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "roussel": "Carburant bloqué à 1,60 €/L, encadrer les marges.",
-    "lisnard": "Pas de position connue sur le blocage des prix de première nécessité au 20/12/2026 : ni point gagné ni point perdu."
+    "lisnard": "Pas de position connue sur le blocage des prix de première nécessité au 20/12/2026 : ni point gagné ni point perdu.",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    },
    "block": 1
   },
@@ -680,7 +725,8 @@
     "retailleau": "−15 à −17 centimes/litre.",
     "zemmour": "−40 centimes/litre.",
     "roussel": "Carburant bloqué à 1,60 €/L.",
-    "lisnard": "Suspendre six mois les certificats d'économies d'énergie sur les carburants, −17 centimes/litre selon lui ; refus des chèques carburant (sept.-oct. 2026)."
+    "lisnard": "Suspendre six mois les certificats d'économies d'énergie sur les carburants, −17 centimes/litre selon lui ; refus des chèques carburant (sept.-oct. 2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    },
    "block": 1
   },
@@ -698,7 +744,8 @@
       "melenchon": 0,
       "glucksmann": 0,
       "roussel": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 0
      }
     },
     {
@@ -709,7 +756,8 @@
       "melenchon": 0.5,
       "philippe": 0.5,
       "attal": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -718,7 +766,8 @@
       "lepen": 1,
       "zemmour": 0.5,
       "roussel": 0,
-      "melenchon": 0
+      "melenchon": 0,
+      "monsieur-x": 0
      }
     }
    ],
@@ -731,7 +780,8 @@
     "retailleau": "Examen d'entrée en 6e, groupes de niveau.",
     "zemmour": "Certificat d'études condition d'entrée en 6e (2022).",
     "roussel": "Bac pro en 4 ans, 90 000 enseignants recrutés.",
-    "lisnard": "Certificat de fin de primaire conditionnant l'entrée au collège (programme École, 2026)."
+    "lisnard": "Certificat de fin de primaire conditionnant l'entrée au collège (programme École, 2026).",
+    "monsieur-x": "Refonte de l'école avec l'IA : apprendre à comprendre les questions et découvrir par soi-même, noter la démarche intellectuelle plutôt que le seul résultat (~1 Md€/an)."
    },
    "block": 1
   },
@@ -748,7 +798,8 @@
       "attal": 1,
       "roussel": 1,
       "melenchon": 0.5,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -779,7 +830,8 @@
     "retailleau": "1 000 établissements publics « libres ».",
     "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "roussel": "90 000 enseignants recrutés.",
-    "lisnard": "Enseignants +20 % en cinq ans sous conditions, autonomie des chefs d'établissement (recrutement, budget), fondamentaux le matin (2026)."
+    "lisnard": "Enseignants +20 % en cinq ans sous conditions, autonomie des chefs d'établissement (recrutement, budget), fondamentaux le matin (2026).",
+    "monsieur-x": "Investir dans la refonte IA de l'école et la formation des enseignants à l'IA pédagogique."
    },
    "block": 1
   },
@@ -794,7 +846,8 @@
       "melenchon": 1,
       "roussel": 1,
       "glucksmann": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0
      }
     },
     {
@@ -805,7 +858,8 @@
       "attal": 0.5,
       "melenchon": 0,
       "roussel": 0,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 1
      }
     },
     {
@@ -815,7 +869,8 @@
       "retailleau": 1,
       "attal": 0.5,
       "melenchon": 0,
-      "roussel": 0
+      "roussel": 0,
+      "monsieur-x": 0
      }
     }
    ],
@@ -828,7 +883,8 @@
     "retailleau": "4 Md€ d'économies sur les arrêts maladie d'ici 2032.",
     "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "roussel": "100 % des soins prescrits, suppression franchises et dépassements.",
-    "lisnard": "Pas de 100 % Sécu : assurance maladie mise en concurrence (panier de soins garanti, libre choix de l'assureur, couverture dès le premier euro possible), suppression des ARS, maisons de santé par canton, accès direct remboursé aux paramédicaux (2026)."
+    "lisnard": "Pas de 100 % Sécu : assurance maladie mise en concurrence (panier de soins garanti, libre choix de l'assureur, couverture dès le premier euro possible), suppression des ARS, maisons de santé par canton, accès direct remboursé aux paramédicaux (2026).",
+    "monsieur-x": "Médecine modernisée avec l'IA, plus de médecins en milieu rural, protection maximale des malades reconnus et des personnes handicapées, participation modique des revenus décents aux rendez-vous, médicaments et hospitalisations pour renflouer la Sécu."
    },
    "block": 1
   },
@@ -848,7 +904,8 @@
       "attal": 0,
       "retailleau": 0,
       "zemmour": 0,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 0
      }
     },
     {
@@ -857,7 +914,8 @@
       "glucksmann": 1,
       "roussel": 0.5,
       "melenchon": 0.5,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -871,7 +929,8 @@
       "melenchon": 0,
       "glucksmann": 0,
       "roussel": 0,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 1
      }
     }
    ],
@@ -884,7 +943,8 @@
     "retailleau": "Pas de RIC ; article 11 élargi, seuil RIP abaissé.",
     "zemmour": "Référendum présidentiel, RIC non prononcé.",
     "roussel": "Référendum à l'initiative d'un million de citoyens.",
-    "lisnard": "Vrai référendum d'initiative populaire praticable et article 11 ouvert à tout sujet (discours de Bayeux, 17/06/2026) ; révocation des élus non prononcée."
+    "lisnard": "Vrai référendum d'initiative populaire praticable et article 11 ouvert à tout sujet (discours de Bayeux, 17/06/2026) ; révocation des élus non prononcée.",
+    "monsieur-x": "Référendums proposés par l'État, avec le coût de chaque mesure affiché et ce qu'elle empêcherait de financer ; vote par Internet sécurisé. Pas de référendum sur les grands principes du programme élu."
    },
    "block": 1
   },
@@ -898,7 +958,8 @@
      "scores": {
       "melenchon": 1,
       "glucksmann": 0.5,
-      "roussel": 0.5
+      "roussel": 0.5,
+      "monsieur-x": 0
      }
     },
     {
@@ -916,7 +977,8 @@
       "attal": 1,
       "melenchon": 0,
       "glucksmann": 0,
-      "roussel": 0
+      "roussel": 0,
+      "monsieur-x": 0.5
      }
     }
    ],
@@ -929,7 +991,8 @@
     "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "roussel": "Régime parlementaire, proportionnelle intégrale, abrogation 49.3.",
-    "lisnard": "Septennat, référendum élargi et provinces proposés (17/06/2026), mais pas de position précise retrouvée sur 49.3, proportionnelle ou nombre de parlementaires : ni point gagné ni point perdu."
+    "lisnard": "Septennat, référendum élargi et provinces proposés (17/06/2026), mais pas de position précise retrouvée sur 49.3, proportionnelle ou nombre de parlementaires : ni point gagné ni point perdu.",
+    "monsieur-x": "Un État qui gouverne sur les grands principes, des Français rendus participants par des référendums chiffrés et le vote en ligne."
    },
    "block": 1
   },
@@ -949,7 +1012,8 @@
       "retailleau": 0,
       "zemmour": 0,
       "roussel": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -962,7 +1026,8 @@
       "melenchon": 0.5,
       "glucksmann": 0,
       "attal": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 0
      }
     },
     {
@@ -973,7 +1038,8 @@
       "glucksmann": 0.5,
       "lepen": 0,
       "zemmour": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 1
      }
     }
    ],
@@ -986,7 +1052,8 @@
     "retailleau": "Rester UE/euro, primauté du droit national.",
     "zemmour": "Europe des nations, supprimer la Commission (2024).",
     "roussel": "Refus d'une Europe fédérale.",
-    "lisnard": "Réformer l'UE sans la quitter : compétences recentrées, primauté du droit national en matière migratoire, dérogation asile à la danoise, référendum d'arbitrage ; « souveraineté européenne » qualifiée d'oxymore (2026)."
+    "lisnard": "Réformer l'UE sans la quitter : compétences recentrées, primauté du droit national en matière migratoire, dérogation asile à la danoise, référendum d'arbitrage ; « souveraineté européenne » qualifiée d'oxymore (2026).",
+    "monsieur-x": "Europe active, notamment pour défendre l'Ukraine ; souveraineté européenne sur la défense et l'IA."
    },
    "block": 1
   },
@@ -1006,7 +1073,8 @@
       "lepen": 0,
       "roussel": 0,
       "zemmour": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 1
      }
     },
     {
@@ -1019,7 +1087,8 @@
       "philippe": 0,
       "attal": 0,
       "retailleau": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0
      }
     },
     {
@@ -1031,7 +1100,8 @@
       "philippe": 0,
       "attal": 0,
       "retailleau": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0
      }
     }
    ],
@@ -1044,7 +1114,8 @@
     "retailleau": "Soutien à l'Ukraine, déplacement à Kiev en 2026.",
     "zemmour": "Cessez-le-feu négocié, opposé aux troupes occidentales.",
     "roussel": "Diplomatie, cessez-le-feu, refus de l'économie de guerre.",
-    "lisnard": "Soutien militaire à l'Ukraine, produire et livrer des armes/munitions pour que la Russie ne gagne pas (programme 2026, positions 2024-2025 réaffirmées)."
+    "lisnard": "Soutien militaire à l'Ukraine, produire et livrer des armes/munitions pour que la Russie ne gagne pas (programme 2026, positions 2024-2025 réaffirmées).",
+    "monsieur-x": "Défendre l'Ukraine au niveau de l'Europe, aide importante maintenue au niveau actuel."
    },
    "block": 1
   },
@@ -1064,7 +1135,8 @@
       "melenchon": 0,
       "glucksmann": 0,
       "roussel": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 1
      }
     },
     {
@@ -1075,7 +1147,8 @@
       "roussel": 1,
       "lepen": 0,
       "zemmour": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 1
      }
     },
     {
@@ -1084,7 +1157,8 @@
       "roussel": 1,
       "attal": 0.5,
       "lepen": 0.5,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 0.5
      }
     }
    ],
@@ -1097,7 +1171,8 @@
     "retailleau": "Peines planchers et courtes peines rétablies.",
     "zemmour": "Peines planchers chaque crime/délit, 100 000 places de prison.",
     "roussel": "60 000 policiers, gendarmes, douaniers de proximité ; contre peines planchers automatiques.",
-    "lisnard": "Peines planchers pour récidivistes, sanction dès la première infraction, fin des réductions automatiques, 20 000 places de prison, présence policière sur le terrain portée à 50 % (2026)."
+    "lisnard": "Peines planchers pour récidivistes, sanction dès la première infraction, fin des réductions automatiques, 20 000 places de prison, présence policière sur le terrain portée à 50 % (2026).",
+    "monsieur-x": "Lutter contre la petite délinquance : peines réellement exécutées, prison ou travaux d'intérêt collectif, construire des prisons pour que même les petites peines soient appliquées, police de proximité renforcée."
    },
    "block": 1
   },
@@ -1114,7 +1189,8 @@
       "glucksmann": 0,
       "philippe": 0,
       "retailleau": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0
      }
     },
     {
@@ -1125,7 +1201,8 @@
       "roussel": 0,
       "philippe": 0,
       "retailleau": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -1138,7 +1215,8 @@
       "melenchon": 0,
       "glucksmann": 0,
       "roussel": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 0.5
      }
     }
    ],
@@ -1151,7 +1229,8 @@
     "retailleau": "Sortir des 35 h, négociation en entreprise.",
     "zemmour": "Heures sup. exonérées, travailler plus (2022).",
     "roussel": "32 heures comme horizon à terme.",
-    "lisnard": "Sortir du « carcan rigide des 35 heures » : accord d'entreprise pouvant déroger à la durée légale à la hausse comme à la baisse (13/12/2026)."
+    "lisnard": "Sortir du « carcan rigide des 35 heures » : accord d'entreprise pouvant déroger à la durée légale à la hausse comme à la baisse (13/12/2026).",
+    "monsieur-x": "Surtout pas baisser le temps de travail : passer à 36 heures, RTT conservés mais réduits d'autant."
    },
    "block": 1
   },
@@ -1206,7 +1285,8 @@
     "retailleau": "Remplacer les quotas par des objectifs territoriaux négociés.",
     "zemmour": "Réserver le logement social aux Français ; abroger SRU (2022).",
     "roussel": "200 000 logements sociaux/an, SRU 30 % en zone urbaine.",
-    "lisnard": "Supprimer l'article 55 de la loi SRU (quotas de logements sociaux), remplacé le cas échéant par un objectif négocié avec les collectivités (2026)."
+    "lisnard": "Supprimer l'article 55 de la loi SRU (quotas de logements sociaux), remplacé le cas échéant par un objectif négocié avec les collectivités (2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    },
    "block": 1
   },
@@ -1224,7 +1304,8 @@
       "glucksmann": 0,
       "roussel": 0,
       "melenchon": 0,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 0
      }
     },
     {
@@ -1235,7 +1316,8 @@
       "melenchon": 0.5,
       "lepen": 0,
       "zemmour": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -1246,7 +1328,8 @@
       "philippe": 0.5,
       "glucksmann": 0,
       "roussel": 0,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 0.5
      }
     }
    ],
@@ -1259,7 +1342,8 @@
     "retailleau": "Prestations familiales après 5 ans de résidence et d'activité.",
     "zemmour": "Aides et logement social réservés aux Français.",
     "roussel": "Rejet de la préférence nationale HLM.",
-    "lisnard": "Prestations non contributives des étrangers conditionnées à cinq ans de résidence régulière (2026) ; pas de priorité nationale annoncée pour le logement social."
+    "lisnard": "Prestations non contributives des étrangers conditionnées à cinq ans de résidence régulière (2026) ; pas de priorité nationale annoncée pour le logement social.",
+    "monsieur-x": "Pas de priorité nationale absolue pour le logement social : l'ancienneté d'abord (un étranger qui attend depuis 3 ans avant un Français depuis 6 mois), petite priorité nationale possible à situation égale."
    },
    "block": 1
   },
@@ -1279,7 +1363,8 @@
       "melenchon": 0,
       "glucksmann": 0,
       "roussel": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -1293,7 +1378,8 @@
       "attal": 0,
       "retailleau": 0,
       "zemmour": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0.5
      }
     }
    ],
@@ -1306,7 +1392,8 @@
     "retailleau": "197 Md€ d'économies d'ici 2032, 400 000 postes non remplacés.",
     "zemmour": "280 Md€ d'économies/an dès 2032, 800 000 emplois publics non renouvelés.",
     "roussel": "80 Md€ de recettes supplémentaires par an.",
-    "lisnard": "200 Md€ d'économies, dont 80 Md€ la première année, dépense publique sous 50 % du PIB en dix ans (2026)."
+    "lisnard": "200 Md€ d'économies, dont 80 Md€ la première année, dépense publique sous 50 % du PIB en dix ans (2026).",
+    "monsieur-x": "Programme chiffré mesure par mesure, solde estimé ~-2,9 Md€ : grosses économies par l'IA et la simplification, recettes ISF et très gros héritages."
    },
    "block": 1
   },
@@ -1324,7 +1411,8 @@
       "zemmour": 1,
       "melenchon": 0,
       "roussel": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 1
      }
     },
     {
@@ -1336,7 +1424,8 @@
       "philippe": 0,
       "retailleau": 0,
       "zemmour": 0,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 0.5
      }
     }
    ],
@@ -1349,7 +1438,8 @@
     "retailleau": "400 000 postes non remplacés.",
     "zemmour": "800 000 emplois publics non renouvelés.",
     "roussel": "100 000 personnels de santé, 90 000 enseignants, 60 000 policiers/gendarmes/douaniers.",
-    "lisnard": "400 000 à 450 000 postes publics en moins en net, non-remplacements surtout administratifs, agents réaffectés au terrain (10/12/2026)."
+    "lisnard": "400 000 à 450 000 postes publics en moins en net, non-remplacements surtout administratifs, agents réaffectés au terrain (10/12/2026).",
+    "monsieur-x": "Grosse réduction des fonctionnaires remplaçables par l'IA, simplification de toutes les procédures administratives, économies progressives (~+8 Md€/an à terme)."
    },
    "block": 1
   },
@@ -1364,14 +1454,16 @@
       "philippe": 1,
       "retailleau": 1,
       "roussel": 1,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 1
      }
     },
     {
      "label": "Revaloriser les allocations existantes",
      "scores": {
       "melenchon": 1,
-      "roussel": 0.5
+      "roussel": 0.5,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -1379,7 +1471,8 @@
      "scores": {
       "zemmour": 1,
       "retailleau": 0.5,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 0
      }
     }
    ],
@@ -1392,7 +1485,8 @@
     "retailleau": "Revenu familial 240 €/mois dès le 1er enfant, près de 1 000 € au 3e.",
     "zemmour": "Prestations familiales réservées aux Français.",
     "roussel": "Allocations dès le premier enfant, barème non précisé.",
-    "lisnard": "Allocation universelle de 150 €/mois dès le premier enfant, sans condition de ressources, prime de naissance 2 500 € (tribune 2025 reprise en 2026) ; allocations des étrangers conditionnées à cinq ans de résidence."
+    "lisnard": "Allocation universelle de 150 €/mois dès le premier enfant, sans condition de ressources, prime de naissance 2 500 € (tribune 2025 reprise en 2026) ; allocations des étrangers conditionnées à cinq ans de résidence.",
+    "monsieur-x": "Allocation familiale dès le premier enfant, supprimée au-dessus de 6 000 € nets par mois pour un couple (net ~-1 Md€)."
    },
    "block": 1
   },
@@ -1446,7 +1540,8 @@
     "retailleau": "Retour d'un service national obligatoire, forme non précisée.",
     "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
-    "lisnard": "Service militaire obligatoire court, universel, en caserne et en uniforme, environ trois mois (position 2025 reprise dans les fiches 2026)."
+    "lisnard": "Service militaire obligatoire court, universel, en caserne et en uniforme, environ trois mois (position 2025 reprise dans les fiches 2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    },
    "block": 1
   },
@@ -1494,7 +1589,8 @@
     "retailleau": "Plafond 70 % du SMIC net, hors handicap/dépendance/vieillesse.",
     "zemmour": "Aides non contributives réservées aux Français.",
     "roussel": "Pension au moins au SMIC, allocations dès le 1er enfant.",
-    "lisnard": "Allocation sociale unique plafonnée à un pourcentage du SMIC, pourcentage non chiffré, écart d'au moins 500 € avec un temps plein au plus bas salaire ; prestations non contributives des étrangers après cinq ans de résidence (2026)."
+    "lisnard": "Allocation sociale unique plafonnée à un pourcentage du SMIC, pourcentage non chiffré, écart d'au moins 500 € avec un temps plein au plus bas salaire ; prestations non contributives des étrangers après cinq ans de résidence (2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    },
    "block": 1
   },
@@ -1539,7 +1635,8 @@
     "retailleau": "Heures sup. exonérées, baisse de cotisations.",
     "zemmour": "CSG d'activité supprimée, heures sup. exonérées.",
     "roussel": "Hausse salariale de 5 % et indexation.",
-    "lisnard": "Indexation des salaires non prononcée ; hausse du net par baisse des cotisations/CSG, heures supplémentaires majorées de 10 % par défaut sans supplément de charges patronales (2026)."
+    "lisnard": "Indexation des salaires non prononcée ; hausse du net par baisse des cotisations/CSG, heures supplémentaires majorées de 10 % par défaut sans supplément de charges patronales (2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    },
    "block": 1
   },
@@ -1555,7 +1652,8 @@
       "melenchon": 0,
       "roussel": 0,
       "zemmour": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0
      }
     },
     {
@@ -1566,7 +1664,8 @@
       "retailleau": 1,
       "glucksmann": 0.5,
       "zemmour": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 1
      }
     },
     {
@@ -1577,7 +1676,8 @@
       "philippe": 0,
       "attal": 0,
       "retailleau": 0,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 0
      }
     }
    ],
@@ -1590,7 +1690,8 @@
     "retailleau": "Plan IA, doubler les ingénieurs IA, hébergement SecNumCloud.",
     "zemmour": "Déréguler massivement, robotique contre main-d'œuvre immigrée.",
     "roussel": "Numérique sous contrôle public, taxe IA spécifique non prononcée.",
-    "lisnard": "Capacité française et européenne de production d'IA et de robots, amortissement accéléré de la robotique, simplification de la réglementation IA (nov.-déc. 2026) ; pas de taxe IA/robots."
+    "lisnard": "Capacité française et européenne de production d'IA et de robots, amortissement accéléré de la robotique, simplification de la réglementation IA (nov.-déc. 2026) ; pas de taxe IA/robots.",
+    "monsieur-x": "L'IA partout : école, santé, administration, armée, voiture autonome. Investir, pas taxer les robots."
    },
    "block": 1
   },
@@ -1638,7 +1739,8 @@
     "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "zemmour": "Droits sur VE chinoises, 2035 non prononcé en 2026.",
     "roussel": "1 million de petits VE à moins de 10 000 € avec aides.",
-    "lisnard": "Plutôt contre l'interdiction des thermiques neuves en 2035, critique du principe sans projet opérationnel détaillé (relevé déc. 2026) ; neutralité technologique des transports."
+    "lisnard": "Plutôt contre l'interdiction des thermiques neuves en 2035, critique du principe sans projet opérationnel détaillé (relevé déc. 2026) ; neutralité technologique des transports.",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    },
    "block": 1
   },
@@ -1653,7 +1755,8 @@
       "lepen": 1,
       "retailleau": 1,
       "zemmour": 1,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 1
      }
     },
     {
@@ -1665,7 +1768,8 @@
       "lepen": 0,
       "retailleau": 0,
       "zemmour": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0
      }
     }
    ],
@@ -1678,7 +1782,8 @@
     "retailleau": "Abroger les ZFE.",
     "zemmour": "Supprimer ZFE et restrictions de circulation.",
     "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
-    "lisnard": "Supprimer les zones à faibles émissions par une loi dès l'arrivée au pouvoir (2026)."
+    "lisnard": "Supprimer les zones à faibles émissions par une loi dès l'arrivée au pouvoir (2026).",
+    "monsieur-x": "Pas de ZFE ; État très volontariste pour mettre en place les voitures autonomes."
    },
    "block": 1
   },
@@ -1720,7 +1825,8 @@
     "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
-    "lisnard": "Pas d'encadrement des loyers proposé : libérer le marché du logement, fiscalité locative allégée (flat tax 25 % évoquée), expulsion des squatteurs facilitée (2026)."
+    "lisnard": "Pas d'encadrement des loyers proposé : libérer le marché du logement, fiscalité locative allégée (flat tax 25 % évoquée), expulsion des squatteurs facilitée (2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    },
    "block": 1
   },
@@ -1735,7 +1841,8 @@
       "glucksmann": 1,
       "attal": 1,
       "philippe": 1,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -1746,7 +1853,8 @@
       "glucksmann": 0,
       "attal": 0,
       "philippe": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0
      }
     },
     {
@@ -1757,7 +1865,8 @@
       "retailleau": 0.5,
       "glucksmann": 0,
       "attal": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 0.5
      }
     }
    ],
@@ -1770,7 +1879,8 @@
     "retailleau": "Soutien Ukraine, primauté du droit national.",
     "zemmour": "Europe des nations, cessez-le-feu négocié.",
     "roussel": "Refus de l'économie de guerre et de l'alignement OTAN.",
-    "lisnard": "Défense portée au-delà de 3 % du PIB, rester dans l'OTAN, refuser une armée européenne commune, moderniser la dissuasion nucléaire nationale (2025-2026)."
+    "lisnard": "Défense portée au-delà de 3 % du PIB, rester dans l'OTAN, refuser une armée européenne commune, moderniser la dissuasion nucléaire nationale (2025-2026).",
+    "monsieur-x": "Budget de l'armée augmenté, priorité aux robots et systèmes autonomes, forteresse défensive sans forcément plus de militaires (~-15 Md€/an)."
    },
    "block": 1
   },
@@ -1789,7 +1899,8 @@
       "melenchon": 0,
       "glucksmann": 0,
       "roussel": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 0
      }
     },
     {
@@ -1800,7 +1911,8 @@
       "melenchon": 0,
       "glucksmann": 0,
       "roussel": 0,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 0
      }
     },
     {
@@ -1813,7 +1925,8 @@
       "attal": 0,
       "lepen": 0,
       "zemmour": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0.5
      }
     }
    ],
@@ -1826,7 +1939,8 @@
     "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "zemmour": "Immigration négative, −2 millions en 5 ans.",
     "roussel": "Voies légales et sécurisées, régulariser les travailleurs.",
-    "lisnard": "Titres de séjour divisés par huit, objectif inférieur à 100 000 entrées par an étudiants compris, quotas de main-d'œuvre qualifiée (2026)."
+    "lisnard": "Titres de séjour divisés par huit, objectif inférieur à 100 000 entrées par an étudiants compris, quotas de main-d'œuvre qualifiée (2026).",
+    "monsieur-x": "Immigration de travail maintenue et voies légales pour travailler, naturalisation des cotisants."
    },
    "block": 1
   },
@@ -1840,7 +1954,8 @@
      "scores": {
       "attal": 1,
       "roussel": 0.5,
-      "melenchon": 0.5
+      "melenchon": 0.5,
+      "monsieur-x": 0
      }
     },
     {
@@ -1850,7 +1965,8 @@
       "melenchon": 0.5,
       "glucksmann": 0,
       "attal": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0
      }
     },
     {
@@ -1862,7 +1978,8 @@
       "attal": 0.5,
       "roussel": 0,
       "melenchon": 0,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 0.5
      }
     }
    ],
@@ -1875,7 +1992,8 @@
     "retailleau": "Sortir des 35 h en entreprise.",
     "zemmour": "Heures sup. exonérées, travailler plus.",
     "roussel": "32 heures comme horizon, semaine de 32 h sans baisse de salaire (programme repris).",
-    "lisnard": "Semaine de 4 jours non prononcée ; durée du travail négociée en entreprise, heures supplémentaires sans supplément de charges patronales (2026)."
+    "lisnard": "Semaine de 4 jours non prononcée ; durée du travail négociée en entreprise, heures supplémentaires sans supplément de charges patronales (2026).",
+    "monsieur-x": "Travailler plus : semaine de 36 heures, RTT réduits."
    },
    "block": 1
   },
@@ -1937,7 +2055,8 @@
     "retailleau": "Réautoriser l'acétamipride et aligner les règles sur l'Europe sans exigence nationale supplémentaire (juin-sept. 2026) ; retirer le principe de précaution de la Constitution (sept. 2026).",
     "zemmour": "Programme européen Reconquête 2024 (position ancienne) : stopper les interdictions sans alternative fiable ; programme 2022 : financer la robotique agricole pour réduire l'usage des pesticides.",
     "roussel": "Programme 2022 : sortie du glyphosate ; programme commun NFP 2024 : interdire glyphosate et néonicotinoïdes ; groupe PCF contre la loi Duplomb (scrutin n°2957, 8 juil. 2025).",
-    "lisnard": "« Oui, je l'aurais votée » à propos de la loi Duplomb et de l'acétamipride (entretien 7 août 2026) ; usage des pesticides « encadré par la science », pas de règles au-delà de l'Europe (programme, déc. 2026)."
+    "lisnard": "« Oui, je l'aurais votée » à propos de la loi Duplomb et de l'acétamipride (entretien 7 août 2026) ; usage des pesticides « encadré par la science », pas de règles au-delà de l'Europe (programme, déc. 2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -1998,7 +2117,8 @@
     "retailleau": "Opposé à l'accord UE-Mercosur ; a menacé de censurer le gouvernement si la France votait pour (relevé nov. 2026).",
     "zemmour": "« Notre pays doit dire NON à cette trahison ! » à propos de l'accord Mercosur (22 déc. 2025) ; « on importera des produits de merde » (janv. 2026).",
     "roussel": "« Remettre en cause les traités de libre-échange et ne pas ratifier le MERCOSUR » (août 2025) ; fin des traités de libre-échange au programme 2022.",
-    "lisnard": "Favorable au libre-échange avec des règles communes, mais accord Mercosur jugé « pas signable » en l'état (janv. 2026) ; « instaurer la réciprocité des normes dans les accords commerciaux » (8 juin 2026)."
+    "lisnard": "Favorable au libre-échange avec des règles communes, mais accord Mercosur jugé « pas signable » en l'état (janv. 2026) ; « instaurer la réciprocité des normes dans les accords commerciaux » (8 juin 2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -2056,7 +2176,8 @@
     "retailleau": "Fin des interdictions de louer liées au DPE (28 mai 2026).",
     "zemmour": "Supprimer les interdictions de location liées au DPE et les contraintes du DPE (comparatif mis à jour 11 déc. 2026) ; en 2024, supprimer la directive européenne sur la performance des bâtiments (position ancienne).",
     "roussel": "Garder le calendrier actuel : députés communistes/GDR contre l'assouplissement des interdictions (amendement 17 sept. 2026) ; aide massive à la rénovation (10 Md€/an, chiffre du programme 2022 non confirmé pour 2027).",
-    "lisnard": "Supprimer l'interdiction de louer et la remplacer par un bonus-malus incitatif, réformer le DPE (document du parti, 27 sept. 2026)."
+    "lisnard": "Supprimer l'interdiction de louer et la remplacer par un bonus-malus incitatif, réformer le DPE (document du parti, 27 sept. 2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -2111,7 +2232,8 @@
     "retailleau": "Juge incompatible d'être la première destination touristique et le pays qui taxe le plus les liaisons aériennes ; baisse des taxes « à mesure que les économies le permettront » (1er déc. 2026).",
     "zemmour": "Position publique non retrouvée (recherche 20/12/2026)",
     "roussel": "Position publique non retrouvée (recherche 20/12/2026)",
-    "lisnard": "A relayé une critique des effets économiques de la TSBA (« l'État croyait gagner 850 millions, en réalité il a perdu 1,6 milliard ») sans déclaration directe retrouvée au grand oral du tourisme du 1er déc. 2026 : score partiel."
+    "lisnard": "A relayé une critique des effets économiques de la TSBA (« l'État croyait gagner 850 millions, en réalité il a perdu 1,6 milliard ») sans déclaration directe retrouvée au grand oral du tourisme du 1er déc. 2026 : score partiel.",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -2157,7 +2279,8 @@
     "retailleau": "Position publique non retrouvée (recherche 20/12/2026)",
     "zemmour": "Position publique non retrouvée (recherche 20/12/2026) — cité parmi les candidats ne s'étant pas encore positionnés sur la renationalisation des autoroutes (26 nov. 2026).",
     "roussel": "A plaidé par le passé pour la renationalisation des autoroutes (relevé 26 nov. 2026, position ancienne) ; renationaliser les entreprises stratégiques privatisées dont les autoroutes.",
-    "lisnard": "Position publique non retrouvée (recherche 20/12/2026) — cité parmi les candidats ne s'étant pas encore exprimés sur la gestion des autoroutes (déc. 2026)."
+    "lisnard": "Position publique non retrouvée (recherche 20/12/2026) — cité parmi les candidats ne s'étant pas encore exprimés sur la gestion des autoroutes (déc. 2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -2177,7 +2300,8 @@
       "retailleau": 0.5,
       "zemmour": 0,
       "roussel": 1,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0
      }
     },
     {
@@ -2191,7 +2315,8 @@
       "retailleau": 1,
       "zemmour": 1,
       "roussel": 0.5,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 1
      }
     },
     {
@@ -2205,7 +2330,8 @@
       "retailleau": 0.5,
       "zemmour": 0.5,
       "roussel": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 0.5
      }
     }
    ],
@@ -2218,7 +2344,8 @@
     "retailleau": "Sources divergentes : liberté d'installation avec incitations territoriales et sans contrainte coercitive excessive (comparatif 11 déc. 2026), mais programme 2027 cité comme misant sur « la régulation de l'installation là où l'offre manque » (2 déc. 2026) : score intermédiaire.",
     "zemmour": "Programme 2022 (position ancienne) : 1 000 médecins salariés par l'État pour les déserts médicaux ; opposé à la restriction de la liberté d'installation.",
     "roussel": "Conventionnement sélectif : en zone dense, un médecin ne s'installe que si un autre part à la retraite (programme 2022 repris en 2026) ; centres de santé publics avec médecins salariés.",
-    "lisnard": "Liberté d'installation des médecins, incitation fiscale à s'installer en zones sous-dotées, conventionnement différencié selon les besoins locaux (programme 2026)."
+    "lisnard": "Liberté d'installation des médecins, incitation fiscale à s'installer en zones sous-dotées, conventionnement différencié selon les besoins locaux (programme 2026).",
+    "monsieur-x": "Promouvoir plus de médecins dans les milieux ruraux, incitations et modernisation IA de la médecine."
    }
   },
   {
@@ -2279,7 +2406,8 @@
     "retailleau": "A mené l'opposition au Sénat et réclamé un référendum avant l'adoption (2026) ; aucun candidat principal, lui compris, ne prévoit d'abroger la loi selon Europe 1 (déc. 2026).",
     "zemmour": "Opposé à l'aide à mourir ; seul candidat dont une source atteste la promesse d'abroger la loi de 2026 (relevé 17 déc. 2026).",
     "roussel": "Soutient le droit à l'aide à mourir, qui doit rester une exception et jamais un choix par défaut faute de soins palliatifs (30 juin 2026).",
-    "lisnard": "Opposé à un droit à l'aide active à mourir (2025)."
+    "lisnard": "Opposé à un droit à l'aide active à mourir (2025).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -2337,7 +2465,8 @@
     "retailleau": "Opposé à la légalisation du cannabis : « cette voie-là, c'est la voie de l'échec » (févr. 2025, comme ministre).",
     "zemmour": "« Je suis contre la légalisation du cannabis » (déc. 2021, position ancienne ; en mai 2021 il s'était demandé s'il fallait envisager une « légalisation ordonnée ») ; rien dans le programme 2027 relevé au 2 déc. 2026.",
     "roussel": "Programme 2022 : légalisation ou dépénalisation renvoyées à un « débat démocratique » sans trancher ; résumé ultérieur « dépénalisation oui, légalisation non ».",
-    "lisnard": "Position publique non retrouvée (recherche 20/12/2026) — rien sur la légalisation dans le programme, mesures contre le narcotrafic seulement (relevé 2 déc. 2026)."
+    "lisnard": "Position publique non retrouvée (recherche 20/12/2026) — rien sur la légalisation dans le programme, mesures contre le narcotrafic seulement (relevé 2 déc. 2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -2357,7 +2486,8 @@
       "retailleau": 0.5,
       "zemmour": 1,
       "roussel": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 1
      }
     },
     {
@@ -2371,7 +2501,8 @@
       "retailleau": 0,
       "zemmour": 0,
       "roussel": 1,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -2385,7 +2516,8 @@
       "retailleau": 1,
       "zemmour": 0.5,
       "roussel": 0.5,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 0.5
      }
     }
    ],
@@ -2398,7 +2530,8 @@
     "retailleau": "« État d'urgence » contre le narcotrafic dans les quartiers concernés, rétablir peines planchers et courtes peines (2026) ; 20 000 places de prison supplémentaires (comparatif 11 déc. 2026).",
     "zemmour": "Programme 2022 (position ancienne) : peines planchers pour chaque crime et délit, perpétuité réelle pour les plus graves, places de prison supplémentaires (10 000 selon un comparatif, 100 000 en 24 mois selon un autre : chiffres divergents) ; renvoyer les détenus étrangers (sept. 2026).",
     "roussel": "Opposé à l'automaticité des peines planchers ; plan de sauvetage de la justice et prisons plus humaines (programme 2022, position ancienne) ; moyens pour la justice et les services publics de proximité (2026).",
-    "lisnard": "Construire 20 000 places de prison, rétablir les peines planchers pour les récidivistes, supprimer les réductions de peine automatiques, perpétuité réelle (août-oct. 2026)."
+    "lisnard": "Construire 20 000 places de prison, rétablir les peines planchers pour les récidivistes, supprimer les réductions de peine automatiques, perpétuité réelle (août-oct. 2026).",
+    "monsieur-x": "Construire des prisons pour que même les petites peines soient exécutées, ou travaux d'intérêt collectif."
    }
   },
   {
@@ -2418,7 +2551,8 @@
       "retailleau": 0,
       "zemmour": 1,
       "roussel": 0,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0
      }
     },
     {
@@ -2432,7 +2566,8 @@
       "retailleau": 1,
       "zemmour": 0.5,
       "roussel": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -2446,7 +2581,8 @@
       "retailleau": 0,
       "zemmour": 0,
       "roussel": 1,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 1
      }
     }
    ],
@@ -2459,7 +2595,8 @@
     "retailleau": "Interdire les signes religieux dans les compétitions sportives, les sorties scolaires et les universités publiques (2025-2026) ; pas d'interdiction générale dans la rue proposée.",
     "zemmour": "Défend l'interdiction du voile (et de la kippa) dans l'espace public (2026).",
     "roussel": "Groupe PCF opposé à l'extension des interdictions du voile, texte combattu en commission (janv. 2026).",
-    "lisnard": "Programme : interdire le voile à l'université, absence de signe religieux ostensible là où la République instruit/juge/administre (tribune déc. 2025) ; mais ne veut pas interdire le voile dans l'espace public, même pour les mineures (LCI, déc. 2025)."
+    "lisnard": "Programme : interdire le voile à l'université, absence de signe religieux ostensible là où la République instruit/juge/administre (tribune déc. 2025) ; mais ne veut pas interdire le voile dans l'espace public, même pour les mineures (LCI, déc. 2025).",
+    "monsieur-x": "Laïcité stricte : aucun voile à l'école."
    }
   },
   {
@@ -2517,7 +2654,8 @@
     "retailleau": "S'oppose à la privatisation mais propose de fusionner les structures, « retour aux missions essentielles » et réduction du budget (7 déc. 2026) ; économies sur la culture et l'audiovisuel public (oct. 2026).",
     "zemmour": "Privatisation totale de l'audiovisuel public et suppression de l'Arcom (7 déc. 2026) ; programme 2022 : privatiser les chaînes généralistes et d'information dont France 2 et France Inter.",
     "roussel": "Financement plus important et garanti dans la durée pour France Télévisions et Radio France, loi protégeant l'audiovisuel public et l'indépendance des médias (programme 2027).",
-    "lisnard": "Conserver un audiovisuel public « à condition qu'il soit populaire et de qualité » (déclaration relevée déc. 2026)."
+    "lisnard": "Conserver un audiovisuel public « à condition qu'il soit populaire et de qualité » (déclaration relevée déc. 2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -2575,7 +2713,8 @@
     "retailleau": "« Interdire l'accès aux réseaux sociaux, c'est une illusion » (16 sept. 2026) ; obliger les plateformes à couper défilement infini, notifications à minuit et compteurs de likes sur les comptes de mineurs, à l'échelle européenne.",
     "zemmour": "Contre l'interdiction, la vérification d'âge étant vue comme un moyen de contrôler la population (relevé 18 déc. 2026).",
     "roussel": "Position publique non retrouvée (recherche 20/12/2026) — ne s'est pas prononcé ; les sénateurs communistes se sont abstenus sur le vote de 2026 (relevé 18 déc. 2026).",
-    "lisnard": "Opposé à l'interdiction, « refuge de l'impuissance publique » (tribune Les Échos, 11 févr. 2026) ; préfère des restrictions comme couper notifications et publicité ciblée pour les mineurs."
+    "lisnard": "Opposé à l'interdiction, « refuge de l'impuissance publique » (tribune Les Échos, 11 févr. 2026) ; préfère des restrictions comme couper notifications et publicité ciblée pour les mineurs.",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -2595,7 +2734,8 @@
       "retailleau": 0,
       "zemmour": 0,
       "roussel": 1,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -2609,7 +2749,8 @@
       "retailleau": 1,
       "zemmour": 0.5,
       "roussel": 0,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 0
      }
     },
     {
@@ -2623,7 +2764,8 @@
       "retailleau": 0,
       "zemmour": 0,
       "roussel": 0,
-      "lisnard": 0.5
+      "lisnard": 0.5,
+      "monsieur-x": 0.5
      }
     }
    ],
@@ -2636,7 +2778,8 @@
     "retailleau": "Durée maximale 18 → 15 mois, fin d'indemnisation au 3e refus d'offre raisonnable ; revenu d'incitation à l'activité, +250 € dès 15 h de formation/recherche (déc. 2026).",
     "zemmour": "Limiter à trois ans le RSA des bénéficiaires en capacité de travailler (recensé déc. 2026) ; pas de mesure chômage précise retenue.",
     "roussel": "Abroger la loi Borne sur l'assurance chômage (programme PCF 2022, toujours affiché en 2026).",
-    "lisnard": "Allocations chômage dégressives, avec vraie formation pour les demandeurs en difficulté (déc. 2026)."
+    "lisnard": "Allocations chômage dégressives, avec vraie formation pour les demandeurs en difficulté (déc. 2026).",
+    "monsieur-x": "Inciter très fortement à la reprise d'emploi : cumuler presque chômage et salaire pendant quelques mois (ex. 1 500 € de chômage + emploi à 500-600 €) plutôt que punir le retour au travail."
    }
   },
   {
@@ -2694,7 +2837,8 @@
     "retailleau": "Recentrer jusqu'à bac+2, financement des CFA modulé selon l'insertion, barème national des coûts (8 déc. 2026).",
     "zemmour": "Exonération de cotisations salariales des apprentis portée à 100 % du SMIC et exonérations maintenues 2 ans si embauche (programme 2022).",
     "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
-    "lisnard": "Règles de financement de l'apprentissage fixées pour cinq ans (8 déc. 2026)."
+    "lisnard": "Règles de financement de l'apprentissage fixées pour cinq ans (8 déc. 2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -2752,7 +2896,8 @@
     "retailleau": "« J'assume la sélection dès la première année », critères par université, 1 000 € en licence et 2 500 € en master (AFP, 27 nov. 2026).",
     "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "roussel": "Supprimer Parcoursup, le bac garantit une place dans une formation choisie (programme PCF 2022, défendu en oct. 2026).",
-    "lisnard": "Supprimer Parcoursup, affectation sur les résultats scolaires objectifs, libre accès aux filières non contingentées (Livre noir de la bureaucratie, 2026)."
+    "lisnard": "Supprimer Parcoursup, affectation sur les résultats scolaires objectifs, libre accès aux filières non contingentées (Livre noir de la bureaucratie, 2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -2801,7 +2946,8 @@
     "retailleau": "Sanctuariser le CIR avec des contrôles renforcés (LR, « Produire plus », fév. 2026).",
     "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "roussel": "Supprimer les aides non contrôlées dont le CIR, remplacé par un crédit bonifié pour recherche et formation des salariés (programme PCF 2022).",
-    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -2821,7 +2967,8 @@
       "retailleau": 0,
       "zemmour": 1,
       "roussel": 1,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -2835,7 +2982,8 @@
       "retailleau": 1,
       "zemmour": 0,
       "roussel": 0.5,
-      "lisnard": 0
+      "lisnard": 0,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -2849,7 +2997,8 @@
       "retailleau": 0.5,
       "zemmour": 0.5,
       "roussel": 0,
-      "lisnard": 1
+      "lisnard": 1,
+      "monsieur-x": 0
      }
     }
    ],
@@ -2862,7 +3011,8 @@
     "retailleau": "Fonds France Production de 600 M€/an géré par les régions, supprimer les règles qui paralysent les entreprises (2026).",
     "zemmour": "Rétablir des protections douanières, moratoire sur le libre-échange, remboursement intégral des aides si délocalisation (2022-2024).",
     "roussel": "Planifier la réindustrialisation, aides conditionnées à la relocalisation et à l'emploi en France (débat Medef, 27 août 2026).",
-    "lisnard": "Contre les aides publiques aux entreprises et contre la planification ; baisser les impôts de production de 40 Md€ (2026)."
+    "lisnard": "Contre les aides publiques aux entreprises et contre la planification ; baisser les impôts de production de 40 Md€ (2026).",
+    "monsieur-x": "État volontariste sur les filières d'avenir : voiture autonome, IA, robots."
    }
   },
   {
@@ -2914,7 +3064,8 @@
     "retailleau": "Supprimer la taxe/contribution qui pénalise l'actionnariat salarié (programme, 15 déc. 2026).",
     "zemmour": "Participation obligatoire dans les entreprises de plus de 10 salariés (programme 2022).",
     "roussel": "Soumettre dividendes et revenus financiers à cotisations pour financer la Sécurité sociale (2026).",
-    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -2975,7 +3126,8 @@
     "retailleau": "Auteur de la proposition adoptée au Sénat en fév. 2020 : réquisition si le service minimal (un tiers du trafic aux pointes) n'est pas assuré trois jours de suite.",
     "zemmour": "Interdiction pure et simple de la grève dans les transports et services essentiels (classement sourcé, déc. 2026).",
     "roussel": "Opposé à toute réquisition de grévistes (déc. 2026).",
-    "lisnard": "Favorable à la réquisition en dernier recours (classement sourcé, déc. 2026)."
+    "lisnard": "Favorable à la réquisition en dernier recours (classement sourcé, déc. 2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -3021,7 +3173,8 @@
     "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "roussel": "Contre l'abaissement du droit de vote à 16 ans (réponses jeunesse, France Inter, 31 mars 2022 ; pas de position 2027 retrouvée).",
-    "lisnard": "Opposé au vote à 16 ans, qualifié d'« absurdité majeure » (Brut, 12 déc. 2026)."
+    "lisnard": "Opposé au vote à 16 ans, qualifié d'« absurdité majeure » (Brut, 12 déc. 2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -3076,7 +3229,8 @@
     "retailleau": "Opposé au projet d'autonomie (revue 17 déc. 2026).",
     "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "roussel": "Refus net : l'autonomie remettrait en cause l'idée de nation, loi fondamentale unique (revue 17 déc. 2026).",
-    "lisnard": "Accepterait une capacité d'adaptation locale, pas un corps de droit séparé (revue 17 déc. 2026)."
+    "lisnard": "Accepterait une capacité d'adaptation locale, pas un corps de droit séparé (revue 17 déc. 2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -3137,7 +3291,8 @@
     "retailleau": "Se dit girondin, favorable à plus de pouvoir aux collectivités (2026).",
     "zemmour": "Adhésion des petites communes à une intercommunalité rendue facultative (2026).",
     "roussel": "Rétablir la clause de compétence générale des régions et départements, supprimer les métropoles, refuser les fusions forcées de communes (2026).",
-    "lisnard": "Trois niveaux (État, 40-50 provinces, bloc communal), transfert des compétences non régaliennes avec pouvoir réglementaire local, autonomie financière (oct. 2026)."
+    "lisnard": "Trois niveaux (État, 40-50 provinces, bloc communal), transfert des compétences non régaliennes avec pouvoir réglementaire local, autonomie financière (oct. 2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -3186,7 +3341,8 @@
     "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "zemmour": "Contre le vote des étrangers non européens aux municipales (7 fév. 2026).",
     "roussel": "Droit de vote des résidents étrangers aux élections locales et européennes (programme PCF 2022).",
-    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -3247,7 +3403,8 @@
     "retailleau": "Expulsion des squatteurs sous dix jours maximum, décisions exécutées sous trente jours, indemnisation automatique équivalente au loyer (site de campagne, nov. 2026).",
     "zemmour": "Expulser des HLM les auteurs d'émeutes (Sud Radio, juin 2026 ; position limitée au parc social).",
     "roussel": "Interdire saisies, expulsions et coupures d'énergie pour les personnes en difficulté (programme PCF 2022 ; pas de mesure 2027 retrouvée).",
-    "lisnard": "Faciliter les procédures d'expulsion des squatteurs, modalités non publiées (Nouvelle Énergie, rapporté 2026)."
+    "lisnard": "Faciliter les procédures d'expulsion des squatteurs, modalités non publiées (Nouvelle Énergie, rapporté 2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -3305,7 +3462,8 @@
     "retailleau": "Reconnaître les projets de stockage d'eau agricole d'intérêt général majeur ; permettre aux agriculteurs de stocker l'eau (LR, programme relevé 14 déc. 2026).",
     "zemmour": "Renforcer stockage et recyclage de l'eau : construction de bassines et retenues collinaires, rénovation du réseau d'eau potable (programme Reconquête, 14 mai 2024).",
     "roussel": "Protéger les nappes phréatiques, multiplier par dix la réutilisation des eaux usées traitées d'ici 2030, rénover les canalisations, filière française de bombardiers d'eau (propositions PCF, relevé déc. 2026).",
-    "lisnard": "Simplifier la loi sur l'eau pour stocker l'hiver et irriguer l'été (Nouvelle Énergie, août 2026)."
+    "lisnard": "Simplifier la loi sur l'eau pour stocker l'hiver et irriguer l'été (Nouvelle Énergie, août 2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -3354,7 +3512,8 @@
     "retailleau": "Suppression du ZAN (LR, relevé 1er déc. 2026).",
     "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
-    "lisnard": "Revenir sur la loi ZAN, jugée inapplicable pour les communes ; mobiliser les friches (Nouvelle Énergie, relevés déc. 2026)."
+    "lisnard": "Revenir sur la loi ZAN, jugée inapplicable pour les communes ; mobiliser les friches (Nouvelle Énergie, relevés déc. 2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -3371,7 +3530,8 @@
       "melenchon": 1,
       "philippe": 0,
       "retailleau": 0,
-      "roussel": 0.5
+      "roussel": 0.5,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -3382,7 +3542,8 @@
       "melenchon": 0.5,
       "philippe": 0.5,
       "retailleau": 0.5,
-      "roussel": 0.5
+      "roussel": 0.5,
+      "monsieur-x": 1
      }
     },
     {
@@ -3393,7 +3554,8 @@
       "melenchon": 0,
       "philippe": 1,
       "retailleau": 0.5,
-      "roussel": 0
+      "roussel": 0,
+      "monsieur-x": 0.5
      }
     }
    ],
@@ -3406,7 +3568,8 @@
     "retailleau": "Marchés publics ouverts aux producteurs, aligner les règles agricoles sur l'Europe sans surtransposition (LR, programme relevé 14 déc. 2026).",
     "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "roussel": "Cantine gratuite (interview/programme PCF, relevé déc. 2026) ; pas de mesure retenue sur bio généralisé ni taxe ultra-transformés.",
-    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "monsieur-x": "Augmenter le budget pour de bons produits dans toutes les cantines de France, en privilégiant l'agriculture locale (~1 Md€/an)."
    }
   },
   {
@@ -3455,7 +3618,8 @@
     "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "zemmour": "Prononcé contre toute limitation de la chasse ; aucune proposition bien-être animal retenue (Engagement Animaux, présidentielle 2022).",
     "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
-    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -3472,7 +3636,8 @@
       "melenchon": 1,
       "philippe": 0,
       "roussel": 1,
-      "zemmour": 0.5
+      "zemmour": 0.5,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -3507,7 +3672,8 @@
     "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "zemmour": "Construire 400 000 nouvelles places en EHPAD à horizon 2030, 25 % réservées aux familles modestes (programme présidentiel, 25 mars 2022).",
     "roussel": "Service public de l'autonomie : 300 000 emplois en EHPAD (un soignant par résident) et 100 000 aides à domicile (programme PCF 2022, relevé déc. 2026).",
-    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "monsieur-x": "Défendre au mieux les personnes malades, handicapées ou en difficulté."
    }
   },
   {
@@ -3562,7 +3728,8 @@
     "retailleau": "Congé de naissance jusqu'aux six mois de l'enfant indemnisé à 70 % du salaire, plafonds relevés pour les entreprises finançant des places en crèche (LR, avr. 2026).",
     "zemmour": "60 000 places supplémentaires en crèche, mesure présentée comme toujours d'actualité (Reconquête, 2023).",
     "roussel": "Service public gratuit de la petite enfance et développement des modes de garde (propositions PCF, relevé déc. 2026).",
-    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -3579,7 +3746,8 @@
       "lepen": 0,
       "melenchon": 1,
       "philippe": 0,
-      "roussel": 1
+      "roussel": 1,
+      "monsieur-x": 1
      }
     },
     {
@@ -3590,7 +3758,8 @@
       "lepen": 1,
       "melenchon": 0.5,
       "philippe": 1,
-      "roussel": 0.5
+      "roussel": 0.5,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -3601,7 +3770,8 @@
       "lepen": 0,
       "melenchon": 0.5,
       "philippe": 1,
-      "roussel": 0.5
+      "roussel": 0.5,
+      "monsieur-x": 0.5
      }
     }
    ],
@@ -3614,7 +3784,8 @@
     "retailleau": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "roussel": "Remplacer l'AAH par un revenu « digne » au niveau du SMIC revalorisé, statut de salarié plein et entier en ESAT, sanctions renforcées sous le quota d'emploi de 6 % (cahier Handicap du PCF, lu 12 nov. 2026).",
-    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "monsieur-x": "Protection maximale des personnes handicapées et en difficulté, simplification administrative par l'IA."
    }
   },
   {
@@ -3633,7 +3804,8 @@
       "melenchon": 1,
       "philippe": 0,
       "retailleau": 0,
-      "zemmour": 0
+      "zemmour": 0,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -3646,7 +3818,8 @@
       "melenchon": 0,
       "philippe": 1,
       "retailleau": 0.5,
-      "zemmour": 0.5
+      "zemmour": 0.5,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -3672,7 +3845,8 @@
     "retailleau": "Abaisser la majorité pénale à 15 ans, par révision constitutionnelle (CNews 8 sept. 2026 ; franceinfo 18 oct. 2026).",
     "zemmour": "Majorité pénale à 16 ans et fin de l'excuse de minorité (programme présidentiel 2022, toujours en ligne en 2026).",
     "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
-    "lisnard": "Majorité pénale à 16 ans, inverser l'excuse de minorité dès 13 ans, comparution immédiate dès 13 ans pour les cas graves, internats disciplinaires fermés (Nouvelle Énergie, 2026)."
+    "lisnard": "Majorité pénale à 16 ans, inverser l'excuse de minorité dès 13 ans, comparution immédiate dès 13 ans pour les cas graves, internats disciplinaires fermés (Nouvelle Énergie, 2026).",
+    "monsieur-x": "Petite délinquance : peines réellement exécutées, prison ou travaux d'intérêt collectif."
    }
   },
   {
@@ -3691,7 +3865,8 @@
       "melenchon": 1,
       "philippe": 0,
       "retailleau": 1,
-      "roussel": 0.5
+      "roussel": 0.5,
+      "monsieur-x": 0
      }
     },
     {
@@ -3704,7 +3879,8 @@
       "melenchon": 0,
       "philippe": 1,
       "retailleau": 0.5,
-      "roussel": 0
+      "roussel": 0,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -3717,7 +3893,8 @@
       "melenchon": 0,
       "philippe": 0.5,
       "retailleau": 1,
-      "roussel": 0
+      "roussel": 0,
+      "monsieur-x": 0.5
      }
     }
    ],
@@ -3730,7 +3907,8 @@
     "retailleau": "Pour l'interdiction de la reconnaissance faciale en temps réel dans l'espace public selon le relevé du 1er déc. 2026, mais favorable à la vidéosurveillance algorithmique expérimentée aux JO 2024 sans reconnaissance faciale (débat 4 déc. 2026).",
     "zemmour": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
     "roussel": "Expérimentation de vidéosurveillance algorithmique strictement limitée dans le temps, en aucun cas pérennisée (amendement cosigné, 16 mars 2023).",
-    "lisnard": "Moderniser vidéoprotection et IA de prévention ; déploiement expérimental à Cannes de caméras IA identifiant des situations à risque, sans mention de reconnaissance faciale (programme 2026 ; mairie de Cannes, avr. 2024)."
+    "lisnard": "Moderniser vidéoprotection et IA de prévention ; déploiement expérimental à Cannes de caméras IA identifiant des situations à risque, sans mention de reconnaissance faciale (programme 2026 ; mairie de Cannes, avr. 2024).",
+    "monsieur-x": "IA et sécurité au service de l'État, y compris vote par Internet sécurisé."
    }
   },
   {
@@ -3749,7 +3927,8 @@
       "philippe": 0,
       "retailleau": 0,
       "roussel": 1,
-      "zemmour": 0.5
+      "zemmour": 0.5,
+      "monsieur-x": 0
      }
     },
     {
@@ -3762,7 +3941,8 @@
       "philippe": 1,
       "retailleau": 1,
       "roussel": 0,
-      "zemmour": 1
+      "zemmour": 1,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -3775,7 +3955,8 @@
       "philippe": 0,
       "retailleau": 0,
       "roussel": 0,
-      "zemmour": 0
+      "zemmour": 0,
+      "monsieur-x": 0.5
      }
     }
    ],
@@ -3788,7 +3969,8 @@
     "retailleau": "Maintenir une dissuasion nucléaire indépendante ; opposé à son extension aux Européens (relevés déc. 2026).",
     "zemmour": "Quitter le commandement intégré de l'OTAN, refuser armée européenne et tout partage de la dissuasion (programme 2022 ; européennes 2024).",
     "roussel": "Sortir du commandement intégré de l'OTAN, première étape vers la dissolution de l'alliance ; ratifier le Traité d'interdiction des armes nucléaires (PCF, 2025).",
-    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu."
+    "lisnard": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
+    "monsieur-x": "Défense renforcée et robotisée, Ukraine défendue au niveau européen."
    }
   },
   {
@@ -3849,7 +4031,8 @@
     "retailleau": "Deux États avec Jérusalem « capitale commune » (LCI, 22 oct. 2026) ; élu, il maintiendrait la reconnaissance malgré ses réserves sur ses conditions (9 déc. 2026).",
     "zemmour": "Soutien affirmé à Israël, opposé à la reconnaissance de la Palestine dans les positions retenues (relevés déc. 2026).",
     "roussel": "Reconnaître l'État de Palestine, sanctions contre le gouvernement israélien, embargo sur les armes, interdire les produits des colonies (PCF, 2026).",
-    "lisnard": "Reconnaissance qualifiée de « faute lourde », favorable à deux États, mais il la maintiendrait au nom de la parole de la France (France 2, 10 déc. 2026)."
+    "lisnard": "Reconnaissance qualifiée de « faute lourde », favorable à deux États, mais il la maintiendrait au nom de la parole de la France (France 2, 10 déc. 2026).",
+    "monsieur-x": "Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
    }
   },
   {
@@ -3866,7 +4049,8 @@
       "lisnard": 0,
       "philippe": 0.5,
       "retailleau": 0,
-      "zemmour": 0
+      "zemmour": 0,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -3877,7 +4061,8 @@
       "lisnard": 0.5,
       "philippe": 0.5,
       "retailleau": 1,
-      "zemmour": 0.5
+      "zemmour": 0.5,
+      "monsieur-x": 0.5
      }
     },
     {
@@ -3888,7 +4073,8 @@
       "lisnard": 0.5,
       "philippe": 0,
       "retailleau": 0.5,
-      "zemmour": 1
+      "zemmour": 1,
+      "monsieur-x": 0
      }
     }
    ],
@@ -3901,7 +4087,8 @@
     "retailleau": "Réformer les accords de Schengen pour rétablir le contrôle strict des frontières, Europe des États-nations protectrice de ses frontières extérieures (LR, relevé 11 déc. 2026).",
     "zemmour": "Rétablir les frontières nationales, primauté absolue de la souveraineté nationale, accords bilatéraux privilégiés (Reconquête, relevé 11 déc. 2026).",
     "roussel": "Position publique précise non retrouvée au 20/12/2026 : ni point gagné ni point perdu.",
-    "lisnard": "Primauté du droit national en matière migratoire inscrite dans la Constitution, dérogation aux règles européennes d'asile et d'immigration (Nouvelle Énergie, relevés déc. 2026)."
+    "lisnard": "Primauté du droit national en matière migratoire inscrite dans la Constitution, dérogation aux règles européennes d'asile et d'immigration (Nouvelle Énergie, relevés déc. 2026).",
+    "monsieur-x": "Immigration de travail maintenue dans un cadre européen actif."
    }
   }
  ],
@@ -3945,6 +4132,10 @@
   {
    "name": "Repère 2027, programme David Lisnard thème par thème, consulté 20/12/2026",
    "url": "https://repere2027.fr/programmes/david-lisnard/"
+  },
+  {
+   "name": "Monsieur X, le candidat providentiel : interview programme du 20/12/2026, mesures chiffrées, solde estimé ~-2,9 Md€",
+   "url": ""
   },
   {
    "name": "L'Hémicycle – Écologie et environnement, propositions des candidats 2027 (maj 19/12/2026)",

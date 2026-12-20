@@ -3,7 +3,8 @@ C=[("melenchon","Jean-Luc Mélenchon","La France insoumise"),("lepen","Marine Le
 ("glucksmann","Raphaël Glucksmann","Place publique"),("philippe","Édouard Philippe","Horizons"),
 ("attal","Gabriel Attal","Renaissance"),("retailleau","Bruno Retailleau","Les Républicains"),
 ("zemmour","Éric Zemmour","Reconquête"),("roussel","Fabien Roussel","Parti communiste français"),
-("lisnard","David Lisnard","Nouvelle Énergie")]
+("lisnard","David Lisnard","Nouvelle Énergie"),
+("monsieur-x","Monsieur X","Le candidat providentiel")]
 IDS=[c[0] for c in C]
 def S(**kw): return kw
 def Q(id,theme,question,options,positions):
@@ -249,8 +250,61 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"extension.jso
 assert len(questions)==36 and len(_ext["questions"])==36
 assert len({q["id"] for q in questions+_ext["questions"]})==72
 questions=questions+_ext["questions"]
+# Monsieur X, le candidat providentiel : positions issues de son interview
+# du 20/12/2026 (programme chiffré, solde estimé ~-2,9 Md€). Identité révélée
+# seulement au résultat final dans l'interface. None = sujet non abordé dans
+# l'interview : ni point gagné ni point perdu, exclu du dénominateur.
+NPX="Sujet non abordé dans l'interview du candidat providentiel (20/12/2026) : ni point gagné ni point perdu."
+NICOLAS={
+"smic":([.5,0,0],"SMIC augmenté de 100 € net, autour de 1 530 € net (coût estimé ~4 Md€/an)."),
+"retraite":([0,.5,.5,1],"Pas d'âge couperet : 43,5 annuités pour le taux plein, régimes spéciaux et carrières longues conservés, métiers pénibles pouvant partir plus tôt, départ anticipé possible avec pension dégressive."),
+"nucleaire":([0,.5],"Maintien du nucléaire : prolonger le parc actuel, sans sortie ni grand programme de relance."),
+"immigration":([.5,0,0],"Immigration de travail maintenue, avec possibilité de naturalisation pour ceux qui travaillent et cotisent en France."),
+"isf":([1,.5,0],"Taxe sur les riches : rétablissement de l'ISF (rendement estimé ~+6 Md€/an)."),
+"heritage":([1,0],"Augmentation des droits sur les très gros héritages (~+3 Md€/an)."),
+"ecole-examen":([0,.5,0],"Refonte de l'école avec l'IA : apprendre à comprendre les questions et découvrir par soi-même, noter la démarche intellectuelle plutôt que le seul résultat (~1 Md€/an)."),
+"enseignants":([.5,None,None],"Investir dans la refonte IA de l'école et la formation des enseignants à l'IA pédagogique."),
+"sante":([0,1,0],"Médecine modernisée avec l'IA, plus de médecins en milieu rural, protection maximale des malades reconnus et des personnes handicapées, participation modique des revenus décents aux rendez-vous, médicaments et hospitalisations pour renflouer la Sécu."),
+"ric":([0,.5,1],"Référendums proposés par l'État, avec le coût de chaque mesure affiché et ce qu'elle empêcherait de financer ; vote par Internet sécurisé. Pas de référendum sur les grands principes du programme élu."),
+"institutions":([0,None,.5],"Un État qui gouverne sur les grands principes, des Français rendus participants par des référendums chiffrés et le vote en ligne."),
+"ue":([.5,0,1],"Europe active, notamment pour défendre l'Ukraine ; souveraineté européenne sur la défense et l'IA."),
+"ukraine":([1,0,0],"Défendre l'Ukraine au niveau de l'Europe, aide importante maintenue au niveau actuel."),
+"securite":([1,1,.5],"Lutter contre la petite délinquance : peines réellement exécutées, prison ou travaux d'intérêt collectif, construire des prisons pour que même les petites peines soient appliquées, police de proximité renforcée."),
+"travail":([0,.5,.5],"Surtout pas baisser le temps de travail : passer à 36 heures, RTT conservés mais réduits d'autant."),
+"priorite-nationale":([0,.5,.5],"Pas de priorité nationale absolue pour le logement social : l'ancienneté d'abord (un étranger qui attend depuis 3 ans avant un Français depuis 6 mois), petite priorité nationale possible à situation égale."),
+"dette":([.5,.5],"Programme chiffré mesure par mesure, solde estimé ~-2,9 Md€ : grosses économies par l'IA et la simplification, recettes ISF et très gros héritages."),
+"fonctionnaires":([1,.5],"Grosse réduction des fonctionnaires remplaçables par l'IA, simplification de toutes les procédures administratives, économies progressives (~+8 Md€/an à terme)."),
+"famille":([1,.5,0],"Allocation familiale dès le premier enfant, supprimée au-dessus de 6 000 € nets par mois pour un couple (net ~-1 Md€)."),
+"ia":([0,1,0],"L'IA partout : école, santé, administration, armée, voiture autonome. Investir, pas taxer les robots."),
+"zfe":([1,0],"Pas de ZFE ; État très volontariste pour mettre en place les voitures autonomes."),
+"defense":([.5,0,.5],"Budget de l'armée augmenté, priorité aux robots et systèmes autonomes, forteresse défensive sans forcément plus de militaires (~-15 Md€/an)."),
+"immigration-legale":([0,0,.5],"Immigration de travail maintenue et voies légales pour travailler, naturalisation des cotisants."),
+"semaine-4-jours":([0,0,.5],"Travailler plus : semaine de 36 heures, RTT réduits."),
+"ext-a-deserts-medicaux":([0,1,.5],"Promouvoir plus de médecins dans les milieux ruraux, incitations et modernisation IA de la médecine."),
+"ext-a-prison-narcotrafic":([1,.5,.5],"Construire des prisons pour que même les petites peines soient exécutées, ou travaux d'intérêt collectif."),
+"ext-a-laicite-voile-sport":([0,.5,1],"Laïcité stricte : aucun voile à l'école."),
+"chomage-rsa-activite":([.5,0,.5],"Inciter très fortement à la reprise d'emploi : cumuler presque chômage et salaire pendant quelques mois (ex. 1 500 € de chômage + emploi à 500-600 €) plutôt que punir le retour au travail."),
+"industrie-relocalisation":([.5,.5,0],"État volontariste sur les filières d'avenir : voiture autonome, IA, robots."),
+"alimentation-cantines-ultra-transformes":([.5,1,.5],"Augmenter le budget pour de bons produits dans toutes les cantines de France, en privilégiant l'agriculture locale (~1 Md€/an)."),
+"grand-age-dependance-ehpad":([.5,None,None],"Défendre au mieux les personnes malades, handicapées ou en difficulté."),
+"handicap-aah-accessibilite":([1,.5,.5],"Protection maximale des personnes handicapées et en difficulté, simplification administrative par l'IA."),
+"justice-mineurs":([.5,.5,None],"Petite délinquance : peines réellement exécutées, prison ou travaux d'intérêt collectif."),
+"reconnaissance-faciale-cameras":([0,.5,.5],"IA et sécurité au service de l'État, y compris vote par Internet sécurisé."),
+"dissuasion-nucleaire-otan":([0,.5,.5],"Défense renforcée et robotisée, Ukraine défendue au niveau européen."),
+"schengen-frontieres":([.5,.5,0],"Immigration de travail maintenue dans un cadre européen actif."),
+}
+for q in questions:
+    if q["id"] in NICOLAS:
+        scores,position=NICOLAS[q["id"]]
+        assert len(scores)==len(q["options"]),q["id"]
+        for opt,s in zip(q["options"],scores):
+            if s is not None: opt["scores"]["monsieur-x"]=s
+        q["positions"]["monsieur-x"]=position
+    else:
+        q["positions"]["monsieur-x"]=NPX
 data={"updated":"20 décembre 2026","disclaimer":"Aide ludique à la réflexion, pas une consigne de vote. Programmes évolutifs, vérifier les sources.",
-"candidates":[{"id":i,"name":n,"party":p} for i,n,p in C],"questions":questions,
+"candidates":[dict({"id":i,"name":n,"party":p,"photo":"photos/"+i+".jpg"},
+  **({"mystery":True,"budget":"Programme chiffré mesure par mesure : solde estimé ~-2,9 Md€ par an, quasiment équilibré."} if i=="monsieur-x" else {})) for i,n,p in C],"questions":questions,
 "sources":[
  {"name":"L'Hémicycle, fiches candidats, maj 19/12/2026","url":"https://lhemicycle.com/candidat/marine-le-pen/"},
  {"name":"Programme L'Avenir en commun, 5e édition 06/11/2026 (relevé)","url":"https://programmepresidentielle.fr/presidentielle-2027/candidats/jean-luc-melenchon/"},
@@ -261,7 +315,8 @@ data={"updated":"20 décembre 2026","disclaimer":"Aide ludique à la réflexion,
  {"name":"L'Hémicycle, fiche David Lisnard, crawl 20/12/2026","url":"https://lhemicycle.com/candidat/david-lisnard/"},
  {"name":"Le Rempart, programme David Lisnard, fiche maj 12/12/2026","url":"https://www.le-rempart.org/presidentielle-2027/david-lisnard"},
  {"name":"Programmes 2027, David Lisnard, 98 mesures sourcées Nouvelle Énergie, consulté 20/12/2026","url":"https://programmes-2027.fr/candidats/lisnard/?nouveautes=1"},
- {"name":"Repère 2027, programme David Lisnard thème par thème, consulté 20/12/2026","url":"https://repere2027.fr/programmes/david-lisnard/"}
+ {"name":"Repère 2027, programme David Lisnard thème par thème, consulté 20/12/2026","url":"https://repere2027.fr/programmes/david-lisnard/"},
+ {"name":"Monsieur X, le candidat providentiel : interview programme du 20/12/2026, mesures chiffrées, solde estimé ~-2,9 Md€","url":""}
 ]}
 _seen={(x["name"],x["url"]) for x in data["sources"]}
 for x in _ext["sources"]:

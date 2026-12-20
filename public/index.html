@@ -18,6 +18,14 @@ details{margin:8px 0}summary{cursor:pointer;font-weight:600}
 .accord{color:#147a3d}.desaccord{color:#b3261e}.proche{color:#9a6a00}
 label.imp{display:block;margin:12px 0;font-size:16px}
 label.red{display:block;margin:12px 0;font-size:16px;background:#fdecea;border-radius:10px;padding:10px}
+.avatar{width:44px;height:44px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:8px;background:#e8edfa}
+.avatar-x{display:inline-flex;width:44px;height:44px;border-radius:50%;background:#1c2340;color:#f2b705;font-weight:800;font-size:24px;align-items:center;justify-content:center;vertical-align:middle;margin-right:8px}
+.cand{display:inline-block;margin:4px 8px 4px 0;font-size:14px}
+.overlay{position:fixed;inset:0;background:rgba(10,14,35,.88);display:flex;align-items:center;justify-content:center;z-index:50;padding:16px;box-sizing:border-box}
+.overlay-card{background:#fff;border-radius:20px;padding:22px;max-width:440px;width:100%;text-align:center;box-shadow:0 10px 40px #0008;max-height:92vh;overflow:auto}
+.overlay-card img{width:min(320px,80vw);height:min(320px,80vw);object-fit:cover;border-radius:16px}
+.reveal{background:linear-gradient(135deg,#fff6d8,#ffe9a8);border:2px solid #f2b705;border-radius:16px;padding:16px;margin:14px 0;text-align:center}
+.reveal img{width:min(260px,75vw);height:min(260px,75vw);object-fit:cover;border-radius:16px}
 </style></head><body><main>
 <h1>🗳️ Pour qui tu vas voter ?</h1>
 <p class="warn">Aide ludique à la réflexion, pas une consigne de vote. Les programmes évoluent : vérifiez les sources indiquées dans le détail. Position publique non retrouvée = ni point gagné ni point perdu pour ce candidat.</p>
@@ -27,6 +35,21 @@ label.red{display:block;margin:12px 0;font-size:16px;background:#fdecea;border-r
 let DATA=null,mode=null,answers={},idx=0,session=JSON.parse(localStorage.getItem('pqv')||'null'),poll=null,important=false,red=false,lastQid=null;
 const app=document.getElementById('app');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function avatarHtml(r,revealed){if(r.mystery&&!revealed)return '<span class="avatar-x" title="Candidat mystère">?</span>';
+ return r.photo?`<img class="avatar" src="/${esc(r.photo)}" alt="${esc(r.name)}" loading="lazy">`:''}
+function winnerOverlay(b){if(!b||!b.winner)return '';const w=b.winner;
+ const title=b.reveal&&b.reveal.winnerIsX?'🎉 Le candidat providentiel, c’est Nicolas Comte !':'🏆 Ton candidat le plus proche';
+ return `<div class="overlay" id="winnerOverlay" role="dialog" aria-label="Résultat"><div class="overlay-card">
+ <h2>${title}</h2>${w.photo?`<img src="/${esc(w.photo)}" alt="${esc(w.name)}">`:''}
+ <h3>${esc(w.name)}${w.displayName&&w.displayName!==w.name?' ('+esc(w.displayName)+')':''}</h3>
+ <p>${esc(w.party||'')} · <b>${w.percent} %</b> de proximité${w.eliminated?' (éliminé par tes lignes rouges, comme tous les autres)':''}</p>
+ ${b.reveal?`<p class="small">${esc(b.reveal.budget)}</p>`:''}
+ <button onclick="document.getElementById('winnerOverlay').remove()">Voir mon classement complet</button>
+ </div></div>`}
+function revealHtml(b){if(!b||!b.reveal)return '';const r=b.reveal;
+ return `<div class="reveal"><h3>🎭 Révélation</h3><img src="/${esc(r.photo)}" alt="${esc(r.name)}">
+ <h3>${esc(r.text)}</h3><p>${esc(r.budget)}</p>
+ <p class="small">Monsieur X était dans ton classement depuis le début, sans que tu le saches.</p></div>`}
 async function api(path,opts){const r=await fetch(path,{method:opts?'POST':'GET',headers:{'Content-Type':'application/json'},body:opts?JSON.stringify(opts):undefined});const j=await r.json();if(!r.ok)throw new Error(j.error||'Erreur');return j}
 async function init(){DATA=await api('/api/data');const code=new URLSearchParams(location.search).get('code');
  if(code){invite(code.toUpperCase())}else home()}
@@ -43,7 +66,7 @@ function home(){clearInterval(poll);const sv=soloSaved();
  <button class="alt" onclick="create()">Créer une partie famille</button>
  <input id="code" placeholder="Code à 4 lettres" maxlength="4" style="text-transform:uppercase">
  <button class="alt" onclick="join()">Rejoindre avec le code</button>
- <p class="small">Candidats : ${DATA.candidates.map(c=>esc(c.name)).join(', ')}. Positions relevées : ${esc(DATA.updated)}.</p>`}
+ <p class="small">Candidats :<br>${DATA.candidates.map(c=>`<span class="cand">${avatarHtml(c,false)}${esc(c.name)}${c.mystery?' — '+esc(c.party):''}</span>`).join('')}<br>Positions relevées : ${esc(DATA.updated)}. Monsieur X, le candidat providentiel, ne sera révélé qu’au résultat final…</p>`}
 function invite(code){app.innerHTML=`<h2>🎉 Tu es invité à jouer !</h2><p>Partie <b>${esc(code)}</b> — rejoindre seulement, pas de création depuis ce lien. 36 questions, résultat, puis 36 questions supplémentaires si l'hôte lance l'extension.</p>
  <input id="name" placeholder="Ton prénom"><button onclick="join('${code}')">▶️ Rejoindre la partie</button>`}
 function solo(){mode='solo';answers={};idx=0;saveSolo();question()}
@@ -79,9 +102,9 @@ function redSummaryHtml(list){return list&&list.length?`<div class="redbox"><h3>
 function rankingHtml(b,full){const alive=b.ranking.filter(r=>!r.eliminated),elim=b.ranking.filter(r=>r.eliminated);
  let h='';
  if(b.allEliminated)h+=`<p class="warn">⚠️ Tous les candidats ont été éliminés par vos lignes rouges. Voici quand même le classement complet, éliminés compris : assouplissez une ligne rouge pour départager.</p>`;
- h+=alive.map((r,i)=>`<div class="row"><b>${i+1}. ${esc(r.name)}</b><span>${r.percent} % · ${r.points}/${r.max} pts</span></div>
+ h+=alive.map((r,i)=>`<div class="row"><b>${avatarHtml(r,!!b.reveal)}${i+1}. ${esc(r.name)}${r.mystery?' <span class="small">('+esc(r.party)+')</span>':''}</b><span>${r.percent} % · ${r.points}/${r.max} pts</span></div>
  <div class="bar"><i style="width:${r.percent}%"></i></div>${full&&r.details?detailHtml(r):''}`).join('');
- if(elim.length)h+=`<h3>🚫 Éliminés par vos lignes rouges</h3>`+elim.map(r=>`<div class="elim"><div class="row"><b>${esc(r.name)}</b><span>${r.percent} % (éliminé)</span></div>
+ if(elim.length)h+=`<h3>🚫 Éliminés par vos lignes rouges</h3>`+elim.map(r=>`<div class="elim"><div class="row"><b>${avatarHtml(r,!!b.reveal)}${esc(r.name)}</b><span>${r.percent} % (éliminé)</span></div>
  ${(r.redLines||[]).map(x=>`<p>🚫 ${esc(x.reason)}</p>`).join('')}
  ${(r.redUnknown||[]).map(x=>`<p class="small">⚠️ Non prononcé sur une de vos lignes rouges (non éliminé pour cela) : « ${esc(x.question)} » — ${esc(x.position)}</p>`).join('')}
  ${full&&r.details?detailHtml(r):''}</div>`).join('');
@@ -91,17 +114,17 @@ async function midpointSolo(block){const end=block===1?18:54;const first={};DATA
  const b=await api('/api/score',{answers:first});
  app.innerHTML=`<h2>🧭 Mi-parcours ${block===1?'du bloc de base':'de l’extension'} : session ${block===1?1:3} terminée</h2>
  <p>Votre orientation provisoire : <b>${esc(b.orientation.label)}</b> <span class="small">(moyennes de proximité : gauche ${b.orientation.averages.gauche} %, centre ${b.orientation.averages.centre} %, droite ${b.orientation.averages.droite} %)</span></p>
- <h3>Top 3 provisoire</h3>${b.ranking.filter(r=>!r.eliminated).slice(0,3).map((r,i)=>`<div class="row"><span>${i+1}. ${esc(r.name)}</span><b>${r.percent} %</b></div><div class="bar"><i style="width:${r.percent}%"></i></div>`).join('')||'<p>Tous éliminés pour le moment.</p>'}
+ <h3>Top 3 provisoire</h3>${b.ranking.filter(r=>!r.eliminated).slice(0,3).map((r,i)=>`<div class="row"><span>${avatarHtml(r,false)}${i+1}. ${esc(r.name)}</span><b>${r.percent} %</b></div><div class="bar"><i style="width:${r.percent}%"></i></div>`).join('')||'<p>Tous éliminés pour le moment.</p>'}
  ${redSummaryHtml(b.redLines)}
  ${b.eliminated.length?`<h3>🚫 Déjà éliminés</h3>${b.eliminated.map(e=>`<div class="elim"><b>${esc(e.name)}</b>${e.reasons.map(x=>`<p>🚫 ${esc(x)}</p>`).join('')}</div>`).join('')}`:''}
  <button onclick="idx=${end};question()">▶️ Continuer, session ${block===1?2:4} (18 questions)</button>
  <button class="alt" onclick="saveSolo();home()">⏸️ Pause, reprendre plus tard sur cet appareil</button>`}
-async function showResults(ans,stage){const b=await api('/api/score',{answers:ans});
- app.innerHTML=`<h2>${stage===36?'🏆 Ton résultat au bout des 36 premières questions':'🏆 Ton classement final, 72 questions'}</h2>
- <p>Orientation : <b>${esc(b.orientation.label)}</b></p>${redSummaryHtml(b.redLines)}${rankingHtml(b,true)}
- ${stage===36?`<p>Tu peux t’arrêter là, ou continuer pour affiner avec 36 questions supplémentaires. Le bouton 🚫 rédhibitoire réapparaît : tu auras droit à un nouveau sujet rédhibitoire sur l’extension, en plus de celui du premier bloc.</p>
+async function showResults(ans,stage,final){const fin=final||stage===72;const b=await api('/api/score',{answers:ans,final:fin});
+ app.innerHTML=winnerOverlay(b)+`<h2>${fin?'🏆 Ton classement final':stage===36?'🏆 Ton résultat au bout des 36 premières questions':'🏆 Ton classement final, 72 questions'}</h2>
+ <p>Orientation : <b>${esc(b.orientation.label)}</b></p>${revealHtml(b)}${redSummaryHtml(b.redLines)}${rankingHtml(b,true)}
+ ${stage===36&&!fin?`<p>Tu peux t’arrêter là, ou continuer pour affiner avec 36 questions supplémentaires. Le bouton 🚫 rédhibitoire réapparaît : tu auras droit à un nouveau sujet rédhibitoire sur l’extension, en plus de celui du premier bloc.</p>
  <button onclick="idx=36;saveSolo();question()">▶️ Continuer, affiner avec 36 questions supplémentaires</button>
- <button class="alt" onclick="localStorage.removeItem('pqv-solo');home()">🏁 Terminer ici, garder ce résultat</button>`
+ <button class="alt" onclick="localStorage.removeItem('pqv-solo');showResults(answers,36,true)">🏁 Terminer ici, résultat final et révélation</button>`
  :'<button onclick="home()">🔄 Rejouer</button>'}`}
 async function create(){try{const name=document.getElementById('name').value;const r=await api('/api/create',{name});
  session={code:r.code,playerId:r.playerId,token:r.token};localStorage.setItem('pqv',JSON.stringify(session));mode='multi';renderState(r.state);startPoll()}catch(e){alert(e.message)}}
@@ -112,8 +135,8 @@ async function act(path,extra){try{const r=await api(path,Object.assign({},sessi
 let lastRender='';
 function familyBundleHtml(r,topOnly){const alive=r.ranking.filter(x=>!x.eliminated),elim=r.ranking.filter(x=>x.eliminated);
  return `<h3>${esc(r.name)} — orientation ${esc(r.orientation.label)}</h3>${redSummaryHtml(r.redLines)}
- ${(topOnly?alive.slice(0,3):alive).map((x,i)=>`<div class="row"><span>${i+1}. ${esc(x.name)}</span><b>${x.percent} %</b></div><div class="bar"><i style="width:${x.percent}%"></i></div>`).join('')}
- ${elim.length?`<h4>🚫 Éliminés par ses lignes rouges</h4>${elim.map(x=>`<div class="elim"><b>${esc(x.name)}</b> (${x.percent} %)${(x.reasons||[]).map(t=>`<p>🚫 ${esc(t)}</p>`).join('')}</div>`).join('')}`:''}
+ ${(topOnly?alive.slice(0,3):alive).map((x,i)=>`<div class="row"><span>${avatarHtml(x,!!r.reveal)}${i+1}. ${esc(x.name)}</span><b>${x.percent} %</b></div><div class="bar"><i style="width:${x.percent}%"></i></div>`).join('')}
+ ${elim.length?`<h4>🚫 Éliminés par ses lignes rouges</h4>${elim.map(x=>`<div class="elim"><b>${avatarHtml(x,!!r.reveal)}${esc(x.name)}</b> (${x.percent} %)${(x.reasons||[]).map(t=>`<p>🚫 ${esc(t)}</p>`).join('')}</div>`).join('')}`:''}
  ${r.allEliminated?'<p class="warn">⚠️ Tous ses candidats sont éliminés par ses lignes rouges.</p>':''}`}
 function renderState(s){const key=JSON.stringify([s.phase,s.index,s.players,s.me&&s.me.answers]);
  if(key===lastRender)return;lastRender=key;
@@ -140,12 +163,12 @@ function renderState(s){const key=JSON.stringify([s.phase,s.index,s.players,s.me
  else if(s.phase==='blockResult'){app.innerHTML=`<h2>🏆 Résultat au bout des 36 premières questions</h2>`+s.results.map(r=>familyBundleHtml(r,true)).join('')
   +`<button onclick="myDetail()">📖 Mon détail complet</button>`
   +(s.me.isHost?'<button onclick="act(\'/api/game/next\')">▶️ Continuer, affiner avec 36 questions supplémentaires (nouveau 🚫 pour chacun)</button><button class="alt" onclick="act(\'/api/game/finish\')">🏁 Terminer ici, garder ce résultat</button>':'<p>En attente de l’hôte : extension de 36 questions ou fin de partie…</p>')}
- else{app.innerHTML=`<h2>🏆 Résultats de la famille</h2>`+s.results.map(r=>familyBundleHtml(r,true)).join('')
+ else{app.innerHTML=winnerOverlay(s.myResult)+`<h2>🏆 Résultats de la famille</h2>`+revealHtml(s.myResult)+s.results.map(r=>familyBundleHtml(r,true)).join('')
   +`<button onclick="myDetail()">📖 Mon détail complet</button>`
   +(s.players.find(p=>p.isHost&&p.id===session.playerId)?'<button class="alt" onclick="act(\'/api/game/reset\')">🔄 Rejouer, même lien</button>':'')
   +'<button class="alt" onclick="home()">Accueil</button>'}}
 async function myDetail(){const b=await api('/api/game/detail',session);clearInterval(poll);
- app.innerHTML=`<h2>📖 Mon détail</h2><p>Orientation : <b>${esc(b.orientation.label)}</b></p>${redSummaryHtml(b.redLines)}${rankingHtml(b,true)}
+ app.innerHTML=`<h2>📖 Mon détail</h2><p>Orientation : <b>${esc(b.orientation.label)}</b></p>${revealHtml(b)}${redSummaryHtml(b.redLines)}${rankingHtml(b,true)}
  <button onclick="home()">Accueil</button>`}
 init().catch(e=>app.textContent='Erreur : '+e.message);
 </script></body></html>
