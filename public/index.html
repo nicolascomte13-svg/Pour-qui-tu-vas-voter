@@ -90,7 +90,7 @@ function question(){const q=DATA.questions[idx];const mine=answers[q.id];
  important=!!(mine&&mine.important);red=!!(mine&&mine.redhibitory);
  app.innerHTML=`<div class="theme">${q.block===1?'Bloc de base':'Extension'} · session ${q.session}/4 · ${esc(q.theme)} · question ${idx+1}/${DATA.total}</div><h2>${esc(q.question)}</h2>
  ${budgetHtml(q)}
- ${q.options.map((o,i)=>`<button class="${mine&&mine.option===i?'sel':'alt'}" onclick="answerSolo(${i})">${esc(o.label)}</button>`).join('')}
+ ${q.options.map(o=>`<button class="${mine&&mine.option===o.value?'sel':'alt'}" onclick="answerSolo(${o.value})">${esc(o.label)}</button>`).join('')}
  ${checkboxes(q,answers)}
  ${idx>0?'<button class="alt" onclick="idx--;saveSolo();question()">⬅️ Question précédente</button>':''}
  <button class="alt" onclick="saveSolo();home()">⏸️ Pause, reprendre plus tard sur cet appareil</button>`}
@@ -155,7 +155,7 @@ function renderState(s){const key=JSON.stringify([s.phase,s.index,s.players,s.me
   if(lastQid!==q.id){lastQid=q.id;important=!!(mine&&mine.important);red=!!(mine&&mine.redhibitory)}
   app.innerHTML=`<div class="theme">${s.block===1?'Bloc de base':'Extension'} · session ${s.session}/4 · ${esc(q.theme)} · question ${s.index+1}/${s.total}</div><h2>${esc(q.question)}</h2>
   ${budgetHtml(q)}
-  ${q.options.map((o,i)=>`<button class="${mine&&mine.option===i?'sel':'alt'}" onclick="act('/api/game/answer',{option:${i},important:important,redhibitory:red})">${esc(o.label)}</button>`).join('')}
+  ${q.options.map(o=>`<button class="${mine&&mine.option===o.value?'sel':'alt'}" onclick="act('/api/game/answer',{option:${o.value},important:important,redhibitory:red})">${esc(o.label)}</button>`).join('')}
   ${checkboxes(q,s.me.answers)}
   <p class="small">Cochez ⭐ ou 🚫 avant de toucher votre réponse (vous pouvez changer en retouchant une réponse ; cocher 🚫 ici transfère votre unique rédhibitoire du bloc).</p>
   <p class="small">${s.players.filter(p=>p.answered>s.index).length}/${s.players.length} ont répondu</p>
