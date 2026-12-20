@@ -24,13 +24,16 @@ function sanitizeAnswers(answers){
       if(redUsed[b]){copy.redhibitory=false;delete copy.red}
       else{copy.redhibitory=true;redUsed[b]=true}
     }
+    if(copy.redhibitory)copy.important=false; // choix exclusif : Normal / Très important / Rédhibitoire
     out[q.id]=copy;
   }
   return out;
 }
 const BLOCS={melenchon:'gauche',roussel:'gauche',glucksmann:'gauche',philippe:'centre',attal:'centre',retailleau:'droite',lisnard:'droite',lepen:'droite',zemmour:'droite','monsieur-x':'centre'};
-// Monsieur X : identité révélée seulement au résultat final (jamais dans /api/data,
-// ni à mi-parcours, ni au résultat des 36 premières si on continue l'extension).
+// Monsieur X : identité masquée avant le résultat des 36 premières questions
+// (jamais dans /api/data ni à l'orientation de mi-parcours, session 1).
+// Révélation dès l'interruption/résultat des 36 (2 sessions de 18), puis choix
+// de terminer ou de continuer l'extension de 36 pour affiner ; rappel au final 72.
 const REVEAL={candidate:'monsieur-x',name:'Nicolas Comte',photo:'photos/monsieur-x.jpg',
  text:'Le candidat providentiel, c’est Nicolas Comte !',
  budget:'Programme chiffré mesure par mesure (interview du 20/12/2026) : solde estimé ~-2,9 Md€ par an, quasiment équilibré. Signature : modernisation grâce aux évolutions technologiques (IA à l’école, outils d’aide aux médecins, simplification administrative, systèmes défensifs modernes, voiture électrique), 36 heures, ISF, immigration de travail et naturalisation des cotisants.'};
@@ -41,7 +44,7 @@ function body(req){return new Promise(r=>{let d='';req.on('data',c=>d+=c);req.on
 function cleanName(n){return String(n||'Joueur').trim().slice(0,24)||'Joueur'}
 // Scoring: 1 exact, 0.5 proche, 0 contraire, absent = non prononcé (exclu du dénominateur)
 // Rédhibitoire : score 0 net sur une question marquée 🚫 = candidat éliminé (0,5 proche non éliminé,
-// non prononcé non éliminé mais signalé). Important = points doublés. Les deux cases peuvent se cumuler.
+// non prononcé non éliminé mais signalé). Très important = points doublés. Choix exclusif : Normal / Très important / Rédhibitoire.
 function scoreAnswers(rawAnswers){ // answers: {questionId:{option,important,redhibitory}}
   const answers=sanitizeAnswers(rawAnswers);
   const out={};
@@ -80,22 +83,22 @@ function redSummary(rawAnswers){
   return ORDER.filter(q=>answers[q.id]&&answers[q.id].redhibitory)
     .map(q=>({qid:q.id,block:blockOf(q),theme:q.theme,question:q.question,choice:q.options[answers[q.id].option].label}));
 }
-function resultBundle(answers,final){
+function resultBundle(answers,revealNow){
   const ranking=scoreAnswers(answers);
   const winner=ranking.find(r=>!r.eliminated)||ranking[0];
   const out={ranking,orientation:orientation(ranking),redLines:redSummary(answers),
     eliminated:ranking.filter(r=>r.eliminated).map(r=>({name:r.name,percent:r.percent,reasons:r.redLines.map(x=>x.reason)})),
     allEliminated:ranking.every(r=>r.eliminated),
-    winner:final&&winner?{candidate:winner.candidate,name:winner.candidate===REVEAL.candidate?REVEAL.name:winner.name,
+    winner:revealNow&&winner?{candidate:winner.candidate,name:winner.candidate===REVEAL.candidate?REVEAL.name:winner.name,
       displayName:winner.name,party:winner.party,photo:winner.photo,percent:winner.percent,eliminated:winner.eliminated}:null};
-  if(final)out.reveal={...REVEAL,winnerIsX:!!winner&&winner.candidate===REVEAL.candidate};
+  if(revealNow)out.reveal={...REVEAL,winnerIsX:!!winner&&winner.candidate===REVEAL.candidate};
   return out;
 }
 function shuffledIndexes(n){const a=Array.from({length:n},(_,i)=>i);for(let i=a.length-1;i>0;i--){const j=crypto.randomInt(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
 function makeOptionOrders(){return ORDER.map(q=>shuffledIndexes(q.options.length))}
 function publicGame(g,meId){
   const me=g.players.get(meId);
-  const bundle=p=>{const fin=g.phase==='finished';const b=resultBundle(p.answers,fin);return {name:p.name,orientation:b.orientation,redLines:b.redLines,allEliminated:b.allEliminated,winner:b.winner,reveal:b.reveal||null,
+  const bundle=p=>{const revealed=['blockResult','midpoint2','finished'].includes(g.phase);const b=resultBundle(p.answers,revealed);return {name:p.name,orientation:b.orientation,redLines:b.redLines,allEliminated:b.allEliminated,winner:b.winner,reveal:b.reveal||null,
     ranking:b.ranking.map(r=>({candidate:r.candidate,name:r.name,party:r.party,photo:r.photo,mystery:r.mystery,percent:r.percent,points:r.points,max:r.max,eliminated:r.eliminated,reasons:r.redLines.map(x=>x.reason)}))}};
   const stagePhases=['midpoint','blockResult','midpoint2'];
   return {code:g.code,phase:g.phase,index:g.index,total:ORDER.length,baseTotal:BASE_SIZE,sessionSize:SESSION_SIZE,
@@ -148,7 +151,7 @@ const server=http.createServer(async(req,res)=>{
         if(wantRed){ // transfert : un seul rédhibitoire par bloc de 36
           for(const other of ORDER)if(other.id!==q.id&&blockOf(other)===blockOf(q)&&p.answers[other.id])p.answers[other.id].redhibitory=false;
         }
-        p.answers[q.id]={option:opt,important:!!b.important,redhibitory:wantRed};return json(res,200,{state:publicGame(g,pid)})}
+        p.answers[q.id]={option:opt,important:!!b.important&&!wantRed,redhibitory:wantRed};return json(res,200,{state:publicGame(g,pid)})}
       if(url.pathname==='/api/game/next'){if(pid!==g.hostId)return json(res,403,{error:'Seul l’hôte peut avancer'});
         if(g.phase==='midpoint'){g.phase='question';g.index=SESSION_SIZE}
         else if(g.phase==='blockResult'){g.phase='question';g.index=BASE_SIZE} // hôte lance l'extension
@@ -167,7 +170,7 @@ const server=http.createServer(async(req,res)=>{
       if(url.pathname==='/api/game/reset'){if(pid!==g.hostId)return json(res,403,{error:'Seul l’hôte peut relancer'});
         g.phase='lobby';g.index=0;g.optionOrders=makeOptionOrders();for(const pl of g.players.values()){pl.answers={};pl.done=false}
         return json(res,200,{state:publicGame(g,pid)})}
-      if(url.pathname==='/api/game/detail'){return json(res,200,resultBundle(p.answers,g.phase==='finished'))}
+      if(url.pathname==='/api/game/detail'){return json(res,200,resultBundle(p.answers,['blockResult','midpoint2','finished'].includes(g.phase)||Object.keys(p.answers).length>=BASE_SIZE))}
     }
     json(res,404,{error:'Introuvable'});
   }catch(e){console.error(e);json(res,500,{error:'Erreur serveur'})}
