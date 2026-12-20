@@ -16,8 +16,14 @@ input{width:100%;padding:13px;border:1px solid #ccd;border-radius:10px;font-size
 .elim{opacity:.85;background:#f7f7fa;border-radius:12px;padding:12px;margin:10px 0}
 details{margin:8px 0}summary{cursor:pointer;font-weight:600}
 .accord{color:#147a3d}.desaccord{color:#b3261e}.proche{color:#9a6a00}
-label.imp{display:block;margin:12px 0;font-size:16px}
-label.red{display:block;margin:12px 0;font-size:16px;background:#fdecea;border-radius:10px;padding:10px}
+.modes{display:grid;grid-template-columns:1fr;gap:8px;margin:16px 0 8px}@media(min-width:620px){.modes{grid-template-columns:1fr 1fr 1fr}}
+button.mode{background:#e8edfa;color:#1c2340;border:2px solid #cbd6f2;text-align:left;min-height:76px;margin:0}
+button.mode small{display:block;font-weight:400;margin-top:4px;font-size:14px}
+button.mode.sel{background:#123a8f;color:#fff;outline:none;border-color:#f2b705}
+button.mode.redmode.sel{background:#8f1d17;border-color:#f2b705}
+.mode-note{background:#f4f6fb;border-radius:12px;padding:12px;margin:8px 0}
+button.validate{background:#147a3d;font-size:19px;font-weight:700;padding:17px}
+button.validate:disabled{background:#9aa3b8;cursor:not-allowed}
 .avatar{width:44px;height:44px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:8px;background:#e8edfa}
 .avatar-x{display:inline-flex;width:44px;height:44px;border-radius:50%;background:#1c2340;color:#f2b705;font-weight:800;font-size:24px;align-items:center;justify-content:center;vertical-align:middle;margin-right:8px}
 .cand{display:inline-block;margin:4px 8px 4px 0;font-size:14px}
@@ -33,7 +39,7 @@ label.red{display:block;margin:12px 0;font-size:16px;background:#fdecea;border-r
 <div id="app" class="card">Chargement…</div>
 </main>
 <script>
-let DATA=null,mode=null,answers={},idx=0,session=JSON.parse(localStorage.getItem('pqv')||'null'),poll=null,important=false,red=false,lastQid=null;
+let DATA=null,mode=null,answers={},idx=0,session=JSON.parse(localStorage.getItem('pqv')||'null'),poll=null,selectedOption=null,choiceMode='normal',lastQid=null,currentState=null,draftQid=null;
 const app=document.getElementById('app');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function avatarHtml(r,revealed){if(r.mystery&&!revealed)return '<span class="avatar-x" title="Candidat mystère">?</span>';
@@ -55,11 +61,11 @@ async function api(path,opts){const r=await fetch(path,{method:opts?'POST':'GET'
 async function init(){DATA=await api('/api/data');const code=new URLSearchParams(location.search).get('code');
  if(code){invite(code.toUpperCase())}else home()}
 function soloSaved(){try{return JSON.parse(localStorage.getItem('pqv-solo')||'null')}catch{return null}}
-function saveSolo(){localStorage.setItem('pqv-solo',JSON.stringify({answers,idx}))}
+function saveSolo(){localStorage.setItem('pqv-solo',JSON.stringify({answers,idx,draft:{qid:draftQid,selectedOption,choiceMode}}))}
 function home(){clearInterval(poll);const sv=soloSaved();
  app.innerHTML=`<h2>À toi de jouer</h2>
- <p>Parcours en <b>36 questions</b> (2 sessions de 18, orientation provisoire à mi-parcours), <b>résultat au bout des 36</b>, puis si tu veux affiner : <b>36 questions supplémentaires</b> (72 au total). Chaque question a un panneau dépliable <b>💶 Budget</b> : coût estimé de chaque réponse, qui paie, hypothèses. Chaque réponse donne 1 point aux candidats dont la position publique correspond, 0,5 si elle est proche, 0 si elle est contraire.</p>
- <p>⭐ <b>Important pour moi</b> : points doublés.<br>🚫 <b>Rédhibitoire / hors de question</b> : <b>un seul sujet par bloc de 36 questions</b> (le bouton réapparaît pour l'extension). Un candidat dont la position est contraire à ta réponse est <b>éliminé</b> de ton classement (position proche ou non prononcée : pas d'élimination, mais c'est signalé). Tu peux changer d'avis : cocher 🚫 sur une autre question du même bloc transfère ton unique rédhibitoire.</p>
+ <p>Parcours en <b>36 questions</b> (2 sessions de 18, orientation provisoire à mi-parcours), <b>interruption et résultat au bout des 36, avec révélation de Monsieur X</b>, puis si tu veux affiner : <b>36 questions supplémentaires</b> (72 au total). Chaque question a un panneau dépliable <b>💶 Budget</b> : coût estimé de chaque réponse, qui paie, hypothèses. Chaque réponse donne 1 point aux candidats dont la position publique correspond, 0,5 si elle est proche, 0 si elle est contraire.</p>
+ <p>À chaque question, choisis ta réponse, puis <b>un seul des trois boutons</b> : <b>Normal</b>, <b>⭐ Très important</b> (points doublés) ou <b>🚫 Rédhibitoire</b> (<b>un seul sujet par bloc de 36 questions</b> ; un candidat contraire à ta réponse est <b>éliminé</b>). Rien n'est envoyé avant de toucher <b>✅ Valider ma réponse</b>. Choisir 🚫 sur une autre question du même bloc transfère ton unique rédhibitoire.</p>
  ${sv&&Object.keys(sv.answers||{}).length?`<button onclick="resumeSolo()">▶️ Reprendre ma partie solo (${Object.keys(sv.answers).length}/${DATA.total} réponses)</button>
  <button class="alt" onclick="localStorage.removeItem('pqv-solo');home()">🗑️ Effacer la partie solo en cours</button>`:''}
  <button onclick="solo()">👤 Jouer en solo (session 1)</button>
@@ -67,36 +73,52 @@ function home(){clearInterval(poll);const sv=soloSaved();
  <button class="alt" onclick="create()">Créer une partie famille</button>
  <input id="code" placeholder="Code à 4 lettres" maxlength="4" style="text-transform:uppercase">
  <button class="alt" onclick="join()">Rejoindre avec le code</button>
- <p class="small">Candidats :<br>${DATA.candidates.map(c=>`<span class="cand">${avatarHtml(c,false)}${esc(c.name)}${c.mystery?' — '+esc(c.party):''}</span>`).join('')}<br>Positions relevées : ${esc(DATA.updated)}. Monsieur X, le candidat providentiel, ne sera révélé qu’au résultat final…</p>`}
-function invite(code){app.innerHTML=`<h2>🎉 Tu es invité à jouer !</h2><p>Partie <b>${esc(code)}</b> — rejoindre seulement, pas de création depuis ce lien. 36 questions, résultat, puis 36 questions supplémentaires si l'hôte lance l'extension.</p>
+ <p class="small">Candidats :<br>${DATA.candidates.map(c=>`<span class="cand">${avatarHtml(c,false)}${esc(c.name)}${c.mystery?' — '+esc(c.party):''}</span>`).join('')}<br>Positions relevées : ${esc(DATA.updated)}. Monsieur X, le candidat providentiel, sera révélé dès le résultat des 36 premières questions…</p>`}
+function invite(code){app.innerHTML=`<h2>🎉 Tu es invité à jouer !</h2><p>Partie <b>${esc(code)}</b> — rejoindre seulement, pas de création depuis ce lien. 36 questions (2 sessions de 18), interruption et résultat avec révélation de Monsieur X, puis 36 questions supplémentaires si l'hôte lance l'extension.</p>
  <input id="name" placeholder="Ton prénom"><button onclick="join('${code}')">▶️ Rejoindre la partie</button>`}
-function solo(){mode='solo';answers={};idx=0;saveSolo();question()}
-function resumeSolo(){const sv=soloSaved();mode='solo';answers=sv.answers||{};idx=Math.min(sv.idx||0,DATA.total-1);
+function solo(){mode='solo';answers={};idx=0;draftQid=null;saveSolo();question()}
+function resumeSolo(){const sv=soloSaved();mode='solo';answers=sv.answers||{};idx=Math.min(sv.idx||0,DATA.total-1);draftQid=null;if(sv.draft&&DATA.questions[idx]&&sv.draft.qid===DATA.questions[idx].id){draftQid=sv.draft.qid;selectedOption=sv.draft.selectedOption;choiceMode=sv.draft.choiceMode||'normal'}
  const n=Object.keys(answers).length;
  if(idx===18&&n>=18&&!answers[DATA.questions[18].id])midpointSolo(1);
  else if(idx===36&&n>=36&&!answers[DATA.questions[36].id])showResults(answers,36);
  else if(idx===54&&n>=54&&!answers[DATA.questions[54].id])midpointSolo(2);
  else question()}
 function redUsedElsewhere(q,ans){return DATA.questions.find(x=>x.block===q.block&&x.id!==q.id&&ans[x.id]&&ans[x.id].redhibitory)}
-function checkboxes(q,ans){const used=redUsedElsewhere(q,ans);
- const note=red?'Votre unique rédhibitoire de ce bloc de 36 est sur cette question (décochez pour le libérer).'
-  :used?`Votre rédhibitoire de ce bloc est déjà sur « ${esc(used.theme)} » : cocher ici le <b>transférera</b> sur cette question.`
-  :'Un seul sujet rédhibitoire par bloc de 36 questions : choisissez le plus important.';
- return `<label class="imp"><input type="checkbox" ${important?'checked':''} onchange="important=this.checked" style="width:auto"> ⭐ Important pour moi (points doublés)</label>
- <label class="red"><input type="checkbox" ${red?'checked':''} onchange="red=this.checked" style="width:auto"> 🚫 Rédhibitoire / hors de question (1 par bloc de 36, élimine les candidats contraires à ma réponse)<br><span class="small">${note}</span></label>`}
+function modeControls(q,ans,rerender){
+ const used=redUsedElsewhere(q,ans);
+ const transfer=choiceMode==='redhibitory'&&used?` Attention : ton rédhibitoire de ce bloc est déjà sur « ${esc(used.theme)} » ; valider ici le <b>transférera</b> sur cette question.`:'';
+ const explain=choiceMode==='important'?'⭐ <b>Très important :</b> les points de cette question seront doublés.'
+  :choiceMode==='redhibitory'?`🚫 <b>Rédhibitoire :</b> les candidats contraires à ta réponse seront éliminés. Un seul sujet rédhibitoire par bloc de 36.${transfer}`
+  :'✅ <b>Normal :</b> cette réponse compte simplement, sans doubler les points ni éliminer de candidat.';
+ const btn=(mode,label,sub,cls='')=>`<button type="button" class="mode ${cls} ${choiceMode===mode?'sel':''}" aria-pressed="${choiceMode===mode}" onclick="choiceMode='${mode}';${rerender}">${label}<small>${sub}</small></button>`;
+ return `<h3>2. Cette question compte comment pour toi ?</h3><div class="modes">
+ ${btn('normal','✅ Normal','Points simples')}
+ ${btn('important','⭐ Très important','Points doublés ×2')}
+ ${btn('redhibitory','🚫 Rédhibitoire','Élimine les candidats contraires · 1 par bloc de 36','redmode')}
+ </div><p class="mode-note">${explain}</p>`}
+function validateButton(onclick){
+ return `<button type="button" class="validate" ${selectedOption===null?'disabled':''} onclick="${onclick}">${selectedOption===null?'Choisis d’abord une réponse':'✅ Valider ma réponse'}</button>`}
+function initDraft(q,mine){
+ if(draftQid===q.id)return;
+ draftQid=q.id;
+ selectedOption=mine?mine.option:null;
+ choiceMode=mine&&mine.redhibitory?'redhibitory':mine&&mine.important?'important':'normal';
+}
 function budgetHtml(q){if(!q.budget)return '';return `<details class="budgetbox"><summary>💶 Budget : combien ça coûte, qui paie ?</summary><p>${esc(q.budget)}</p>${q.options.map(o=>o.budgetNote?`<p><b>${esc(o.label)}</b><br><span class="small">${esc(o.budgetNote)}</span></p>`:'').join('')}<p class="small">Ordres de grandeur estimés, fourchettes et hypothèses indiquées ; budget de l'État ~600 Md€/an. Les chiffrages divergent selon les sources : ce panneau aide à décider, il ne tranche pas.</p></details>`}
 function budgetSheetHtml(r){const b=r.budgetSheet;if(!b)return '';return `<details class="budgetbox"><summary>💶 Fiche budget de ${esc(r.name)} : dépenses, recettes, solde</summary><p><b>Dépenses des mesures :</b> ${esc(b.depenses)}</p><p><b>Recettes / économies annoncées (reprendre l'argent sur quoi) :</b> ${esc(b.recettes)}</p><p><b>Solde estimé :</b> ${esc(b.solde)}</p><p><b>Trou non financé :</b> ${esc(b.trou)}</p><p class="small">Sources : ${esc(b.sources)} À comparer : Monsieur X, le candidat providentiel, solde estimé ~-2,9 Md€/an, quasiment équilibré.</p></details>`}
-function question(){const q=DATA.questions[idx];const mine=answers[q.id];
- important=!!(mine&&mine.important);red=!!(mine&&mine.redhibitory);
+function question(){const q=DATA.questions[idx];const mine=answers[q.id];initDraft(q,mine);
  app.innerHTML=`<div class="theme">${q.block===1?'Bloc de base':'Extension'} · session ${q.session}/4 · ${esc(q.theme)} · question ${idx+1}/${DATA.total}</div><h2>${esc(q.question)}</h2>
  ${budgetHtml(q)}
- ${q.options.map(o=>`<button class="${mine&&mine.option===o.value?'sel':'alt'}" onclick="answerSolo(${o.value})">${esc(o.label)}</button>`).join('')}
- ${checkboxes(q,answers)}
- ${idx>0?'<button class="alt" onclick="idx--;saveSolo();question()">⬅️ Question précédente</button>':''}
+ <h3>1. Choisis ta réponse</h3>
+ ${q.options.map(o=>`<button type="button" class="${selectedOption===o.value?'sel':'alt'}" aria-pressed="${selectedOption===o.value}" onclick="selectedOption=${o.value};saveSolo();question()">${esc(o.label)}</button>`).join('')}
+ ${modeControls(q,answers,'saveSolo();question()')}
+ ${validateButton('answerSolo()')}
+ ${idx>0?'<button class="alt" onclick="idx--;draftQid=null;saveSolo();question()">⬅️ Question précédente (modifiable avant la fin du bloc)</button>':''}
  <button class="alt" onclick="saveSolo();home()">⏸️ Pause, reprendre plus tard sur cet appareil</button>`}
-function answerSolo(i){const q=DATA.questions[idx];
+function answerSolo(){if(selectedOption===null)return;const q=DATA.questions[idx];const red=choiceMode==='redhibitory';
  if(red)DATA.questions.forEach(x=>{if(x.block===q.block&&x.id!==q.id&&answers[x.id])answers[x.id].redhibitory=false}); // transfert de l'unique rédhibitoire du bloc
- answers[q.id]={option:i,important,redhibitory:red};
+ answers[q.id]={option:selectedOption,important:choiceMode==='important',redhibitory:red};
+ draftQid=null;
  if(idx===17){idx=18;saveSolo();midpointSolo(1)}
  else if(idx===35){idx=36;saveSolo();showResults(answers,36)}
  else if(idx===53){idx=54;saveSolo();midpointSolo(2)}
@@ -115,20 +137,20 @@ function rankingHtml(b,full){const alive=b.ranking.filter(r=>!r.eliminated),elim
  return h}
 function detailHtml(r){return budgetSheetHtml(r)+`<details><summary>Détail accords / désaccords</summary>${r.details.map(d=>`<p class="${d.status==='accord'?'accord':d.status==='désaccord'?'desaccord':'proche'}"><b>${esc(d.theme)}</b>${d.redhibitory?' 🚫':''} — ${esc(d.question)}<br>Ta réponse : ${esc(d.choice)} · ${esc(d.status)}${d.points===null?'':' · '+d.points+' pt'}<br><span class="small">${esc(d.position)}</span>${d.budgetNote?`<br><span class="small">💶 ${esc(d.budgetNote)}</span>`:''}</p>`).join('')}</details>`}
 async function midpointSolo(block){const end=block===1?18:54;const first={};DATA.questions.slice(0,end).forEach(q=>{if(answers[q.id])first[q.id]=answers[q.id]});
- const b=await api('/api/score',{answers:first});
+ const b=await api('/api/score',{answers:first,final:block===2});
  app.innerHTML=`<h2>🧭 Mi-parcours ${block===1?'du bloc de base':'de l’extension'} : session ${block===1?1:3} terminée</h2>
  <p>Votre orientation provisoire : <b>${esc(b.orientation.label)}</b> <span class="small">(moyennes de proximité : gauche ${b.orientation.averages.gauche} %, centre ${b.orientation.averages.centre} %, droite ${b.orientation.averages.droite} %)</span></p>
- <h3>Top 3 provisoire</h3>${b.ranking.filter(r=>!r.eliminated).slice(0,3).map((r,i)=>`<div class="row"><span>${avatarHtml(r,false)}${i+1}. ${esc(r.name)}</span><b>${r.percent} %</b></div><div class="bar"><i style="width:${r.percent}%"></i></div>`).join('')||'<p>Tous éliminés pour le moment.</p>'}
+ <h3>Top 3 provisoire</h3>${b.ranking.filter(r=>!r.eliminated).slice(0,3).map((r,i)=>`<div class="row"><span>${avatarHtml(r,!!b.reveal)}${i+1}. ${esc(r.name)}</span><b>${r.percent} %</b></div><div class="bar"><i style="width:${r.percent}%"></i></div>`).join('')||'<p>Tous éliminés pour le moment.</p>'}
  ${redSummaryHtml(b.redLines)}
  ${b.eliminated.length?`<h3>🚫 Déjà éliminés</h3>${b.eliminated.map(e=>`<div class="elim"><b>${esc(e.name)}</b>${e.reasons.map(x=>`<p>🚫 ${esc(x)}</p>`).join('')}</div>`).join('')}`:''}
  <button onclick="idx=${end};question()">▶️ Continuer, session ${block===1?2:4} (18 questions)</button>
  <button class="alt" onclick="saveSolo();home()">⏸️ Pause, reprendre plus tard sur cet appareil</button>`}
-async function showResults(ans,stage,final){const fin=final||stage===72;const b=await api('/api/score',{answers:ans,final:fin});
+async function showResults(ans,stage,final){const fin=final||stage===72;const b=await api('/api/score',{answers:ans,final:true});
  app.innerHTML=winnerOverlay(b)+`<h2>${fin?'🏆 Ton classement final':stage===36?'🏆 Ton résultat au bout des 36 premières questions':'🏆 Ton classement final, 72 questions'}</h2>
  <p>Orientation : <b>${esc(b.orientation.label)}</b></p>${revealHtml(b)}${redSummaryHtml(b.redLines)}${rankingHtml(b,true)}
- ${stage===36&&!fin?`<p>Tu peux t’arrêter là, ou continuer pour affiner avec 36 questions supplémentaires. Le bouton 🚫 rédhibitoire réapparaît : tu auras droit à un nouveau sujet rédhibitoire sur l’extension, en plus de celui du premier bloc.</p>
+ ${stage===36&&!fin?`<p>⏸️ Interruption au bout des 36 questions : Monsieur X est révélé. Tu peux t’arrêter là, ou continuer pour affiner avec 36 questions supplémentaires. Le bouton 🚫 rédhibitoire réapparaît : tu auras droit à un nouveau sujet rédhibitoire sur l’extension, en plus de celui du premier bloc.</p>
  <button onclick="idx=36;saveSolo();question()">▶️ Continuer, affiner avec 36 questions supplémentaires</button>
- <button class="alt" onclick="localStorage.removeItem('pqv-solo');showResults(answers,36,true)">🏁 Terminer ici, résultat final et révélation</button>`
+ <button class="alt" onclick="localStorage.removeItem('pqv-solo');showResults(answers,36,true)">🏁 Terminer ici, garder ce résultat</button>`
  :'<button onclick="home()">🔄 Rejouer</button>'}`}
 async function create(){try{const name=document.getElementById('name').value;const r=await api('/api/create',{name});
  session={code:r.code,playerId:r.playerId,token:r.token};localStorage.setItem('pqv',JSON.stringify(session));mode='multi';renderState(r.state);startPoll()}catch(e){alert(e.message)}}
@@ -142,30 +164,31 @@ function familyBundleHtml(r,topOnly){const alive=r.ranking.filter(x=>!x.eliminat
  ${(topOnly?alive.slice(0,3):alive).map((x,i)=>`<div class="row"><span>${avatarHtml(x,!!r.reveal)}${i+1}. ${esc(x.name)}</span><b>${x.percent} %</b></div><div class="bar"><i style="width:${x.percent}%"></i></div>`).join('')}
  ${elim.length?`<h4>🚫 Éliminés par ses lignes rouges</h4>${elim.map(x=>`<div class="elim"><b>${avatarHtml(x,!!r.reveal)}${esc(x.name)}</b> (${x.percent} %)${(x.reasons||[]).map(t=>`<p>🚫 ${esc(t)}</p>`).join('')}</div>`).join('')}`:''}
  ${r.allEliminated?'<p class="warn">⚠️ Tous ses candidats sont éliminés par ses lignes rouges.</p>':''}`}
-function renderState(s){const key=JSON.stringify([s.phase,s.index,s.players,s.me&&s.me.answers]);
- if(key===lastRender)return;lastRender=key;
+function renderState(s,force){currentState=s;if(s.phase!=='question')draftQid=null;const key=JSON.stringify([s.phase,s.index,s.players,s.me&&s.me.answers]);
+ if(!force&&key===lastRender)return;lastRender=key;
  const link=location.origin+'/?code='+s.code;
  if(s.phase==='lobby'){app.innerHTML=`<h2>👨‍👩‍👧 Partie famille ${s.code}</h2>
-  <p>36 questions (2 sessions de 18), résultat, puis extension facultative de 36 questions lancée par l’hôte. Un seul 🚫 rédhibitoire par bloc de 36, pour chacun.</p>
+  <p>36 questions (2 sessions de 18), interruption et résultat avec révélation de Monsieur X, puis extension facultative de 36 questions lancée par l’hôte. Un seul 🚫 rédhibitoire par bloc de 36, pour chacun.</p>
   <p>Lien d'invitation à partager :<br><b>${esc(link)}</b></p>
   <button class="alt" onclick="navigator.clipboard.writeText('${link}');this.textContent='✅ Lien copié'">📋 Copier le lien</button>
   <p>Joueurs : ${s.players.map(p=>esc(p.name)+(p.isHost?' (hôte)':'')).join(', ')}</p>
   ${s.me.isHost?'<button onclick="act(\'/api/game/start\')">▶️ Lancer la session 1</button>':'<p>En attente de l’hôte…</p>'}`}
- else if(s.phase==='question'){const q=s.question;const mine=s.me.answers[q.id];
-  if(lastQid!==q.id){lastQid=q.id;important=!!(mine&&mine.important);red=!!(mine&&mine.redhibitory)}
+ else if(s.phase==='question'){const q=s.question;const mine=s.me.answers[q.id];initDraft(q,mine);
   app.innerHTML=`<div class="theme">${s.block===1?'Bloc de base':'Extension'} · session ${s.session}/4 · ${esc(q.theme)} · question ${s.index+1}/${s.total}</div><h2>${esc(q.question)}</h2>
   ${budgetHtml(q)}
-  ${q.options.map(o=>`<button class="${mine&&mine.option===o.value?'sel':'alt'}" onclick="act('/api/game/answer',{option:${o.value},important:important,redhibitory:red})">${esc(o.label)}</button>`).join('')}
-  ${checkboxes(q,s.me.answers)}
-  <p class="small">Cochez ⭐ ou 🚫 avant de toucher votre réponse (vous pouvez changer en retouchant une réponse ; cocher 🚫 ici transfère votre unique rédhibitoire du bloc).</p>
-  <p class="small">${s.players.filter(p=>p.answered>s.index).length}/${s.players.length} ont répondu</p>
+  <h3>1. Choisis ta réponse</h3>
+  ${q.options.map(o=>`<button type="button" class="${selectedOption===o.value?'sel':'alt'}" aria-pressed="${selectedOption===o.value}" onclick="selectedOption=${o.value};renderState(currentState,true)">${esc(o.label)}</button>`).join('')}
+  ${modeControls(q,s.me.answers,'renderState(currentState,true)')}
+  ${validateButton("act('/api/game/answer',{option:selectedOption,important:choiceMode==='important',redhibitory:choiceMode==='redhibitory'})")}
+  <p class="small">Prends le temps de relire l'écran : rien n'est envoyé avant « ✅ Valider ma réponse ». Après validation, tu peux encore modifier puis revalider tant que l'hôte n'est pas passé à la question suivante.</p>
+  <p class="small">${s.players.filter(p=>p.answered>s.index).length}/${s.players.length} ont validé</p>
   ${s.me.isHost?`<button onclick="act('/api/game/next')">${s.index===17||s.index===53?'🧭 Voir l’orientation à mi-parcours':s.index===35?'🏆 Voir le résultat des 36 premières questions':s.index>=s.total-1?'🏁 Voir les résultats finaux':'➡️ Question suivante'}</button>`:''}`}
  else if(s.phase==='midpoint'||s.phase==='midpoint2'){const mine=s.myMidpoint;
   app.innerHTML=`<h2>🧭 Mi-parcours ${s.phase==='midpoint'?'du bloc de base':'de l’extension'}</h2>
   ${mine?familyBundleHtml(mine,true):''}
   <h3>Orientation de la famille</h3>${s.midpoint.map(r=>`<div class="row"><span>${esc(r.name)}</span><b>${esc(r.orientation.label)}</b></div>`).join('')}
   ${s.me.isHost?`<button onclick="act('/api/game/next')">▶️ Continuer, session ${s.phase==='midpoint'?2:4} (18 questions)</button>`:'<p>En attente de l’hôte pour la suite…</p>'}`}
- else if(s.phase==='blockResult'){app.innerHTML=`<h2>🏆 Résultat au bout des 36 premières questions</h2>`+s.results.map(r=>familyBundleHtml(r,true)).join('')
+ else if(s.phase==='blockResult'){app.innerHTML=winnerOverlay(s.myResult)+`<h2>🏆 Résultat au bout des 36 premières questions</h2><p>⏸️ Interruption : Monsieur X est révélé. L’hôte peut terminer ici ou lancer l’extension pour affiner.</p>`+revealHtml(s.myResult)+s.results.map(r=>familyBundleHtml(r,true)).join('')
   +`<button onclick="myDetail()">📖 Mon détail complet</button>`
   +(s.me.isHost?'<button onclick="act(\'/api/game/next\')">▶️ Continuer, affiner avec 36 questions supplémentaires (nouveau 🚫 pour chacun)</button><button class="alt" onclick="act(\'/api/game/finish\')">🏁 Terminer ici, garder ce résultat</button>':'<p>En attente de l’hôte : extension de 36 questions ou fin de partie…</p>')}
  else{app.innerHTML=winnerOverlay(s.myResult)+`<h2>🏆 Résultats de la famille</h2>`+revealHtml(s.myResult)+s.results.map(r=>familyBundleHtml(r,true)).join('')
