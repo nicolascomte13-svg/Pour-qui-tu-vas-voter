@@ -58,3 +58,5 @@ Portraits téléchargés depuis **Wikimedia Commons** (pas de hotlink, pas de ph
 ## Ordre des réponses
 
 L’ordre d’affichage des réponses est mélangé aléatoirement à chaque partie solo et à chaque partie famille. En famille, tous les joueurs voient le même ordre, stable pendant la question. Le scoring, le rédhibitoire et les notes budget restent attachés à la réponse choisie.
+
+- Après validation, l'écran remonte automatiquement en haut pour voir immédiatement la question suivante (solo et famille), ainsi qu'au retour arrière, au mi-parcours et au résultat.
